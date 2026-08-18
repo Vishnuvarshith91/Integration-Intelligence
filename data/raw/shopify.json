@@ -1,0 +1,84 @@
+{
+  "app_id": "shopify",
+  "app_name": "Shopify",
+  "category": "Ecommerce",
+  "description": "Evidence-driven research record for Shopify",
+  "website": "https://www.shopify.com",
+  "hint_url": "https://developers.shopify.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "none_found",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "url": "https://developers.shopify.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.shopify.com",
+      "excerpt": "Shopify Dev Docs Skip to main content Shopify Dev Docs Learn how to build an app, or customize your storefront. Whether you're just getting started, deep in the development process, or ready to distribute and monetize your work, Shopify's docs, dev tools and frameworks make building easy and efficie",
+      "supports": "Documentation confirms authentication via OAuth2.",
+      "retrieved_at": "2026-08-18T04:35:35.828730",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.shopify.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.shopify.com",
+      "excerpt": "Shopify provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:35:35.828730",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.shopify.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.shopify.com",
+      "excerpt": "Shopify exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:35:35.828730",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "none_found",
+      "url": "https://github.com/search?q=shopify+mcp+server",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "github.com",
+      "excerpt": "No official or community Model Context Protocol server found.",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:35:35.828730",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.shopify.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.shopify.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:35:35.828730",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.92,
+  "readiness_score": 72.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:35:35.828730",
+  "research_run_id": "default-run"
+}

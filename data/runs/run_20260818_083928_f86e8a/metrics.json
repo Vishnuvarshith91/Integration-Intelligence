@@ -1,0 +1,125 @@
+{
+  "confidence_components": {
+    "source_authority": 1.0,
+    "evidence_completeness": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 0.5,
+    "verification": 1.0
+  },
+  "external_calls_made": [
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer documentation",
+      "status_code": 200,
+      "duration_ms": 916,
+      "timestamp": "2026-08-18T08:39:29.599860+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official authentication documentation",
+      "status_code": 200,
+      "duration_ms": 800,
+      "timestamp": "2026-08-18T08:39:30.420880+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official API documentation",
+      "status_code": 202,
+      "duration_ms": 762,
+      "timestamp": "2026-08-18T08:39:31.200390+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer pricing access requirements",
+      "status_code": 202,
+      "duration_ms": 739,
+      "timestamp": "2026-08-18T08:39:31.949929+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official MCP server documentation repository",
+      "status_code": 202,
+      "duration_ms": 936,
+      "timestamp": "2026-08-18T08:39:32.902217+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official GitHub repository",
+      "status_code": 202,
+      "duration_ms": 87,
+      "timestamp": "2026-08-18T08:39:32.989552+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1318,
+      "content_hash": "642e788f597d2761ba3bf032d90c2b6a0d911f702e99b67b8082112796d9ad52",
+      "timestamp": "2026-08-18T08:39:32.992836+00:00",
+      "duration_ms": 3107
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://www.hubspot.com",
+      "canonical_url": "https://www.hubspot.com",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 5116,
+      "content_hash": "4c1cf3ab18d7104394e8d028789d15d41d06e770b770fcbc8c99ecac23bb6970",
+      "timestamp": "2026-08-18T08:39:36.100743+00:00",
+      "duration_ms": 1386
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs",
+      "canonical_url": "https://developers.hubspot.com/docs",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1203,
+      "content_hash": "c4b4b7790ebf74275dd861280b6f4c9307f33b7b85837389bec5848e7f03732e",
+      "timestamp": "2026-08-18T08:39:37.487184+00:00",
+      "duration_ms": 1063
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/",
+      "canonical_url": "https://developers.hubspot.com/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 4458,
+      "content_hash": "d4cb8ecd8083b3e136a990aeb66197b52dc2d7555b746b4aa374c4ad0db2722a",
+      "timestamp": "2026-08-18T08:39:38.550721+00:00",
+      "duration_ms": 801
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://knowledge.hubspot.com/",
+      "canonical_url": "https://knowledge.hubspot.com/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1850,
+      "content_hash": "5cb67eca3d0beaf42a2638fe670465f7c3553e4a8b451cfec6393f8ef66e4d10",
+      "timestamp": "2026-08-18T08:39:39.352364+00:00",
+      "duration_ms": 2712
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 6583,
+      "content_hash": "a4ab549f4621b2076b9eea005706b3c24e2d9bbaefc4337fa9790cbea4a094d7",
+      "timestamp": "2026-08-18T08:39:42.065313+00:00",
+      "duration_ms": 955
+    }
+  ]
+}

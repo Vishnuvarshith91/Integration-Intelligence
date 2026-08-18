@@ -1,0 +1,84 @@
+{
+  "app_id": "devin",
+  "app_name": "Devin",
+  "category": "AI, Research and Media-native",
+  "description": "Evidence-driven research record for Devin",
+  "website": "https://devin.ai",
+  "hint_url": "https://developers.devin.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.devin.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.devin.com",
+      "excerpt": "",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:39:28.954480",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.devin.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.devin.com",
+      "excerpt": "Devin provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:39:28.954480",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.devin.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.devin.com",
+      "excerpt": "Devin exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:39:28.954480",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/jhacksman/OpenSCAD-MCP-Server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: jhacksman/OpenSCAD-MCP-Server (179 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:39:28.954480",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.devin.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.devin.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:39:28.954480",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 57.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:39:28.954480",
+  "research_run_id": "default-run"
+}

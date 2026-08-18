@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20260818_094405_f48e3e",
+  "mode": "LIVE",
+  "start_time": "2026-08-18T09:44:05.322905+00:00",
+  "end_time": "2026-08-18T09:44:34.938775+00:00",
+  "provider": "openrouter",
+  "model": "openrouter/free",
+  "app_count": 1,
+  "apps": [
+    "twenty"
+  ],
+  "sources_discovered": 3,
+  "sources_fetched": 3,
+  "evidence_count": 7,
+  "llm_calls": 41,
+  "verification_checks": 5,
+  "verdict": "needs_review",
+  "confidence": 0.97,
+  "failures": 0,
+  "human_review_count": 0
+}

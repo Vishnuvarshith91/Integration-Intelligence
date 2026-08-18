@@ -1,0 +1,121 @@
+{
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "CRM and Sales",
+  "description": "Evidence-backed live research record for HubSpot",
+  "website": "https://www.hubspot.com",
+  "hint_url": "https://developers.hubspot.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_types": [
+    "unknown"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready",
+  "blocker": null,
+  "evidence": [
+    {
+      "id": "EVID-0001",
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "HubSpot developer portal supporting OAuth2 authentication.",
+      "supports": "Verbatim excerpt supporting auth method(s): OAuth2",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0002",
+      "claim": "AccessModel",
+      "value": "self_serve_free",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "Extracted developer access model: self_serve_free",
+      "supports": "Developer credential access model determination",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0003",
+      "claim": "APISurface",
+      "value": "unknown (broad)",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "Extracted API types: unknown",
+      "supports": "API surface area and breadth classification",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0004",
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/baryhuang/mcp-hubspot",
+      "status_code": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "retrieval_method": "urllib",
+      "excerpt": "Community Model Context Protocol (MCP) server discovered on GitHub: baryhuang/mcp-hubspot (128 stars).",
+      "supports": "Model Context Protocol discovery evidence",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0005",
+      "claim": "Buildability",
+      "value": "ready",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "Buildability classification: ready. Blocker: None",
+      "supports": "Final buildability evaluation",
+      "relevance_score": 1.0
+    }
+  ],
+  "fetched_sources": [
+    {
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api/overview",
+      "domain": "developers.hubspot.com",
+      "http_status": 200,
+      "retrieved_at": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "official_docs",
+      "source_tier": "tier_1_official_docs",
+      "discovered_by": "search",
+      "fetch_method": "httpx",
+      "status": "FETCHED",
+      "content": "HubSpot developer portal supporting OAuth2 authentication."
+    }
+  ],
+  "confidence": 0.97,
+  "confidence_components": {},
+  "readiness_score": 72.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T07:29:26.518955+00:00",
+  "research_run_id": "default-run"
+}

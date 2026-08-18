@@ -1,0 +1,84 @@
+{
+  "app_id": "klaviyo",
+  "app_name": "Klaviyo",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Evidence-driven research record for Klaviyo",
+  "website": "https://www.klaviyo.com",
+  "hint_url": "https://developers.klaviyo.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "url": "https://developers.klaviyo.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.klaviyo.com",
+      "excerpt": "API Reference & Technical Guides | Klaviyo Developers Build personalized experiences that scale. Create apps and integrations using Klaviyo's API that help your business grow. Get started for free. Explore docs Join 300+ others who have integrated with Klaviyo Shopify logo Woo Commerce logo Gorgias ",
+      "supports": "Documentation confirms authentication via OAuth2.",
+      "retrieved_at": "2026-08-18T04:35:23.362282",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.klaviyo.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.klaviyo.com",
+      "excerpt": "Klaviyo provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:35:23.362282",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.klaviyo.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.klaviyo.com",
+      "excerpt": "Klaviyo exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:35:23.362282",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/mattcoatsworth/Klaviyo-MCP-Server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: mattcoatsworth/Klaviyo-MCP-Server (6 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:35:23.362282",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.klaviyo.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.klaviyo.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:35:23.362282",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 77.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:35:23.362282",
+  "research_run_id": "default-run"
+}

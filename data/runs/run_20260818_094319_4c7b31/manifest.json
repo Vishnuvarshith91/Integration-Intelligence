@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20260818_094319_4c7b31",
+  "mode": "LIVE",
+  "start_time": "2026-08-18T09:43:19.300117+00:00",
+  "end_time": "2026-08-18T09:43:49.549992+00:00",
+  "provider": "openrouter",
+  "model": "openrouter/free",
+  "app_count": 1,
+  "apps": [
+    "slack"
+  ],
+  "sources_discovered": 8,
+  "sources_fetched": 8,
+  "evidence_count": 8,
+  "llm_calls": 32,
+  "verification_checks": 5,
+  "verdict": "needs_review",
+  "confidence": 0.9,
+  "failures": 0,
+  "human_review_count": 0
+}

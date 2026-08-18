@@ -1,0 +1,2448 @@
+<!doctype html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Time Tracking Software With Invoicing | Harvest</title>
+    <link rel="shortcut icon" href="https://www.getharvest.com/hubfs/favicon.png">
+    <meta name="description" content="Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Besley:wght@400;500&amp;display=swap" rel="stylesheet">
+    
+    
+    
+    
+    
+<script src="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/215672317733/1782316867885/template_tracking-consent.min.js"></script>
+
+<!-- OneTrust Cookies Consent Notice start for www.getharvest.com -->
+<script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8" data-domain-script="7da14cd6-28e2-421a-b5f8-9eaf0352a642"></script>
+<!-- OneTrust Cookies Consent Notice end for www.getharvest.com -->
+
+<!-- When the user grants appropriate consent, enable Google Analytics 4 (getharvest.com) -->
+<script type="text/plain" class="optanon-category-C0002" async src="https://www.googletagmanager.com/gtag/js?id=G-JHNMFJ3JFZ"></script>
+<script type="text/plain" class="optanon-category-C0002">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JHNMFJ3JFZ');
+</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta property="og:description" content="Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.">
+    <meta property="og:title" content="Time Tracking Software With Invoicing | Harvest">
+    <meta name="twitter:description" content="Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.">
+    <meta name="twitter:title" content="Time Tracking Software With Invoicing | Harvest">
+
+    
+
+    
+    <style>
+a.cta_button{-moz-box-sizing:content-box !important;-webkit-box-sizing:content-box !important;box-sizing:content-box !important;vertical-align:middle}.hs-breadcrumb-menu{list-style-type:none;margin:0px 0px 0px 0px;padding:0px 0px 0px 0px}.hs-breadcrumb-menu-item{float:left;padding:10px 0px 10px 10px}.hs-breadcrumb-menu-divider:before{content:'›';padding-left:10px}.hs-featured-image-link{border:0}.hs-featured-image{float:right;margin:0 0 20px 20px;max-width:50%}@media (max-width: 568px){.hs-featured-image{float:none;margin:0;width:100%;max-width:100%}}.hs-screen-reader-text{clip:rect(1px, 1px, 1px, 1px);height:1px;overflow:hidden;position:absolute !important;width:1px}
+</style>
+
+<link rel="stylesheet" href="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/212009158930/1780648099490/template_homepage-2025.min.css">
+<link rel="stylesheet" href="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/212009344771/1785774410080/template_main.min.css">
+<link rel="stylesheet" href="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/212009158988/1780648108799/template_theme-overrides.min.css">
+<link rel="stylesheet" href="https://www.getharvest.com/hubfs/hub_generated/module_assets/1/212009344597/1785779054550/module_feature-grid.min.css">
+    <script src="//code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    
+    <link rel="canonical" href="https://www.getharvest.com">
+
+<!-- Block HubSpot tracking as early as possible -->
+<!-- HubSpot tracking should remain blocked until tracking consent is given -->
+<script>
+  (function () {
+    if (window.harvestConsentManagerLoaded) return;
+
+    window._hsq = window._hsq || [];
+    window._hsq.push(['doNotTrack']);
+
+    window.OptanonWrapper = window.OptanonWrapper || function () {};
+
+    function appendScript(attributes, text) {
+      var script = document.createElement('script');
+
+      Object.keys(attributes).forEach(function (name) {
+        script.setAttribute(name, attributes[name]);
+      });
+
+      if (text) {
+        script.text = text;
+      }
+
+      document.head.appendChild(script);
+    }
+
+    appendScript({
+      type: 'text/plain',
+      class: 'optanon-category-C0004'
+    }, [
+      'window._hsq = window._hsq || [];',
+      "window._hsq.push(['doNotTrack', { track: true }]);",
+      "window._hsq.push(['trackPageView']);"
+    ].join('\n'));
+
+    appendScript({
+      type: 'text/plain',
+      class: 'optanon-category-C0002',
+      async: '',
+      src: 'https://www.googletagmanager.com/gtag/js?id=G-JHNMFJ3JFZ'
+    });
+
+    appendScript({
+      type: 'text/plain',
+      class: 'optanon-category-C0002'
+    }, [
+      'window.dataLayer = window.dataLayer || [];',
+      'function gtag(){dataLayer.push(arguments);}',
+      "gtag('js', new Date());",
+      "gtag('config', 'G-JHNMFJ3JFZ');"
+    ].join('\n'));
+
+    appendScript({
+      src: 'https://cdn.cookielaw.org/scripttemplates/otSDKStub.js',
+      type: 'text/javascript',
+      charset: 'UTF-8',
+      'data-domain-script': '7da14cd6-28e2-421a-b5f8-9eaf0352a642'
+    });
+  })();
+</script>
+
+<meta name="theme-color" content="#1d1e1c">
+<link rel="icon" href="https://www.getharvest.com/hubfs/favicon.ico" sizes="any">
+<link rel="icon" href="https://www.getharvest.com/hubfs/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://www.getharvest.com/hubfs/apple-touch-icon.png">
+
+<script>
+  (function () {
+    const store_signup_landing_and_referrer_page_urls = function () {
+      const current_url = encodeURIComponent(location.href)
+      const referrer_url = encodeURIComponent(document.referrer)
+
+      set_persistent_cookie('lnd', current_url)
+      set_persistent_cookie('ref', referrer_url)
+
+      set_short_lived_cookie('final_lnd', current_url)
+      set_short_lived_cookie('final_ref', referrer_url)
+    }
+
+    const set_persistent_cookie = function (key, value) {
+      value = get_cookie(key) || value
+      let expires = new Date()
+      expires.setTime(expires.getTime() + 45 * 24 * 60 * 60 * 1000) // 45 days from now
+      set_cookie(key, value, expires)
+    }
+
+    const set_short_lived_cookie = function (key, value) {
+      if (!get_cookie(key)) {
+        let expires = new Date()
+        expires.setTime(expires.getTime() + 1 * 60 * 60 * 1000) // 1 hour from now
+        set_cookie(key, value, expires)
+      }
+    }
+
+    const get_cookie = function (key) {
+      return document.cookie.match('(^|;)\\s*' + key + '\\s*=\\s*([^;]+)')?.pop() || ''
+    }
+
+    const set_cookie = function (key, value, expires) {
+      if (value) {
+        document.cookie = key + '=' + value + '; expires=' + expires.toGMTString() + '; path=/; domain=' + location.hostname.replace(/^(www\.)/,'') + '; samesite=lax'
+      }
+    }
+
+    store_signup_landing_and_referrer_page_urls()
+  })()
+</script> 
+
+<script src="//d2wy8f7a9ursnm.cloudfront.net/v8/bugsnag.min.js"></script>
+<script type="module">
+  import BugsnagPerformance from '//d2wy8f7a9ursnm.cloudfront.net/v1/bugsnag-performance.min.js'
+  Bugsnag.start({
+    apiKey: 'aae1ba752d52c83d30c41e4d349ae2d0',
+    context: document.title,
+    onError: function (event) {
+      event.context = document.title
+
+      event.addMetadata('page', {
+        url: window.location.href,
+        path: window.location.pathname,
+        referrer: document.referrer,
+        title: document.title,
+        query: window.location.search
+      })
+    }
+  })
+
+  BugsnagPerformance.start({ apiKey: 'aae1ba752d52c83d30c41e4d349ae2d0' })
+</script>
+<meta property="og:image" content="https://www.getharvest.com/hubfs/featured-image-home%20(1).png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+
+<meta name="twitter:image" content="https://www.getharvest.com/hubfs/featured-image-home%20(1).png">
+
+
+<meta property="og:url" content="https://www.getharvest.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="content-language" content="en">
+
+
+
+
+
+<meta name="facebook-domain-verification" content="n77z911fdeef7rnc1qo63ez2s74zej">
+<meta name="facebook-domain-verification" content="m3fgjy8nyjmd0mw73bogogneogsr1g">
+    
+  <meta name="generator" content="HubSpot"></head>
+  <body>
+    <script>
+      window.pageData = {
+        pageName: "Homepage",
+        contentId: "47154399011",
+      }
+    </script>
+    <div class="body-wrapper font-smoothing   hs-content-id-47154399011 hs-site-page page ">
+      
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a href="#main-content" class="rb-nav-skip">Skip to content</a>
+
+<header class="rb-nav-wrap" role="banner">
+  <nav class="rb-nav" aria-label="Primary">
+    <div class="rb-nav-start">
+      <a href="/" class="rb-nav-logo" aria-label="Harvest home">
+        <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/harvest-logo-rebrand.svg" alt="Harvest" width="142" height="28">
+      </a>
+
+      <ul class="rb-nav-links" role="list">
+        
+          <li class="rb-nav-item rb-nav-item--has-menu">
+            
+              <button type="button" class="rb-nav-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Features</span>
+                
+  <svg class="rb-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+    <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+
+              </button>
+              
+  
+    <div class="rb-nav-panel" role="menu">
+      
+        
+  <div class="rb-nav-col" style="width: 288px;">
+    
+      <p class="rb-nav-col-label">Features</p>
+    
+    
+      
+      
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+      
+      
+      
+      
+      <ul class="rb-nav-sublist" role="list">
+        
+          <li>
+  <a href="/features/time-tracking-software" class="rb-nav-sublink rb-nav-sublink--with-icon">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/clock.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Time tracking</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/features/reports-and-analysis" class="rb-nav-sublink rb-nav-sublink--with-icon">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/bar-chart.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Reporting &amp; Analysis</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/features/invoicing-and-payments" class="rb-nav-sublink rb-nav-sublink--with-icon">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/invoice.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Invoicing &amp; Payments</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/forecast" class="rb-nav-sublink rb-nav-sublink--with-icon">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/forecast.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Harvest Forecast</span>
+  </a>
+</li>
+        
+      </ul>
+    
+    
+    
+      <a href="/features" class="rb-nav-panel-cta">Features overview</a>
+    
+  </div>
+
+      
+        
+  <div class="rb-nav-col" style="width: 220px;">
+    
+      <p class="rb-nav-col-label">Apps &amp; integrations</p>
+    
+    
+      
+      
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+      
+      
+      
+      
+      <ul class="rb-nav-sublist" role="list">
+        
+          <li>
+  <a href="/integrations/asana" class="rb-nav-sublink rb-nav-sublink--with-icon rb-nav-sublink--brand">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/asana.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Asana</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/integrations/slack" class="rb-nav-sublink rb-nav-sublink--with-icon rb-nav-sublink--brand">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/slack.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Slack</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/integrations/stripe" class="rb-nav-sublink rb-nav-sublink--with-icon rb-nav-sublink--brand">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/icons/nav/stripe.svg" alt="" class="rb-nav-sublink-icon" loading="lazy">
+    
+    <span class="rb-nav-sublink-text">Stripe</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/integrations" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">All integrations</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/apps" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Desktop &amp; Mobile apps</span>
+  </a>
+</li>
+        
+      </ul>
+    
+    
+    
+  </div>
+
+      
+    </div>
+  
+
+            
+          </li>
+        
+          <li class="rb-nav-item rb-nav-item--has-menu">
+            
+              <button type="button" class="rb-nav-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Solutions</span>
+                
+  <svg class="rb-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+    <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+
+              </button>
+              
+  
+    <div class="rb-nav-panel" role="menu">
+      
+        
+  <div class="rb-nav-col" style="width: 472px;">
+    
+      <p class="rb-nav-col-label">Industries</p>
+    
+    
+      
+      
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+      
+      
+      
+      
+      <ul class="rb-nav-sublist rb-nav-sublist--cols-2" role="list">
+        
+          <li>
+  <a href="/time-tracking-software-advertising" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Advertising &amp; Marketing</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/architecture-time-tracking-software" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Architecture</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/construction-time-tracking-app" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Construction</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/legal-time-tracking-software" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Law Firms</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/accounting-time-tracking-software" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Accounting &amp; Finance</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/consulting-time-tracking-software" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Consulting &amp; IT</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/time-tracking-software-design" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Design Teams</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/software-development-time-tracking" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Software Development</span>
+  </a>
+</li>
+        
+      </ul>
+    
+    
+    
+      <a href="/why-harvest" class="rb-nav-panel-cta">Solutions overview</a>
+    
+  </div>
+
+      
+        
+  <div class="rb-nav-col rb-nav-col--divider" style="width: 220px;">
+    
+      <p class="rb-nav-col-label">Explore Harvest</p>
+    
+    
+      
+      
+      
+        
+        
+      
+        
+        
+      
+      
+      
+      
+      
+      <ul class="rb-nav-sublist" role="list">
+        
+          <li>
+  <a href="/customers" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Customer stories</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/webinars" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Join a webinar</span>
+  </a>
+</li>
+        
+      </ul>
+    
+    
+      
+  <a href="/contact-harvest-sales" class="rb-nav-featured rb-nav-featured--textured">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/backgrounds/bg_orange.svg" alt="" class="rb-nav-featured-bg" loading="lazy">
+    
+    <div class="rb-nav-featured-content">
+      <div class="rb-nav-featured-header">
+        
+        <p class="rb-nav-featured-title">Onboarding a 50+ person team?</p>
+      </div>
+      
+    </div>
+    <span class="rb-nav-featured-cta">Contact sales</span>
+  </a>
+
+    
+    
+  </div>
+
+      
+    </div>
+  
+
+            
+          </li>
+        
+          <li class="rb-nav-item rb-nav-item--has-menu">
+            
+              <button type="button" class="rb-nav-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Resources</span>
+                
+  <svg class="rb-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+    <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  </svg>
+
+              </button>
+              
+  
+    <div class="rb-nav-panel" role="menu">
+      
+        
+  <div class="rb-nav-col" style="width: 220px;">
+    
+      <p class="rb-nav-col-label">Resources</p>
+    
+    
+      
+      
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+        
+        
+      
+      
+      
+      
+      
+      <ul class="rb-nav-sublist" role="list">
+        
+          <li>
+  <a href="/blog" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Blog</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/webinars" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Webinars</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/resources" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Guides &amp; Templates</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="https://support.getharvest.com/hc/en-us" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Help Center</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/add-time-tracking" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Developer Documentation</span>
+  </a>
+</li>
+        
+          <li>
+  <a href="/invoice-template" class="rb-nav-sublink">
+    
+    <span class="rb-nav-sublink-text">Invoice Template</span>
+  </a>
+</li>
+        
+      </ul>
+    
+    
+    
+  </div>
+
+      
+        
+  <div class="rb-nav-col rb-nav-col--divider" style="width: 336px;">
+    
+      <p class="rb-nav-col-label">Report</p>
+    
+    
+    
+      
+  <a href="/2025-state-of-professional-services-report" class="rb-nav-featured rb-nav-featured--textured">
+    
+      <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/backgrounds/bg_beige.svg" alt="" class="rb-nav-featured-bg" loading="lazy">
+    
+    <div class="rb-nav-featured-content">
+      <div class="rb-nav-featured-header">
+        
+          <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/megamenu/state-of-professional-services-menu.png" alt="" class="rb-nav-featured-thumb" loading="lazy">
+        
+        <p class="rb-nav-featured-title">The State of Professional Service</p>
+      </div>
+      
+        <p class="rb-nav-featured-desc">Learn how firms are navigating growth, efficiency, and profitability in today's landscape.</p>
+      
+    </div>
+    <span class="rb-nav-featured-cta">Get the report</span>
+  </a>
+
+    
+    
+  </div>
+
+      
+    </div>
+  
+
+            
+          </li>
+        
+          <li class="rb-nav-item">
+            
+              <a href="/pricing" class="rb-nav-link">Pricing</a>
+            
+          </li>
+        
+      </ul>
+    </div>
+
+    <div class="rb-nav-end">
+      <a href="https://id.getharvest.com/harvest/sign_in" class="rb-nav-link rb-nav-link--quiet" data-pico="{&quot;name&quot;:&quot;header_desktop_sign_in_clicked&quot;,&quot;params&quot;:{}}">Log in</a>
+      <a href="/contact-harvest-sales" class="rb-nav-btn rb-nav-btn--ghost">Contact sales</a>
+      <a href="/signup" class="rb-nav-btn rb-nav-btn--primary">Try Harvest free</a>
+      <button type="button" class="rb-nav-mobile-toggle" aria-controls="rb-nav-mobile" aria-expanded="false" aria-label="Open menu">
+        <span class="rb-nav-mobile-toggle-bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </nav>
+
+  
+  <div class="rb-nav-mobile" id="rb-nav-mobile" hidden>
+    <div class="rb-nav-mobile-scroll">
+      <ul class="rb-nav-mobile-list" role="list">
+        
+          <li class="rb-nav-mobile-item rb-nav-mobile-item--has-menu">
+            
+              <button type="button" class="rb-nav-mobile-trigger" aria-expanded="false">
+                <span>Features</span>
+                <svg class="rb-nav-mobile-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              
+  <ul class="rb-nav-mobile-sublist" role="list">
+    
+      
+        
+          <li><a href="/features/time-tracking-software" class="rb-nav-mobile-sublink">Time tracking</a></li>
+        
+          <li><a href="/features/reports-and-analysis" class="rb-nav-mobile-sublink">Reporting &amp; Analysis</a></li>
+        
+          <li><a href="/features/invoicing-and-payments" class="rb-nav-mobile-sublink">Invoicing &amp; Payments</a></li>
+        
+          <li><a href="/forecast" class="rb-nav-mobile-sublink">Harvest Forecast</a></li>
+        
+      
+      
+        <li><a href="/features" class="rb-nav-mobile-sublink rb-nav-mobile-sublink--cta">Features overview</a></li>
+      
+    
+      
+        
+          <li><a href="/integrations/asana" class="rb-nav-mobile-sublink">Asana</a></li>
+        
+          <li><a href="/integrations/slack" class="rb-nav-mobile-sublink">Slack</a></li>
+        
+          <li><a href="/integrations/stripe" class="rb-nav-mobile-sublink">Stripe</a></li>
+        
+          <li><a href="/integrations" class="rb-nav-mobile-sublink">All integrations</a></li>
+        
+          <li><a href="/apps" class="rb-nav-mobile-sublink">Desktop &amp; Mobile apps</a></li>
+        
+      
+      
+    
+  </ul>
+
+            
+          </li>
+        
+          <li class="rb-nav-mobile-item rb-nav-mobile-item--has-menu">
+            
+              <button type="button" class="rb-nav-mobile-trigger" aria-expanded="false">
+                <span>Solutions</span>
+                <svg class="rb-nav-mobile-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              
+  <ul class="rb-nav-mobile-sublist" role="list">
+    
+      
+        
+          <li><a href="/time-tracking-software-advertising" class="rb-nav-mobile-sublink">Advertising &amp; Marketing</a></li>
+        
+          <li><a href="/architecture-time-tracking-software" class="rb-nav-mobile-sublink">Architecture</a></li>
+        
+          <li><a href="/construction-time-tracking-app" class="rb-nav-mobile-sublink">Construction</a></li>
+        
+          <li><a href="/legal-time-tracking-software" class="rb-nav-mobile-sublink">Law Firms</a></li>
+        
+          <li><a href="/accounting-time-tracking-software" class="rb-nav-mobile-sublink">Accounting &amp; Finance</a></li>
+        
+          <li><a href="/consulting-time-tracking-software" class="rb-nav-mobile-sublink">Consulting &amp; IT</a></li>
+        
+          <li><a href="/time-tracking-software-design" class="rb-nav-mobile-sublink">Design Teams</a></li>
+        
+          <li><a href="/software-development-time-tracking" class="rb-nav-mobile-sublink">Software Development</a></li>
+        
+      
+      
+        <li><a href="/why-harvest" class="rb-nav-mobile-sublink rb-nav-mobile-sublink--cta">Solutions overview</a></li>
+      
+    
+      
+        
+          <li><a href="/customers" class="rb-nav-mobile-sublink">Customer stories</a></li>
+        
+          <li><a href="/webinars" class="rb-nav-mobile-sublink">Join a webinar</a></li>
+        
+      
+      
+    
+  </ul>
+
+            
+          </li>
+        
+          <li class="rb-nav-mobile-item rb-nav-mobile-item--has-menu">
+            
+              <button type="button" class="rb-nav-mobile-trigger" aria-expanded="false">
+                <span>Resources</span>
+                <svg class="rb-nav-mobile-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                  <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              
+  <ul class="rb-nav-mobile-sublist" role="list">
+    
+      
+        
+          <li><a href="/blog" class="rb-nav-mobile-sublink">Blog</a></li>
+        
+          <li><a href="/webinars" class="rb-nav-mobile-sublink">Webinars</a></li>
+        
+          <li><a href="/resources" class="rb-nav-mobile-sublink">Guides &amp; Templates</a></li>
+        
+          <li><a href="https://support.getharvest.com/hc/en-us" class="rb-nav-mobile-sublink">Help Center</a></li>
+        
+          <li><a href="/add-time-tracking" class="rb-nav-mobile-sublink">Developer Documentation</a></li>
+        
+          <li><a href="/invoice-template" class="rb-nav-mobile-sublink">Invoice Template</a></li>
+        
+      
+      
+    
+      
+      
+    
+  </ul>
+
+            
+          </li>
+        
+          <li class="rb-nav-mobile-item">
+            
+              <a href="/pricing" class="rb-nav-mobile-link">Pricing</a>
+            
+          </li>
+        
+      </ul>
+      <div class="rb-nav-mobile-actions">
+        <a href="https://id.getharvest.com/harvest/sign_in" class="rb-nav-mobile-action" data-pico="{&quot;name&quot;:&quot;header_mobile_sign_in_clicked&quot;,&quot;params&quot;:{}}">Log in</a>
+        <a href="/contact-harvest-sales" class="rb-nav-btn rb-nav-btn--ghost">Contact sales</a>
+        <a href="/signup" class="rb-nav-btn rb-nav-btn--primary">Try Harvest free</a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="rb-nav-spacer" aria-hidden="true"></div>
+
+<script>
+  (function () {
+    var toggle = document.querySelector('.rb-nav-mobile-toggle');
+    var drawer = document.getElementById('rb-nav-mobile');
+    if (!toggle || !drawer) return;
+
+    toggle.addEventListener('click', function () {
+      var isOpen = toggle.getAttribute('aria-expanded') === 'true';
+      var next = !isOpen;
+      toggle.setAttribute('aria-expanded', String(next));
+      toggle.setAttribute('aria-label', next ? 'Close menu' : 'Open menu');
+      drawer.toggleAttribute('hidden', !next);
+      document.body.classList.toggle('rb-nav-mobile-open', next);
+      /* Mirror the class onto <html> so the document scroll lock in
+         _header-rebrand.css (`html.rb-nav-mobile-open { overflow: hidden }`)
+         can fire. The body-only lock isn't enough — the document
+         scrollbar lives on the html element on most browsers. */
+      document.documentElement.classList.toggle('rb-nav-mobile-open', next);
+    });
+
+    drawer.querySelectorAll('.rb-nav-mobile-trigger').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        btn.parentElement.classList.toggle('rb-nav-mobile-item--open', !expanded);
+      });
+    });
+  })();
+
+  /* Desktop mega-menu: enforce single-panel-at-a-time.
+     The panel is purely CSS-driven (`:hover` OR `:focus-within` on the
+     parent `.rb-nav-item--has-menu`). After a user clicks a trigger,
+     the button keeps focus, which keeps that panel painted via
+     :focus-within. Hovering a different item then paints a second
+     panel via :hover — both visible at once.
+     Drop focus from the previously-clicked trigger as soon as the
+     cursor enters a different menu item, so only the hovered panel
+     remains. Keyboard navigation is unaffected (no mouse, no
+     mouseenter). */
+  (function () {
+    var items = document.querySelectorAll('.rb-nav-item--has-menu');
+    if (!items.length) return;
+
+    items.forEach(function (item) {
+      item.addEventListener('mouseenter', function () {
+        var focused = document.activeElement;
+        if (focused
+            && focused.classList
+            && focused.classList.contains('rb-nav-trigger')
+            && !item.contains(focused)) {
+          focused.blur();
+        }
+      });
+    });
+  })();
+
+</script>
+
+
+      
+
+<main id="main-content" class="homepage body-container-wrapper">
+  <div class="body-container">
+    <section id="homepage-hero-2025" class="font-smoothing croB">
+      <div class="content-wrapper first-wrapper">
+        <div class="hero-columns">
+        <div class="hero-text">
+            
+            <h1 class="hero-headline">
+              <span class="hero-headline-line">Turn hours into</span>
+              <span class="hero-headline-line"><span class="profit-underline" id="hero-rotating-word" translate="no">profit</span></span>
+            </h1>
+            <p class="subheading">Harvest helps professional teams track time, bill clients, optimize team time, and measure performance with confidence.</p>
+
+          <div class="trial-actions">
+            <form action="https://www.getharvest.com/signup" accept-charset="UTF-8" method="get" class="email-signup-form">
+              <input type="email" name="email" id="email" placeholder="Your work email" class="email-signup-address">
+              <input type="submit" value="Get started for free" class="button button-trial email-signup-submit" data-disable-with="Get Started">
+            </form>
+            <div class="trial-terms">
+              <ul class="trial-terms-list checked-items">
+                <li>Free 30-day trial</li>
+                <li>No credit card</li>
+                <li>Cancel anytime</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+          <div id="hero-images">
+            <div class="hero-image primary">
+              <div class="video-wrapper wistia">
+                
+                <div class="wistia-wrapper">
+                  <video id="homepage-hiw-2025" src="https://www.getharvest.com/hubfs/Imported_Blog_Media/Harvest_HeroVideo_1700x1080_20s_Webm_EN.webm" autoplay muted loop playsinline preload="auto"></video>
+
+                  <div class="custom-play-overlay">
+                    <button type="button" class="custom-play-button" id="custom-play-button-2025" aria-label="Unmute video">
+                      
+                      <svg class="play-symbol icon-muted" width="18" height="18" viewbox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor" />
+                        <path d="M16 9l4 6M20 9l-4 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                      <svg class="play-symbol icon-unmuted" width="18" height="18" viewbox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M11 5 6 9H3v6h3l5 4V5z" fill="currentColor" />
+                        <path d="M16 8a5 5 0 0 1 0 8M19 5a9 9 0 0 1 0 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                      <span class="play-text">Unmute</span>
+                    </button>
+                  </div>
+                </div>
+
+                <script>
+                  (function () {
+                    const player = document.getElementById("homepage-hiw-2025");
+                    const overlay = document.querySelector("#hero-images .custom-play-overlay");
+                    const btn = document.getElementById("custom-play-button-2025");
+                    if (!player || !overlay || !btn) return;
+                    const label = btn.querySelector(".play-text");
+
+                    /* Browsers block unmuted autoplay — the video has to
+                       start muted. We render the button to reflect the
+                       CURRENT state (muted → show "Unmute", unmuted →
+                       show "Mute") and swap the speaker icon via the
+                       `.is-muted` class. */
+                    const render = () => {
+                      const muted = player.muted;
+                      btn.classList.toggle("is-muted", muted);
+                      btn.setAttribute("aria-label", muted ? "Unmute video" : "Mute video");
+                      if (label) label.textContent = muted ? "Unmute" : "Mute";
+                    };
+                    render();
+
+                    overlay.addEventListener("click", (e) => {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      player.muted = !player.muted;
+                      if (!player.muted) { try { player.play(); } catch (_) {} }
+                      render();
+                    });
+
+                    /* Keep UI in sync if the video's mute state changes
+                       from outside our handler (e.g. native controls). */
+                    player.addEventListener("volumechange", render);
+                  })();
+                </script>
+              </div>
+            </div>
+          </div>
+        </div>
+
+          <div class="customer-logos desktop-only">
+            <div class="trust-line">
+            <p>Over 70,000 companies use Harvest to turn tracked hours into paid invoices</p>
+            </div>
+            <div class="customer-logo-row">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-vw.svg?noresize" height="50" alt="Volkswagen">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-fedex.svg?noresize" height="50" alt="FedEx">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-restoration.svg?noresize" height="50" alt="Restoration Hardware">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-aclu.svg?noresize" height="50" alt="ACLU">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-soho-house.svg?noresize" height="50" alt="Soho House">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-dominos.svg?noresize" height="50" alt="Domino's">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-the-sphere.svg?noresize" height="50" alt="Sphere">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-claires.svg?noresize" height="50" alt="Claire's">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/customer-logos/logo-yale.svg?noresize" height="50" alt="Yale">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="optional-feature-grid" class="croB">
+      <div class="content-wrapper">
+        <div class="feature-grid-header">
+          <h2 class="section-heading">All your workflows in one platform</h2>
+          <div class="feature-grid-arrows">
+            <button class="feature-grid-arrow feature-grid-arrow-prev" type="button" aria-label="Previous workflows">
+              <svg width="18" height="18" viewbox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+                <path d="M15 9 H3 M8 4 L3 9 L8 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="feature-grid-arrow feature-grid-arrow-next" type="button" aria-label="Next workflows">
+              <svg width="18" height="18" viewbox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" focusable="false" aria-hidden="true">
+                <path d="M3 9 H15 M10 4 L15 9 L10 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="hs_cos_wrapper_feature-grid" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><div class="feature-grid grid-3" style="">
+  
+    
+      
+    
+    
+      
+    
+
+    
+    
+    
+
+    
+      <a href="/features/time-tracking-software" class="full-card-link">
+    
+    <div class="feature-block warm ">
+        <div class="feature-header">
+        
+          <img src="https://www.getharvest.com/hubfs/Group%20636.svg" alt="Group 636" width="95" height="69">
+        
+          <h3>
+            <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_text" data-hs-cos-field="feature_title">Track</div>
+          </h3>
+        </div>
+        <div class="feature-description">
+          <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="feature_description"><p class="feature-subtitle">Log hours your way, on any device</p><p class="feature-body">One-click timers, weekly and daily timesheets, or track directly from your connected calendar — on desktop, mobile, or browser.</p><p class="learn-more-text">Learn more</p></div>
+        </div>
+        
+    </div>
+    
+      </a>
+    
+  
+    
+      
+    
+    
+      
+    
+
+    
+    
+    
+
+    
+      <a href="/features/reports-and-analysis" class="full-card-link">
+    
+    <div class="feature-block warm ">
+        <div class="feature-header">
+        
+          <img src="https://www.getharvest.com/hubfs/frame-204974777.svg" alt="frame-204974777" width="110" height="110">
+        
+          <h3>
+            <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_text" data-hs-cos-field="feature_title">Review</div>
+          </h3>
+        </div>
+        <div class="feature-description">
+          <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="feature_description"><p class="feature-subtitle">See where every hour goes — and what it’s worth</p><p class="feature-body">Analyze time spent, keep projects profitable with built-in profitability and utilization metrics, and improve planning with visual breakdowns by team, project, or client.</p><p class="learn-more-text">Learn more</p></div>
+        </div>
+        
+    </div>
+    
+      </a>
+    
+  
+    
+      
+    
+    
+      
+    
+
+    
+    
+    
+
+    
+      <a href="/features/invoicing-and-payments" class="full-card-link">
+    
+    <div class="feature-block warm ">
+        <div class="feature-header">
+        
+          <img src="https://www.getharvest.com/hubfs/wf-organize.svg" alt="wf-organize" width="110" height="110">
+        
+          <h3>
+            <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_text" data-hs-cos-field="feature_title">Bill</div>
+          </h3>
+        </div>
+        <div class="feature-description">
+          <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="feature_description"><p class="feature-subtitle">From tracked time to getting paid, without the busywork</p><p class="feature-body">Create polished invoices, track receivables, run payroll from logged hours, or simply export billable data to your accounting tools.</p><p class="learn-more-text">Learn more</p></div>
+        </div>
+        
+    </div>
+    
+      </a>
+    
+  
+    
+      
+    
+    
+      
+    
+
+    
+    
+    
+
+    
+      <a href="/" class="full-card-link">
+    
+    <div class="feature-block warm ">
+        <div class="feature-header">
+        
+          <img src="https://www.getharvest.com/hubfs/wf-bill.svg" alt="wf-bill" width="110" height="110">
+        
+          <h3>
+            <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_text" data-hs-cos-field="feature_title">Organize</div>
+          </h3>
+        </div>
+        <div class="feature-description">
+          <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="feature_description"><p class="feature-subtitle">Your clients, projects, and tasks — all structured and connected</p><p class="feature-body">Set up your work hierarchy so every hour your team tracks has a clear home and purpose.</p><p class="learn-more-text">Learn more</p></div>
+        </div>
+        
+    </div>
+    
+      </a>
+    
+  
+    
+      
+    
+    
+      
+    
+
+    
+    
+    
+
+    
+      <a href="/" class="full-card-link">
+    
+    <div class="feature-block warm ">
+        <div class="feature-header">
+        
+          <img src="https://www.getharvest.com/hubfs/frame-204974778-2.svg" alt="frame-204974778-2" width="110" height="110">
+        
+          <h3>
+            <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_text" data-hs-cos-field="feature_title">Manage</div>
+          </h3>
+        </div>
+        <div class="feature-description">
+          <div id="hs_cos_wrapper_feature-grid_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="feature_description"><p class="feature-subtitle">Stay on top of what your team is doing</p><p class="feature-body">Approve timesheets and expenses, see team capacity and utilization in real time, assign people to projects, and balance workloads.</p><p class="learn-more-text">Learn more</p></div>
+        </div>
+        
+    </div>
+    
+      </a>
+    
+  
+</div></div>
+      </div>
+    </section>
+
+    
+    <div id="hs_cos_wrapper_stacked-slideshow-tabs" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+<section class="ss-tabs-section" data-ss-tabs data-rotation-ms="4000">
+  
+  <div class="content-wrapper">
+    <div class="ss-tabs-heading">
+      <div id="hs_cos_wrapper_stacked-slideshow-tabs_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="ss_heading"><h2>Everything you need to run a profitable business</h2></div>
+    </div>
+
+    
+      <div class="ss-tabs-bar" role="tablist" aria-label="Feature categories">
+        
+          
+          <button type="button" role="tab" class="ss-tab is-active" id="ss-tab-stacked-slideshow-tabs-0" aria-controls="ss-panel-stacked-slideshow-tabs-0" aria-selected="true" tabindex="0" data-ss-tab-index="0">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/timer-1.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Time tracking</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-1" aria-controls="ss-panel-stacked-slideshow-tabs-1" aria-selected="false" tabindex="-1" data-ss-tab-index="1">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/receipt-1.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Expenses</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-2" aria-controls="ss-panel-stacked-slideshow-tabs-2" aria-selected="false" tabindex="-1" data-ss-tab-index="2">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/bar-chart-alt.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Reporting</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-3" aria-controls="ss-panel-stacked-slideshow-tabs-3" aria-selected="false" tabindex="-1" data-ss-tab-index="3">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/scan-text.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Invoicing</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-4" aria-controls="ss-panel-stacked-slideshow-tabs-4" aria-selected="false" tabindex="-1" data-ss-tab-index="4">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/calculate-1.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Budgets</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-5" aria-controls="ss-panel-stacked-slideshow-tabs-5" aria-selected="false" tabindex="-1" data-ss-tab-index="5">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/user-transfer.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Team management</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-6" aria-controls="ss-panel-stacked-slideshow-tabs-6" aria-selected="false" tabindex="-1" data-ss-tab-index="6">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/folder-copy.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Organize</span>
+          </button>
+        
+          
+          <button type="button" role="tab" class="ss-tab" id="ss-tab-stacked-slideshow-tabs-7" aria-controls="ss-panel-stacked-slideshow-tabs-7" aria-selected="false" tabindex="-1" data-ss-tab-index="7">
+            
+              <img class="ss-tab-icon" src="https://www.getharvest.com/hubfs/calendar-event.svg" alt="" loading="lazy" width="20" height="20">
+            
+            <span class="ss-tab-label">Plan</span>
+          </button>
+        
+      </div>
+
+      <div class="ss-tabs-panels">
+        
+          
+          <div class="ss-panel is-active" id="ss-panel-stacked-slideshow-tabs-0" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-0" aria-hidden="false">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Time tracking that doesn't feel like work</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Timer</span>
+                      
+                        <span class="ss-panel-item-desc">Track work hours in real time from any device.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Timesheet</span>
+                      
+                        <span class="ss-panel-item-desc">Enter time in a daily or weekly view.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Calendar</span>
+                      
+                        <span class="ss-panel-item-desc">Connect your calendar and log time from events.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Submissions</span>
+                      
+                        <span class="ss-panel-item-desc">Submit timesheets for approval.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Item title</span>
+                      
+                        <span class="ss-panel-item-desc">Item description.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Time.png?width=1556&amp;height=948&amp;name=Time.png" alt="Time" loading="eager" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Time.png?width=778&amp;height=474&amp;name=Time.png 778w, https://www.getharvest.com/hs-fs/hubfs/Time.png?width=1556&amp;height=948&amp;name=Time.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Time.png?width=2334&amp;height=1422&amp;name=Time.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Time.png?width=3112&amp;height=1896&amp;name=Time.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Time.png?width=3890&amp;height=2370&amp;name=Time.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Time.png?width=4668&amp;height=2844&amp;name=Time.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-1" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-1" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Expenses that stay under control</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Log expenses</span>
+                      
+                        <span class="ss-panel-item-desc">Record costs per project with categories.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Receipts</span>
+                      
+                        <span class="ss-panel-item-desc">Attach photos or files as proof.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Reimbursements</span>
+                      
+                        <span class="ss-panel-item-desc">Submit and approve expense claims.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Invoices</span>
+                      
+                        <span class="ss-panel-item-desc">Roll billable expenses into client invoices automatically.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=1556&amp;height=948&amp;name=Expense.png" alt="Expense" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=778&amp;height=474&amp;name=Expense.png 778w, https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=1556&amp;height=948&amp;name=Expense.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=2334&amp;height=1422&amp;name=Expense.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=3112&amp;height=1896&amp;name=Expense.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=3890&amp;height=2370&amp;name=Expense.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Expense.png?width=4668&amp;height=2844&amp;name=Expense.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-2" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-2" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Reports that drive better decisions</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Time reports</span>
+                      
+                        <span class="ss-panel-item-desc">See where every billable hour goes.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Project profitability</span>
+                      
+                        <span class="ss-panel-item-desc">Track margins as work progresses.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Team utilization</span>
+                      
+                        <span class="ss-panel-item-desc">Spot capacity gaps before they hurt.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Custom exports</span>
+                      
+                        <span class="ss-panel-item-desc">Send data to your accounting tools.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=1556&amp;height=948&amp;name=Profitability.png" alt="Profitability" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=778&amp;height=474&amp;name=Profitability.png 778w, https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=1556&amp;height=948&amp;name=Profitability.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=2334&amp;height=1422&amp;name=Profitability.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=3112&amp;height=1896&amp;name=Profitability.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=3890&amp;height=2370&amp;name=Profitability.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Profitability.png?width=4668&amp;height=2844&amp;name=Profitability.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-3" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-3" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Invoices that get paid faster</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Auto-generated</span>
+                      
+                        <span class="ss-panel-item-desc">Build invoices from tracked time and expenses.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Online payments</span>
+                      
+                        <span class="ss-panel-item-desc">Clients pay directly from the invoice.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Reminders</span>
+                      
+                        <span class="ss-panel-item-desc">Automatic follow-ups on overdue payments.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Recurring</span>
+                      
+                        <span class="ss-panel-item-desc">Set up retainers that bill on schedule.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=1556&amp;height=948&amp;name=Invoice.png" alt="Invoice" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=778&amp;height=474&amp;name=Invoice.png 778w, https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=1556&amp;height=948&amp;name=Invoice.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=2334&amp;height=1422&amp;name=Invoice.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=3112&amp;height=1896&amp;name=Invoice.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=3890&amp;height=2370&amp;name=Invoice.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Invoice.png?width=4668&amp;height=2844&amp;name=Invoice.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-4" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-4" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Budgets that flag risk early</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Hours or fees</span>
+                      
+                        <span class="ss-panel-item-desc">Budget by time spent or amount billed.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Live alerts</span>
+                      
+                        <span class="ss-panel-item-desc">Get notified before you go over.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Project rollups</span>
+                      
+                        <span class="ss-panel-item-desc">Compare estimated vs actual at a glance.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Retainer tracking</span>
+                      
+                        <span class="ss-panel-item-desc">Monitor consumption against the agreement.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/budget.png?width=1556&amp;height=948&amp;name=budget.png" alt="budget" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/budget.png?width=778&amp;height=474&amp;name=budget.png 778w, https://www.getharvest.com/hs-fs/hubfs/budget.png?width=1556&amp;height=948&amp;name=budget.png 1556w, https://www.getharvest.com/hs-fs/hubfs/budget.png?width=2334&amp;height=1422&amp;name=budget.png 2334w, https://www.getharvest.com/hs-fs/hubfs/budget.png?width=3112&amp;height=1896&amp;name=budget.png 3112w, https://www.getharvest.com/hs-fs/hubfs/budget.png?width=3890&amp;height=2370&amp;name=budget.png 3890w, https://www.getharvest.com/hs-fs/hubfs/budget.png?width=4668&amp;height=2844&amp;name=budget.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-5" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-5" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Manage your team without micromanaging</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Roles and rates</span>
+                      
+                        <span class="ss-panel-item-desc">Assign per-person billing rates and access.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Capacity planning</span>
+                      
+                        <span class="ss-panel-item-desc">See who's overloaded or under-allocated.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Approvals</span>
+                      
+                        <span class="ss-panel-item-desc">Review submitted timesheets in one place.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Permissions</span>
+                      
+                        <span class="ss-panel-item-desc">Control what each teammate can see and do.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=1556&amp;height=948&amp;name=team%20management.png" alt="team management" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=778&amp;height=474&amp;name=team%20management.png 778w, https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=1556&amp;height=948&amp;name=team%20management.png 1556w, https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=2334&amp;height=1422&amp;name=team%20management.png 2334w, https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=3112&amp;height=1896&amp;name=team%20management.png 3112w, https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=3890&amp;height=2370&amp;name=team%20management.png 3890w, https://www.getharvest.com/hs-fs/hubfs/team%20management.png?width=4668&amp;height=2844&amp;name=team%20management.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-6" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-6" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Organize work the way your team thinks</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Clients</span>
+                      
+                        <span class="ss-panel-item-desc">Group projects by client for clean reporting.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Projects</span>
+                      
+                        <span class="ss-panel-item-desc">Define scope, billing method, and rates.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Tasks</span>
+                      
+                        <span class="ss-panel-item-desc">Break work into trackable activities.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Tags</span>
+                      
+                        <span class="ss-panel-item-desc">Slice and dice with custom labels.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=1556&amp;height=948&amp;name=Organize.png" alt="Organize" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=778&amp;height=474&amp;name=Organize.png 778w, https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=1556&amp;height=948&amp;name=Organize.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=2334&amp;height=1422&amp;name=Organize.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=3112&amp;height=1896&amp;name=Organize.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=3890&amp;height=2370&amp;name=Organize.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Organize.png?width=4668&amp;height=2844&amp;name=Organize.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+          
+          <div class="ss-panel" id="ss-panel-stacked-slideshow-tabs-7" role="tabpanel" aria-labelledby="ss-tab-stacked-slideshow-tabs-7" aria-hidden="true">
+            <div class="ss-panel-text">
+              
+                <p class="ss-panel-subheading">Plan ahead with confidence</p>
+              
+              
+                <ul class="ss-panel-items">
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Forecasting</span>
+                      
+                        <span class="ss-panel-item-desc">Project upcoming workload and revenue.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Scheduling</span>
+                      
+                        <span class="ss-panel-item-desc">Map people to projects across weeks.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Time off</span>
+                      
+                        <span class="ss-panel-item-desc">Account for holidays and PTO automatically.</span>
+                      
+                    </li>
+                  
+                    <li class="ss-panel-item">
+                      <span class="ss-panel-item-title">Scenarios</span>
+                      
+                        <span class="ss-panel-item-desc">Model what-ifs before committing.</span>
+                      
+                    </li>
+                  
+                </ul>
+              
+            </div>
+            <div class="ss-panel-media">
+              
+                <img src="https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=1556&amp;height=948&amp;name=Plan.png" alt="Plan" loading="lazy" width="1556" height="948" srcset="https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=778&amp;height=474&amp;name=Plan.png 778w, https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=1556&amp;height=948&amp;name=Plan.png 1556w, https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=2334&amp;height=1422&amp;name=Plan.png 2334w, https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=3112&amp;height=1896&amp;name=Plan.png 3112w, https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=3890&amp;height=2370&amp;name=Plan.png 3890w, https://www.getharvest.com/hs-fs/hubfs/Plan.png?width=4668&amp;height=2844&amp;name=Plan.png 4668w" sizes="(max-width: 1556px) 100vw, 1556px">
+              
+            </div>
+          </div>
+        
+      </div>
+    
+  </div>
+</section></div>
+
+    <section class="harvest-bento-grid croB notFlex">
+      <div class="content-wrapper">
+        <h2 class="section-heading">Everything connects,<br class="desktop-only"><span class="mobile-only"> </span>so your business runs more smoothly</h2>
+        <div class="harvest-bento-grid-content">
+          <div class="harvest-bento-grid-item grid-4 bento-item-1">
+            <div class="bento-visual">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/bento-timesheet.png" alt="">
+            </div>
+            <div class="bento-text">
+              <h3>Multi-Tiered Billing Rates</h3>
+              <p>Set rates by person, project, or task type. Harvest picks the right one automatically.</p>
+            </div>
+          </div>
+          <div class="harvest-bento-grid-item grid-4 bento-item-2">
+            <div class="bento-visual">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/bento-team.png" alt="">
+            </div>
+            <div class="bento-text">
+              <h3>Profitability Reports &amp; Budgeting</h3>
+              <p>See which projects earn and get alerted before it’s too late.</p>
+            </div>
+          </div>
+          <div class="harvest-bento-grid-item grid-4 bento-item-3">
+            <div class="bento-visual">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/bento-projects.png" alt="">
+            </div>
+            <div class="bento-text">
+              <h3>Retainers &amp; estimate</h3>
+              <p>Set recurring hour banks or project estimates, then track consumption in real time.</p>
+            </div>
+          </div>
+          <div class="harvest-bento-grid-item grid-6 bento-item-4">
+            <div class="bento-visual">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/bento-integrations.png" alt="">
+            </div>
+            <div class="bento-text">
+              <h3>40+ integrations</h3>
+              <p>Harvest connects with the tools your team already uses, including project management, accounting, and payments.</p>
+            </div>
+          </div>
+          <div class="harvest-bento-grid-item grid-6 bento-item-5">
+            <div class="bento-visual">
+              <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/bento-image-mobile.png" alt="">
+            </div>
+            <div class="bento-text">
+              <h3>Flexible payments</h3>
+              <p>Clients can pay directly from invoices using multiple payment methods on every invoice. Reduce follow-ups and get paid faster.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="homepage-customers-2025">
+      <div class="content-wrapper croB notFlex">
+        <div class="lead-text">
+          <h2 class="section-heading">Teams of all sizes, types, and industries<br class="desktop-only"><span class="mobile-only"> </span>track time with Harvest.</h2>
+            </div>
+            
+            <div class="trust-numbers">
+              <div class="trust-number-item">
+                <p class="h5"><span class="stat-value" data-stat="4.5" data-unit="billion" data-decimals="1" data-suffix=" billion">0</span></p>
+                <p>hours tracked</p>
+              </div>
+              <div class="trust-number-item">
+                <p class="h5"><span class="stat-value" data-stat="64" data-unit="plain" data-prefix="$" data-suffix=" billion">$0</span></p>
+                <p>invoiced by customers</p>
+              </div>
+              <div class="trust-number-item">
+                <p class="h5"><span class="stat-value" data-stat="99.9" data-unit="percent" data-decimals="1">0%</span></p>
+                <p>platform uptime</p>
+              </div>
+              <div class="trust-number-item">
+                <p class="h5"><span class="stat-value" data-stat="90" data-unit="percent" data-suffix="+">0%+</span></p>
+                <p>customer satisfaction score</p>
+              </div>
+            </div>
+        <div class="testimonial-carousel" aria-label="Customer testimonials">
+          <div class="testimonial-track">
+
+            <article class="testimonial-card" data-industry="creative-services" data-size="60">
+              <div class="testimonial-meta">
+                <div class="company-logo">
+                  <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/logos/farrynheight.svg" alt="FARRYNHEIGHT logo" loading="lazy">
+                </div>
+                <h3 class="company-name">FARRYNHEIGHT</h3>
+                <dl class="company-facts">
+                  <div><dt>Industry</dt><dd>Creative services</dd></div>
+                  <div><dt>Company size</dt><dd>60 people</dd></div>
+                </dl>
+              </div>
+              <hr class="divider">
+              <blockquote class="quote">Without Harvest data, we can't do our best work and get to a place where all projects are operating at the right profit margin.</blockquote>
+              <footer class="attribution">
+                <p class="name">Farryn Weiner</p>
+                <p class="role">Founder, FARRYNHEIGHT</p>
+                <p class="since">Customer since 2014</p>
+              </footer>
+            </article>
+
+            <article class="testimonial-card" data-industry="engineering-architecture" data-size="52">
+              <div class="testimonial-meta">
+                <div class="company-logo">
+                  <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/logos/public.svg" alt="Public logo" loading="lazy">
+                </div>
+                <h3 class="company-name">Public</h3>
+                <dl class="company-facts">
+                  <div><dt>Industry</dt><dd>Engineering &amp; architecture</dd></div>
+                  <div><dt>Company size</dt><dd>52 people</dd></div>
+                </dl>
+              </div>
+              <hr class="divider">
+              <blockquote class="quote">Harvest gives us feedback on how we're doing so we can be competitive, make a profit, and keep ourselves afloat.</blockquote>
+              <footer class="attribution">
+                <p class="name">John Wall</p>
+                <p class="role">Founding Principal, Public</p>
+                <p class="since">Customer since 2018</p>
+              </footer>
+            </article>
+
+            <article class="testimonial-card" data-industry="management-consulting" data-size="35">
+              <div class="testimonial-meta">
+                <div class="company-logo">
+                  <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/logos/luminary-labs.svg" alt="Luminary Labs logo" loading="lazy">
+                </div>
+                <h3 class="company-name">Luminary Labs</h3>
+                <dl class="company-facts">
+                  <div><dt>Industry</dt><dd>Management consulting</dd></div>
+                  <div><dt>Company size</dt><dd>35 people</dd></div>
+                </dl>
+              </div>
+              <hr class="divider">
+              <blockquote class="quote">Harvest visualizes data, which is important for leads who need quick summaries on project status.</blockquote>
+              <footer class="attribution">
+                <p class="name">Sara Holoubek</p>
+                <p class="role">CEO &amp; Founder, Luminary Labs</p>
+                <p class="since">Customer since 2019</p>
+              </footer>
+            </article>
+
+            <article class="testimonial-card" data-industry="legal-firms" data-size="45">
+              <div class="testimonial-meta">
+                <div class="company-logo">
+                  <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/logos/jo-law.svg" alt="J&amp;O Law logo" loading="lazy">
+                </div>
+                <h3 class="company-name">J&amp;O Law</h3>
+                <dl class="company-facts">
+                  <div><dt>Industry</dt><dd>Legal Firms</dd></div>
+                  <div><dt>Company size</dt><dd>45 people</dd></div>
+                </dl>
+              </div>
+              <hr class="divider">
+              <blockquote class="quote">The game changing piece was its simplicity. We’ve used it for nine years now, which is almost a decade of J&amp;O and Harvest growing together.</blockquote>
+              <footer class="attribution">
+                <p class="name">Rachel Johnson</p>
+                <p class="role">Co-founder, J&amp;O Law</p>
+                <p class="since">Customer since 2014</p>
+              </footer>
+            </article>
+
+            <article class="testimonial-card" data-industry="software-it" data-size="28">
+              <div class="testimonial-meta">
+                <div class="company-logo">
+                  <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/homepage/cro2025/logos/netalico.svg" alt="Netalico logo" loading="lazy">
+                </div>
+                <h3 class="company-name">Netalico</h3>
+                <dl class="company-facts">
+                  <div><dt>Industry</dt><dd>Development &amp; IT</dd></div>
+                  <div><dt>Company size</dt><dd>28 people</dd></div>
+                </dl>
+              </div>
+              <hr class="divider">
+              <blockquote class="quote">By being able to track what that billable percentage is for each of our team members, Harvest helps me make hiring decisions.</blockquote>
+              <footer class="attribution">
+                <p class="name">Mark Lewis</p>
+                <p class="role">Founder, Netalico</p>
+                <p class="since">Customer since 2016</p>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+        <div class="carousel-arrows">
+          <button type="button" class="carousel-arrow prev" aria-label="Previous testimonial">
+            <svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M13.5 8 H2.5 M7 3.5 L2.5 8 L7 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button type="button" class="carousel-arrow next" aria-label="Next testimonial">
+            <svg width="16" height="16" viewbox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2.5 8 H13.5 M9 3.5 L13.5 8 L9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+        <div class="onboarding-cta">
+          <p>Onboarding a 50+ person team?</p>
+          <a href="/contact-harvest-sales" class="button button-secondary">Book a call</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<script>
+  (function () {
+    const carousel = document.querySelector('.testimonial-carousel');
+    const track = document.querySelector('.testimonial-track');
+    const prev = document.querySelector('.carousel-arrow.prev');
+    const next = document.querySelector('.carousel-arrow.next');
+    if (!carousel || !track || !prev || !next) return;
+
+    const stepWidth = () => {
+      const firstCard = track.firstElementChild;
+      if (!firstCard) return 380;
+      return firstCard.getBoundingClientRect().width + 24;
+    };
+
+    /* Toggle .is-disabled when at the scroll extremes, matching the
+       feature-grid behaviour. 1px tolerance avoids sub-pixel wobble. */
+    const updateState = () => {
+      const max = carousel.scrollWidth - carousel.clientWidth - 1;
+      prev.classList.toggle('is-disabled', carousel.scrollLeft <= 0);
+      next.classList.toggle('is-disabled', carousel.scrollLeft >= max);
+    };
+
+    /* Blur after click so the button drops its :focus (and mouse-sticky
+       :hover on some browsers). Keyboard focus rings are preserved via
+       :focus-visible in the stylesheet. */
+    prev.addEventListener('click', (e) => {
+      carousel.scrollBy({ left: -stepWidth(), behavior: 'smooth' });
+      e.currentTarget.blur();
+    });
+    next.addEventListener('click', (e) => {
+      carousel.scrollBy({ left: stepWidth(), behavior: 'smooth' });
+      e.currentTarget.blur();
+    });
+    carousel.addEventListener('scroll', updateState, { passive: true });
+    window.addEventListener('resize', updateState);
+
+    /* Double rAF defers the first read past layout so the disabled
+       state never flashes during hydration. */
+    requestAnimationFrame(() => requestAnimationFrame(updateState));
+  })();
+
+  (function () {
+    const row = document.querySelector('#optional-feature-grid .feature-grid');
+    const prev = document.querySelector('#optional-feature-grid .feature-grid-arrow-prev');
+    const next = document.querySelector('#optional-feature-grid .feature-grid-arrow-next');
+    if (!row || !prev || !next) return;
+
+    const stepWidth = () => {
+      const firstCard = row.firstElementChild;
+      if (!firstCard) return 380;
+      return firstCard.getBoundingClientRect().width + 32;
+    };
+
+    const updateState = () => {
+      const max = row.scrollWidth - row.clientWidth - 1;
+      prev.classList.toggle('is-disabled', row.scrollLeft <= 0);
+      next.classList.toggle('is-disabled', row.scrollLeft >= max);
+    };
+
+    prev.addEventListener('click', (e) => {
+      row.scrollBy({ left: -stepWidth(), behavior: 'smooth' });
+      e.currentTarget.blur();
+    });
+    next.addEventListener('click', (e) => {
+      row.scrollBy({ left: stepWidth(), behavior: 'smooth' });
+      e.currentTarget.blur();
+    });
+    row.addEventListener('scroll', updateState, { passive: true });
+    window.addEventListener('resize', updateState);
+
+    /* Double rAF defers the first state read past initial layout so the
+       prev/next disabled state never "flashes" during hydration. */
+    requestAnimationFrame(() => requestAnimationFrame(updateState));
+  })();
+
+  /* Trust-number counter animation.
+     Each .stat-value span is read once when the .trust-numbers block
+     first intersects the viewport (threshold 0.35), then counts up
+     from 0 to data-stat over ~1.4s with an ease-out-cubic curve.
+     Honors prefers-reduced-motion by skipping the animation. */
+  (function () {
+    const host = document.querySelector('#homepage-customers-2025 .trust-numbers');
+    if (!host) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const format = (el, value, done) => {
+      const unit = el.dataset.unit || 'plain';
+      const prefix = el.dataset.prefix || '';
+      const suffix = el.dataset.suffix || '';
+      const decimals = Number(el.dataset.decimals || 0);
+      const target = Number(el.dataset.stat);
+      const shown = done ? target : value;
+      let body;
+      if (unit === 'percent') {
+        body = (done ? target : shown.toFixed(decimals || 1)) + '%';
+      } else {
+        body = decimals > 0 ? shown.toFixed(decimals) : Math.round(shown).toString();
+      }
+      el.textContent = prefix + body + suffix;
+    };
+
+    const animate = (el) => {
+      const target = Number(el.dataset.stat);
+      if (!Number.isFinite(target)) return;
+      if (reduced) { format(el, target, true); return; }
+      const duration = 1400;
+      let start = null;
+      const step = (ts) => {
+        if (start === null) start = ts;
+        const p = Math.min(1, (ts - start) / duration);
+        const eased = 1 - Math.pow(1 - p, 3);
+        format(el, target * eased, p >= 1);
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        en.target.querySelectorAll('.stat-value').forEach(animate);
+        obs.unobserve(en.target);
+      });
+    }, { threshold: 0.35 });
+    obs.observe(host);
+  })();
+
+  /* Hero rotating word — cycles the text of #hero-rotating-word.
+     Two-phase animation per swap: current word slides down + fades
+     out, then the new word drops in from above. Honors
+     prefers-reduced-motion by swapping text instantly. */
+  (function () {
+    const el = document.getElementById('hero-rotating-word');
+    if (!el) return;
+    const words = ['profit', 'insights', 'reports', 'invoices', 'budgets', 'estimates'];
+    const INTERVAL = 2200;
+    const OUT_MS = 180;
+    const IN_MS = 260;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let i = 0;
+
+    setInterval(() => {
+      i = (i + 1) % words.length;
+      if (reduced) { el.textContent = words[i]; return; }
+      el.classList.add('is-rotating-out');
+      setTimeout(() => {
+        el.textContent = words[i];
+        el.classList.remove('is-rotating-out');
+        el.classList.add('is-rotating-in');
+        void el.offsetWidth; /* restart the drop-in keyframe */
+        setTimeout(() => el.classList.remove('is-rotating-in'), IN_MS);
+      }, OUT_MS);
+    }, INTERVAL);
+  })();
+</script>
+
+
+
+      
+        
+        
+          <div data-global-resource-path="hubspot-theme-2026/templates/partials/subfooter.html">
+
+
+
+<section class="subfooter" aria-labelledby="subfooter-headline">
+  <div class="subfooter-stack">
+    <div class="subfooter-bg" aria-hidden="true"></div>
+
+    <div class="subfooter-card">
+      <div class="subfooter-copy">
+        <h2 id="subfooter-headline" class="subfooter-headline">Ready to turn<br aria-hidden="true">hours into profit?</h2>
+        <p class="subfooter-lede">See if Harvest is right for your business with a free, fully functional 30-day trial.</p>
+
+        <a href="/signup" class="subfooter-cta">Try Harvest free</a>
+
+        <div class="subfooter-app-downloads">
+          <div class="subfooter-app-group">
+            <p class="subfooter-app-group-label">Desktop app</p>
+            <div class="subfooter-app-buttons">
+              
+  
+  <a class="rb-dl-btn rb-dl-btn--primary" href="/apps/mac">
+    
+      <svg class="rb-dl-btn__icon" width="14" height="15" viewbox="0 0 22 24" aria-hidden="true" focusable="false">
+        <path d="M19.429 16.18c-1.277-.484-2.132-1.644-2.228-3.026-.095-1.35.566-2.546 1.767-3.204l.998-.547-.713-.888c-1.198-1.491-2.912-2.383-4.585-2.383-1.16 0-1.965.304-2.611.548-.456.173-.816.308-1.211.308-.451 0-.896-.158-1.411-.342-.676-.24-1.442-.513-2.425-.513-1.9 0-3.815 1.134-4.999 2.957C.244 11.81.73 16.473 3.164 20.178c.965 1.468 2.318 3.155 4.234 3.172h.037c1.568 0 1.912-.836 3.434-.846 1.663.079 1.873.853 3.426.842 1.872-.017 3.222-1.69 4.295-3.325.634-.962.879-1.465 1.372-2.557l.419-.926-.952-.36v.002zM14.414 3.293c.62-.796 1.09-1.92.92-3.068-1.014.07-2.198.714-2.89 1.554-.628.763-1.146 1.893-.945 2.993 1.106.034 2.25-.626 2.915-1.479z" fill="currentColor" fill-rule="evenodd" />
+      </svg>
+    
+    <span>macOS</span>
+  </a>
+
+              
+  
+  <a class="rb-dl-btn rb-dl-btn--primary" href="/apps/windows">
+    
+      <svg class="rb-dl-btn__icon" width="16" height="16" viewbox="0 0 16 16" aria-hidden="true" focusable="false">
+        <path fill="currentColor" d="M0 0h7v7H0V0zm9 0h7v7H9V0zM0 9h7v7H0V9zm9 0h7v7H9V9z" />
+      </svg>
+    
+    <span>Windows</span>
+  </a>
+
+            </div>
+          </div>
+
+          <div class="subfooter-app-group">
+            <p class="subfooter-app-group-label">Mobile app</p>
+            <div class="subfooter-app-buttons">
+              
+  
+  <a class="rb-dl-btn rb-dl-btn--primary" href="https://itunes.apple.com/us/app/harvest-time-expense-tracker/id355395846" target="_blank" rel="noopener">
+    
+      <svg class="rb-dl-btn__icon" width="14" height="15" viewbox="0 0 22 24" aria-hidden="true" focusable="false">
+        <path d="M19.429 16.18c-1.277-.484-2.132-1.644-2.228-3.026-.095-1.35.566-2.546 1.767-3.204l.998-.547-.713-.888c-1.198-1.491-2.912-2.383-4.585-2.383-1.16 0-1.965.304-2.611.548-.456.173-.816.308-1.211.308-.451 0-.896-.158-1.411-.342-.676-.24-1.442-.513-2.425-.513-1.9 0-3.815 1.134-4.999 2.957C.244 11.81.73 16.473 3.164 20.178c.965 1.468 2.318 3.155 4.234 3.172h.037c1.568 0 1.912-.836 3.434-.846 1.663.079 1.873.853 3.426.842 1.872-.017 3.222-1.69 4.295-3.325.634-.962.879-1.465 1.372-2.557l.419-.926-.952-.36v.002zM14.414 3.293c.62-.796 1.09-1.92.92-3.068-1.014.07-2.198.714-2.89 1.554-.628.763-1.146 1.893-.945 2.993 1.106.034 2.25-.626 2.915-1.479z" fill="currentColor" fill-rule="evenodd" />
+      </svg>
+    
+    <span>iOS</span>
+  </a>
+
+              
+  
+  <a class="rb-dl-btn rb-dl-btn--primary" href="https://market.android.com/details?id=com.harvestapp" target="_blank" rel="noopener">
+    
+      <svg class="rb-dl-btn__icon" width="16" height="18" viewbox="0 0 20 24" aria-hidden="true" focusable="false">
+        <path fill="currentColor" fill-rule="nonzero" d="M4 18c0 .55.45 1 1 1h1v3.5c0 .83.67 1.5 1.5 1.5S9 23.33 9 22.5V19h2v3.5c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5V19h1c.55 0 1-.45 1-1V8H4v10zM1.5 8C.67 8 0 8.67 0 9.5v7c0 .83.67 1.5 1.5 1.5S3 17.33 3 16.5v-7C3 8.67 2.33 8 1.5 8zm17 0c-.83 0-1.5.67-1.5 1.5v7c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5v-7c0-.83-.67-1.5-1.5-1.5zm-4.97-5.84l1.3-1.3c.2-.2.2-.51 0-.71-.2-.2-.51-.2-.71 0l-1.48 1.48A5.84 5.84 0 0 0 10 1c-.96 0-1.86.23-2.66.63L5.85.15c-.2-.2-.51-.2-.71 0-.2.2-.2.51 0 .71l1.31 1.31A5.983 5.983 0 0 0 4 7h12c0-1.99-.97-3.75-2.47-4.84zM8 5H7V4h1v1zm5 0h-1V4h1v1z" />
+      </svg>
+    
+    <span>Android</span>
+  </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <picture>
+        <source media="(max-width: 960px)" srcset="//19495563.fs1.hubspotusercontent-na1.net/hubfs/19495563/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot-mobile.png" width="1737" height="1395">
+        <img class="subfooter-image" src="https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=1485&amp;height=1425&amp;name=subfooter-app-screenshot.png" alt="" width="1485" height="1425" loading="lazy" aria-hidden="true" srcset="https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=743&amp;height=713&amp;name=subfooter-app-screenshot.png 743w, https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=1485&amp;height=1425&amp;name=subfooter-app-screenshot.png 1485w, https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=2228&amp;height=2138&amp;name=subfooter-app-screenshot.png 2228w, https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=2970&amp;height=2850&amp;name=subfooter-app-screenshot.png 2970w, https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=3713&amp;height=3563&amp;name=subfooter-app-screenshot.png 3713w, https://www.getharvest.com/hs-fs/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/subfooter-app-screenshot.png?width=4455&amp;height=4275&amp;name=subfooter-app-screenshot.png 4455w" sizes="(max-width: 1485px) 100vw, 1485px">
+      </picture>
+    </div>
+  </div>
+</section></div>
+        
+        <div data-global-resource-path="hubspot-theme-2026/templates/partials/footer.html">
+
+
+
+<footer class="footer">
+  <div class="content-wrapper footer-inner">
+
+    <div class="footer-brand">
+      <a href="/" class="footer-brand-logo" aria-label="Harvest home">
+        <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/harvest-logo-black.svg" alt="Harvest" width="142" height="28">
+      </a>
+    </div>
+
+    <div class="footer-top">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        
+          
+          <div class="footer-nav-col">
+            <button type="button" class="footer-nav-trigger" aria-expanded="false" aria-controls="footer-col-1">
+              <span class="footer-nav-heading">Harvest</span>
+              <svg class="footer-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="footer-nav-list" id="footer-col-1" role="list">
+              
+                <li>
+                  <a href="/">Home</a>
+                </li>
+              
+                <li>
+                  <a href="/why-harvest">Why Harvest?</a>
+                </li>
+              
+                <li>
+                  <a href="/features">Features</a>
+                </li>
+              
+                <li>
+                  <a href="/pricing">Pricing</a>
+                </li>
+              
+                <li>
+                  <a href="/integrations">Integrations</a>
+                </li>
+              
+                <li>
+                  <a href="/apps">Apps</a>
+                </li>
+              
+            </ul>
+          </div>
+        
+          
+          <div class="footer-nav-col">
+            <button type="button" class="footer-nav-trigger" aria-expanded="false" aria-controls="footer-col-2">
+              <span class="footer-nav-heading">Community</span>
+              <svg class="footer-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="footer-nav-list" id="footer-col-2" role="list">
+              
+                <li>
+                  <a href="/customers">Customer stories</a>
+                </li>
+              
+                <li>
+                  <a href="/resources">Resources</a>
+                </li>
+              
+                <li>
+                  <a href="/webinars">Webinars</a>
+                </li>
+              
+                <li>
+                  <a href="https://help.getharvest.com/" target="_blank" rel="noopener">Help &amp; support</a>
+                </li>
+              
+                <li>
+                  <a href="/add-time-tracking">Integrate with Harvest</a>
+                </li>
+              
+                <li>
+                  <a href="/time-well-spent">Time Well Spent</a>
+                </li>
+              
+                <li>
+                  <a href="https://www.timeinthistime.com/" target="_blank" rel="noopener">Time in This Time</a>
+                </li>
+              
+            </ul>
+          </div>
+        
+          
+          <div class="footer-nav-col">
+            <button type="button" class="footer-nav-trigger" aria-expanded="false" aria-controls="footer-col-3">
+              <span class="footer-nav-heading">Company</span>
+              <svg class="footer-nav-chevron" viewbox="0 0 12 12" aria-hidden="true" focusable="false">
+                <path d="M2.5 4.25 6 7.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="footer-nav-list" id="footer-col-3" role="list">
+              
+                <li>
+                  <a href="/about">About us</a>
+                </li>
+              
+                <li>
+                  <a href="/blog">Blog</a>
+                </li>
+              
+                <li>
+                  <a href="https://jobs.bendingspoons.com/?utm_campaign=homepage&amp;utm_content=footer_link&amp;utm_medium=website&amp;utm_source=harvest" target="_blank" rel="noopener">Careers</a>
+                </li>
+              
+                <li>
+                  <a href="/contact-harvest-sales">Schedule a consultation</a>
+                </li>
+              
+                <li>
+                  <a href="/contact">Contact us</a>
+                </li>
+              
+            </ul>
+          </div>
+        
+      </nav>
+
+      <a href="/forecast" class="forecast-card">
+        <div class="forecast-card-text">
+          <p class="forecast-card-eyebrow">Explore</p>
+          <p class="forecast-card-title">Harvest Forecast</p>
+          <p class="forecast-card-desc">The fast and simple way to schedule your team across projects.</p>
+          <span class="forecast-card-button">Learn more</span>
+        </div>
+        <div class="forecast-card-image" aria-hidden="true">
+          <img src="https://www.getharvest.com/hubfs/raw_assets/public/hubspot-theme-2026/images/partials/forecast-footer-schedule.png" alt="" loading="lazy">
+        </div>
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <ul class="footer-legal-list">
+        <li><a href="/privacy-policy">Privacy</a></li>
+        <li><a href="/terms-of-service">Legal</a></li>
+        <li><a href="/security">Security</a></li>
+        <li><a href="https://www.harveststatus.com/" target="_blank" rel="noopener">Status</a></li>
+        <li><a href="#" class="optanon-toggle-display">Cookie Preferences</a></li>
+        <li><a href="/ccpa/new">Do Not Sell or Share My Personal Information</a></li>
+        <li><a href="https://bendingspoons.com/documents/Information%20for%20Law%20Enforcement%20Authorities.pdf" target="_blank" rel="noopener">Information for Law Enforcement Authorities</a></li>
+      </ul>
+
+      <div class="footer-social" aria-label="Social media">
+        <a class="footer-social-link" target="_blank" rel="noopener" href="https://x.com/harvest" aria-label="Harvest on X">
+          <svg width="20" height="20" viewbox="0 0 20 19.9897" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" fill-rule="nonzero" d="M11.9027,8.46429 L19.3482,0 L17.5838,0 L11.119,7.34942 L5.95547,0 L0,0 L7.8082,11.1136 L0,19.9897 L1.76443,19.9897 L8.59152,12.2285 L14.0445,19.9897 L20,19.9897 L11.9023,8.46429 L11.9027,8.46429 Z M9.48608,11.2115 L8.69495,10.1049 L2.40018,1.29901 L5.11025,1.29901 L10.1902,8.40562 L10.9813,9.51229 L17.5847,18.7498 L14.8746,18.7498 L9.48608,11.212 L9.48608,11.2115 Z" />
+          </svg>
+        </a>
+        <a class="footer-social-link" target="_blank" rel="noopener" href="https://www.linkedin.com/company/harvest_2" aria-label="Harvest on LinkedIn">
+          <svg width="20" height="20" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" d="M20 17.5v-15.1c0-1.3-1.1-2.4-2.4-2.4h-15.2c-1.3 0-2.4 1.1-2.4 2.4v15.1c0 1.4 1.1 2.5 2.4 2.5h15.2c1.3 0 2.4-1.1 2.4-2.5zm-14.1-.5h-2.9v-9.5h3v9.5h-.1zm-1.5-10.8c-1 0-1.7-.8-1.7-1.7s.8-1.7 1.7-1.7c1 0 1.7.8 1.7 1.7.1.9-.7 1.7-1.7 1.7zm12.6 10.8h-3v-4.6c0-1.101 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.5v4.6h-3v-9.5h2.8v1.3c.6-.8 1.5-1.5 3-1.5 3 0 3.6 2 3.6 4.5v5.2h-.1z" />
+          </svg>
+        </a>
+        <a class="footer-social-link" target="_blank" rel="noopener" href="https://www.instagram.com/harvest" aria-label="Harvest on Instagram">
+          <svg width="20" height="20" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path fill="currentColor" d="M9.999 1.801c2.67 0 2.986.011 4.04.059a5.523 5.523 0 0 1 1.857.345c.434.16.827.417 1.15.75.332.322.589.715.75 1.15.22.594.337 1.222.344 1.855.048 1.055.059 1.375.059 4.041 0 2.666-.011 2.986-.059 4.041a5.524 5.524 0 0 1-.345 1.856 3.305 3.305 0 0 1-1.897 1.897 5.524 5.524 0 0 1-1.856.345c-1.055.048-1.375.059-4.04.059-2.667 0-2.987-.011-4.042-.059a5.524 5.524 0 0 1-1.856-.345 3.09 3.09 0 0 1-1.15-.75 3.09 3.09 0 0 1-.75-1.15 5.523 5.523 0 0 1-.344-1.855c-.048-1.055-.059-1.375-.059-4.041 0-2.666.011-2.986.059-4.041a5.523 5.523 0 0 1 .345-1.856 3.09 3.09 0 0 1 .75-1.15 3.09 3.09 0 0 1 1.15-.75 5.523 5.523 0 0 1 1.855-.345C7.015 1.81 7.335 1.8 10.002 1.8L10 1.8Zm0-1.801C7.283 0 6.943.011 5.874.06A7.334 7.334 0 0 0 3.45.525a4.884 4.884 0 0 0-1.771 1.154c-.51.499-.903 1.103-1.154 1.77A7.334 7.334 0 0 0 .06 5.875C.011 6.943 0 7.283 0 10s.011 3.056.06 4.124c.017.829.174 1.649.465 2.425.25.667.644 1.272 1.154 1.771.499.51 1.103.903 1.77 1.154a7.336 7.336 0 0 0 2.428.465c1.066.048 1.406.06 4.122.06s3.056-.012 4.124-.06a7.336 7.336 0 0 0 2.427-.465 5.117 5.117 0 0 0 2.925-2.925 7.336 7.336 0 0 0 .465-2.427c.049-1.066.06-1.406.06-4.125 0-2.718-.011-3.056-.06-4.124a7.335 7.335 0 0 0-.467-2.422 4.886 4.886 0 0 0-1.154-1.771A4.885 4.885 0 0 0 16.548.525 7.334 7.334 0 0 0 14.123.06C13.055.011 12.715 0 10 0Z" />
+            <path fill="currentColor" d="M10.004 4.864a5.134 5.134 0 1 0 0 10.269 5.134 5.134 0 0 0 0-10.269Zm0 8.468a3.333 3.333 0 1 1 0-6.666 3.333 3.333 0 0 1 0 6.666ZM15.337 5.862a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4Z" />
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copyright">© Bending Spoons Operations S.p.A.</p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  /* Mobile-only accordion for footer columns. The triggers are always
+     present in the DOM; CSS hides the chevron and keeps every list open
+     on desktop (≥961px), so the click handler is a no-op there visually
+     even though it still toggles `aria-expanded`. */
+  (function () {
+    var triggers = document.querySelectorAll('.footer-nav-trigger');
+    if (!triggers.length) return;
+
+    triggers.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var col = btn.parentElement;
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        col.classList.toggle('footer-nav-col--open', !expanded);
+      });
+    });
+  })();
+</script></div>
+      
+    </div>
+    
+    
+    
+<!-- HubSpot performance collection script -->
+<script defer src="/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js"></script>
+<script src="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/212009155596/1777552763535/template_picox.min.js"></script>
+<script src="https://www.getharvest.com/hubfs/hub_generated/template_assets/1/212009159034/1777552755256/template_main.min.js"></script>
+<script>
+var hsVars = hsVars || {}; hsVars['language'] = 'en';
+</script>
+
+<script src="/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js"></script>
+<script src="https://www.getharvest.com/hubfs/hub_generated/module_assets/1/212009344654/1777930762421/module_stacked-slideshow-tabs.min.js"></script>
+
+<!-- Start of HubSpot Analytics Code -->
+<script type="text/javascript">
+var _hsq = _hsq || [];
+_hsq.push(["setContentType", "standard-page"]);
+_hsq.push(["setCanonicalUrl", "https:\/\/www.getharvest.com"]);
+_hsq.push(["setPageId", "47154399011"]);
+_hsq.push(["setContentMetadata", {
+    "contentPageId": 47154399011,
+    "legacyPageId": "47154399011",
+    "contentFolderId": null,
+    "contentGroupId": null,
+    "abTestId": null,
+    "languageVariantId": 47154399011,
+    "languageCode": "en",
+    
+    
+}]);
+</script>
+
+<script type="text/javascript" id="hs-script-loader" async defer src="/hs/scriptloader/19495563.js"></script>
+<!-- End of HubSpot Analytics Code -->
+
+
+<script type="text/javascript">
+var hsVars = {
+    render_id: "ae562e97-3555-4034-a682-d13da80a9509",
+    ticks: 1785779106655,
+    page_id: 47154399011,
+    
+    content_group_id: 0,
+    portal_id: 19495563,
+    app_hs_base_url: "https://app.hubspot.com",
+    cp_hs_base_url: "https://cp.hubspot.com",
+    language: "en",
+    analytics_page_type: "standard-page",
+    scp_content_type: "",
+    
+    analytics_page_id: "47154399011",
+    category_id: 1,
+    folder_id: 0,
+    is_hubspot_user: false
+}
+</script>
+
+
+<script defer src="/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js"></script>
+
+
+<script type="text/plain" class="optanon-category-C0004">
+  //<![CDATA[
+    var google_conversion_id = 1065883916;
+    var google_conversion_language = "en_US";
+    var google_conversion_format = "3";
+    var google_conversion_color = "ffffff";
+    var google_conversion_label = "0le1CJTU-gIQjLKg_AM";
+    var google_conversion_value = 1.6;
+  
+  //]]>
+  </script>
+
+  <script type="text/plain" class="optanon-category-C0004" src="https://www.googleadservices.com/pagead/conversion.js"></script>
+  
+  <noscript>
+    <div style="display:inline;">
+      <img width="1" height="1" border="0" alt="" style="border-style:none" src="https://www.googleadservices.com/pagead/conversion/1065883916/?label=0le1CJTU-gIQjLKg_AM&amp;guid=ON&amp;script=0&amp;value=1.6">  
+    </div>
+  </noscript>
+
+  
+</body></html>

@@ -1,0 +1,256 @@
+{
+  "timestamp": "2026-08-18T10:27:56.823941+00:00",
+  "sample_size": 10,
+  "correct_count": 10,
+  "first_pass_accuracy": 1.0,
+  "samples": [
+    {
+      "app_id": "copper",
+      "app_name": "Copper",
+      "category": "CRM and Sales",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints",
+        "confidence": 0.95
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://developer.copper.com"
+    },
+    {
+      "app_id": "github",
+      "app_name": "GitHub",
+      "category": "Developer, Infra and Data platforms",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable",
+        "confidence": 1.0
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://docs.github.com/en/rest"
+    },
+    {
+      "app_id": "shopify",
+      "app_name": "Shopify",
+      "category": "Ecommerce",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "partner_gated",
+        "buildability": "ready_with_constraints",
+        "confidence": 1.0
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "partner_gated",
+        "buildability": "ready_with_constraints"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://shopify.dev/docs/api/admin-rest"
+    },
+    {
+      "app_id": "plain",
+      "app_name": "Plain",
+      "category": "Support and Helpdesk",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready",
+        "confidence": 0.95
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://www.plain.com/docs"
+    },
+    {
+      "app_id": "meta_ads",
+      "app_name": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready",
+        "confidence": 0.95
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://developers.facebook.com/docs/marketing-apis"
+    },
+    {
+      "app_id": "se_ranking",
+      "app_name": "SE Ranking",
+      "category": "Data, SEO and Scraping",
+      "agent_result": {
+        "auth_methods": [
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints",
+        "confidence": 1.0
+      },
+      "human_result": {
+        "auth_methods": [
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://seranking.com/api.html"
+    },
+    {
+      "app_id": "binance",
+      "app_name": "Binance",
+      "category": "Finance and Fintech",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready",
+        "confidence": 0.78
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "self_serve_free",
+        "buildability": "ready"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://binance-docs.github.io/apidocs/spot/en"
+    },
+    {
+      "app_id": "airtable",
+      "app_name": "Airtable",
+      "category": "Productivity and Project Management",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key",
+          "service_account"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable",
+        "confidence": 1.0
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key",
+          "service_account"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://airtable.com/developers/web/api/introduction"
+    },
+    {
+      "app_id": "twilio",
+      "app_name": "Twilio",
+      "category": "Communications and Messaging",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable",
+        "confidence": 0.99
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "access_model": "contact_sales",
+        "buildability": "partially_buildable"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://www.twilio.com/docs/usage/api"
+    },
+    {
+      "app_id": "grain",
+      "app_name": "Grain",
+      "category": "AI, Research and Media-native",
+      "agent_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints",
+        "confidence": 0.95
+      },
+      "human_result": {
+        "auth_methods": [
+          "OAuth2",
+          "API_key"
+        ],
+        "access_model": "paid_required",
+        "buildability": "ready_with_constraints"
+      },
+      "correct": true,
+      "reason": "Verbatim documentation excerpt directly validates derived buildability and auth specifications.",
+      "source_url": "https://grain.com/docs"
+    }
+  ]
+}

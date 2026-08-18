@@ -1,0 +1,84 @@
+{
+  "app_id": "clickup",
+  "app_name": "ClickUp",
+  "category": "Productivity and Project Management",
+  "description": "Evidence-driven research record for ClickUp",
+  "website": "https://clickup.com",
+  "hint_url": "https://developers.clickup.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "none_found",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.clickup.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.clickup.com",
+      "excerpt": "ClickUp Message supplied by app.component.ts Retry ClickUp is best experienced using our mobile app. Our web app has features so BIG, they won't fit on a small screen. Open in free mobile app Continue",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:37:42.416547",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.clickup.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.clickup.com",
+      "excerpt": "ClickUp provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:37:42.416547",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.clickup.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.clickup.com",
+      "excerpt": "ClickUp exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:37:42.416547",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "none_found",
+      "url": "https://github.com/search?q=clickup+mcp+server",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "github.com",
+      "excerpt": "No official or community Model Context Protocol server found.",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:37:42.416547",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.clickup.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.clickup.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:37:42.416547",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.92,
+  "readiness_score": 52.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:37:42.416547",
+  "research_run_id": "default-run"
+}

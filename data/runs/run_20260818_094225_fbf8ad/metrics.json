@@ -1,0 +1,93 @@
+{
+  "confidence_components": {
+    "source_authority": 0.76,
+    "evidence_completeness": 1.0,
+    "evidence_relevance": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 1.0,
+    "verification": 1.0
+  },
+  "external_calls_made": [
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer documentation",
+      "status_code": 202,
+      "duration_ms": 328,
+      "timestamp": "2026-08-18T09:42:25.367607+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official authentication documentation",
+      "status_code": 202,
+      "duration_ms": 97,
+      "timestamp": "2026-08-18T09:42:25.471507+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official API documentation",
+      "status_code": 202,
+      "duration_ms": 103,
+      "timestamp": "2026-08-18T09:42:25.577838+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer pricing access requirements",
+      "status_code": 202,
+      "duration_ms": 104,
+      "timestamp": "2026-08-18T09:42:25.685552+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official MCP server documentation repository",
+      "status_code": 202,
+      "duration_ms": 94,
+      "timestamp": "2026-08-18T09:42:25.784673+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official GitHub repository",
+      "status_code": 202,
+      "duration_ms": 110,
+      "timestamp": "2026-08-18T09:42:25.898198+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1318,
+      "content_hash": "642e788f597d2761ba3bf032d90c2b6a0d911f702e99b67b8082112796d9ad52",
+      "timestamp": "2026-08-18T09:42:25.900703+00:00",
+      "duration_ms": 2907
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://www.hubspot.com",
+      "canonical_url": "https://www.hubspot.com",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 5116,
+      "content_hash": "4c1cf3ab18d7104394e8d028789d15d41d06e770b770fcbc8c99ecac23bb6970",
+      "timestamp": "2026-08-18T09:42:28.808467+00:00",
+      "duration_ms": 1520
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://github.com/baryhuang/mcp-hubspot",
+      "canonical_url": "https://github.com/baryhuang/mcp-hubspot",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 4766,
+      "content_hash": "b7ad7274f9bebe4acdf23f648c891df03ecfe2d5a59e0ceae3ac5f36a6e12f1b",
+      "timestamp": "2026-08-18T09:42:39.823600+00:00",
+      "duration_ms": 955
+    }
+  ]
+}

@@ -1,0 +1,1340 @@
+<!doctype html> <!--[if IE]><html id="html" class="ie t-ie" lang="en"><![endif]--> <!--[if !IE]>-->
+<html id="html" lang="en"> <!--<![endif]-->
+
+<head>
+    <meta charset="utf-8" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/3.4.0/jquery-migrate.min.js"
+        type="text/javascript"></script>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-5ZR4RSF6');</script>
+    <!-- End Google Tag Manager -->
+
+    <script type="text/html" id="sf-tracking-consent-manager">
+	<div id="tracking-consent-dialog" style="display:none" />
+</script>
+
+    <script type="text/javascript">
+        TrackingConsentManager = (function () {
+            var consentCookieName = "sf-tracking-consent";
+            var consentDialogHtml = "";
+            var consentDialog = null;
+            var eventListeners = { AfterDialogDisplayed: [], BeforeDialogClosed: [], ConsentChanged: [], };
+            function closeConsentDialog() {
+                if (consentDialog == null) {
+                    return;
+                } invokeEventListeners("BeforeDialogClosed", [consentDialog]);
+                document.body.removeChild(consentDialog);
+                consentDialog = null;
+            } function openConsentDialog() {
+                if (!document.body) {
+                    return;
+                } closeConsentDialog();
+                consentDialog = document.createElement("div");
+                var dialogHtml = document.getElementById("sf-tracking-consent-manager");
+                if (dialogHtml) {
+                    consentDialogHtml = dialogHtml.textContent;
+                    consentDialog.innerHTML = consentDialogHtml;
+                    document.body.insertBefore(consentDialog, document.body.childNodes[0]);
+                } var scripts = consentDialog.getElementsByTagName("script");
+                for (var idx = 0;
+                    idx < scripts.length;
+                    idx++) {
+                    try {
+                        eval(scripts[idx].textContent);
+                    } catch (err) {
+                        console.error(err);
+                    }
+                } invokeEventListeners("AfterDialogDisplayed", [consentDialog]);
+            } function openDialogIfConsentNotProvided() {
+                var userConsent = readCookie(consentCookieName);
+                if (userConsent != null) {
+                    return;
+                } openConsentDialog();
+            } function createCookie(name, value, days) {
+                if (days) {
+                    var date = new Date();
+                    date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                    var expires = "; expires=" + date.toGMTString();
+                } else {
+                    var expires = "";
+                } document.cookie = name + "=" + value + expires + "; path=/";
+            } function readCookie(name) {
+                var nameEQ = name + "=";
+                var ca = document.cookie.split(";");
+                for (var i = 0;
+                    i < ca.length;
+                    i++) {
+                    var c = ca[i];
+                    while (c.charAt(0) == " ") {
+                        c = c.substring(1, c.length);
+                    } if (c.indexOf(nameEQ) == 0) {
+                        return c.substring(nameEQ.length, c.length);
+                    }
+                } return null;
+            } function findChildById(root, id) {
+                if (!root) {
+                    return null;
+                } if (!root.childNodes) {
+                    return null;
+                } for (var index = 0;
+                    index < root.childNodes.length;
+                    index++) {
+                    var child = root.childNodes[index];
+                    if (child.id == id) {
+                        return child;
+                    } var subChild = findChildById(child, id);
+                    if (subChild != null) {
+                        return subChild;
+                    }
+                } return null;
+            } function invokeEventListeners(eventName, args) {
+                var collection = eventListeners[eventName];
+                if (!collection) {
+                    return;
+                } for (var index = 0;
+                    index < collection.length;
+                    index++) {
+                    try {
+                        collection[index].apply(this, args);
+                    } catch (err) {
+                        console.error("TrackingConsentManager: Event listener of " + eventName + " event thew error: " + err);
+                    }
+                }
+            } if (window.addEventListener) {
+                window.addEventListener("DOMContentLoaded", openDialogIfConsentNotProvided, false);
+            } else {
+                if (window.attachEvent) {
+                    window.attachEvent("onload", openDialogIfConsentNotProvided);
+                }
+            } return {
+                canTrackCurrentUser: function () {
+                    return readCookie(consentCookieName) == "true";
+                }, askForUserConsent: function () {
+                    openConsentDialog();
+                }, updateUserConsent: function (consent) {
+                    var accepted = Boolean(consent);
+                    var oldState = this.canTrackCurrentUser();
+                    createCookie(consentCookieName, accepted, 9999);
+                    if (accepted != oldState) {
+                        invokeEventListeners("ConsentChanged", [accepted]);
+                    } closeConsentDialog();
+                }, addEventListener: function (eventName, listener) {
+                    if (typeof listener != "function") {
+                        return;
+                    } var collection = eventListeners[eventName];
+                    if (!collection) {
+                        return;
+                    } collection.push(listener);
+                }, removeEventListener: function (eventName, listener) {
+                    if (typeof listener != "function") {
+                        return;
+                    } var collection = eventListeners[eventName];
+                    if (!collection) {
+                        return;
+                    } var index = collection.indexOf(listener);
+                    if (index < 0) {
+                        return;
+                    } collection.splice(index, 1);
+                }
+            };
+        })();
+    </script>
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="facebook-domain-verification" content="iped7xyuad4346d3xj3c714j9b0g2v" />
+    <link rel="shortcut icon" href="https://www.progress.com/favicon.ico?v=2" />
+    <title>Work Management Platform | Streamline Collaboration & Workflows | Podio</title>
+    <link rel="preconnect" href="https://cdn.telerik-web-assets.com" />
+    <link rel="preconnect" href="https://cdn.telerik-web-assets.com" crossorigin="anonymous"
+        media="only screen and (min-width: 591px)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" media="only screen and (min-width: 591px)" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"
+        media="only screen and (min-width: 591px)" />
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap"
+        media="only screen and (min-width: 591px)" />
+    <link rel="stylesheet" type="text/css"
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap"
+        media="only screen and (min-width: 591px)" />
+    <link href="https://d3ba5g9yhie26y.cloudfront.net/cache/1000/css/style.min.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.telerik-web-assets.com/prgs-nav/stable/css/index.min.css">
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Work Management Platform | Streamline Collaboration & Workflows | Podio" />
+    <meta property="og:description"
+        content="Podio is the all-in-one work management software that helps teams collaborate, automate workflows, and manage projects with ease. Build custom solutions that drive productivity and efficiency." />
+    <meta property="og:url" content="https://www.progress.com/podio" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Progress.com" />
+    <style type="text/css" media="all">
+        .-h--custom {
+            height: 230px;
+            overflow-y: hidden
+        }
+
+        .LogosSlider {
+            height: 104px;
+            overflow-y: hidden
+        }
+		@media (max-width: 1280px) {
+			.LogosSlider {
+				height: 146px;
+			}
+		}
+
+        .Slider-navigation--outside .Slider-next,
+        .Slider-navigation--outside .Slider-prev {
+            top: calc(50% - 15px)
+        }
+
+        .Slider-navigation--outside .Slider-next,
+        .Section--mid .Slider-navigation--outside .Slider-next {
+            margin-right: -1.5em !important
+        }
+
+        .Slider-navigation--outside .Slider-prev,
+        .Section--mid .Slider-navigation--outside .Slider-prev {
+            margin-left: -1.5em !important
+        }
+    </style>
+    <style type="text/css" media="all">
+        .Testimonials-slider .Quote-wrap {
+            border-bottom: 1px solid rgba(158, 174, 195, .4) !important
+        }
+
+        .Testimonials-slider .Quote-wrap:after,
+        .QuoteBox {
+            color: #311b97
+        }
+
+        .Testimonials-slider .Quote-wrap:after {
+            background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 19.1 11.8'%3E%3Cpath fill='none' stroke='%235960b9' d='M.4.3 9.5 11 18.7.4'/%3E%3C/svg%3E")
+        }
+
+        @media only screen and (max-width:1700px) {
+            .Testimonials-slider-prev {
+                left: 0 !important
+            }
+
+            .Testimonials-slider-next {
+                right: 0 !important
+            }
+        }
+    </style>
+    <meta name="twitter:title" content="Work Management Platform | Streamline Collaboration & Workflows | Podio" />
+    <meta name="twitter:description"
+        content="Podio is the all-in-one work management software that helps teams collaborate, automate workflows, and manage projects with ease. Build custom solutions that drive productivity and efficiency." />
+    <meta name="twitter:url" content="https://www.progress.com/podio" />
+    <meta property="og:image"
+        content="https://www.progress.com/images/default-source/default-album/progress-album/images-album/social-image.png" />
+    <meta name="twitter:image"
+        content="https://www.progress.com/images/default-source/default-album/progress-album/images-album/social-image.png" />
+    <meta property="fb:app_id" content="154232704644633" />
+    <meta name="twitter:site" content="@ProgressSW" />
+    <meta name="twitter:creator" content="@ProgressSW" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="progress:product" content="chef, all-products" />
+    <link rel="alternate" href="https://www.progress.com/podio" hreflang="en" />
+    <link rel="alternate" href="https://www.progress.com/podio" hreflang="x-default" />
+    <link rel="canonical" href="https://www.podio.com/" />
+    <meta name="description"
+        content="Podio is the all-in-one work management software that helps teams collaborate, automate workflows, and manage projects with ease. Build custom solutions that drive productivity and efficiency." />
+
+    <!-- OneTrust Cookies Consent Notice start for podio.com -->
+    <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js" type="text/javascript" charset="UTF-8"
+        data-domain-script="019348e7-84ba-73ef-a77a-7915d235e3db"></script>
+    <script type="text/javascript">
+        function OptanonWrapper() { }
+    </script>
+    <!-- OneTrust Cookies Consent Notice end for podio.com -->
+
+</head>
+
+<body id="progress">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZR4RSF6" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <script type="text/plain" class="optanon-category-2"
+        src="https://script.crazyegg.com/pages/scripts/0087/4351.js"></script>
+
+<div class="SiteRibbon">
+  <div class="container">
+    <span class="SiteRibbon-text">
+      <p>
+        <span class="-dib -vam">Welcome to the new Progress Podio! Now find more product info at our new website <a href="https://www.progress.com/podio" target="_blank">here</a> or read the <a href="https://www.progress.com/blogs/podio-migration-live" target="_blank">blog</a> to learn more.</span>
+      </p>
+    </span>
+  </div>
+</div>
+
+
+    <div class="sf_colsIn PRGS-Nav--s" data-sf-element="EmptyWrapper"
+        data-placeholder-label="EmptyWrapper">
+        <div id="site-content"></div>
+        <div class="PRGS-modal"></div>
+        <script async type="module" src="https://cdn.telerik-web-assets.com/prgs-nav/stable/js/index.min.mjs"></script>
+    </div>
+    <div id="Content_T6F3B3E47002_Col00" class="sf_colsIn PRGS-Nav-stickyWrapper js-sticky-nav"
+        data-sf-element="EmptyWrapper" data-placeholder-label="EmptyWrapper">
+        <div id="Content_T6F3B3E47003_Col00" class="sf_colsIn PRGS-container" data-sf-element="EmptyWrapper"
+            data-placeholder-label="EmptyWrapper">
+
+
+            <div class="PRGS-Nav--black">
+                <nav class="PRGS-Nav PRGS-Nav--overlay track--contextualnav">
+                    <div class="PRGS-Nav-container -full">
+                        <header class="PRGS-Nav-head"><a class="PRGS-Nav-anchor" href="https://www.progress.com/podio"
+                                target="_blank">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" width="130" height="32" viewBox="0 0 512 120"
+                                    role="img" aria-label="Progress logo" class="-vam -mb1">
+                                    <path class="PRGS-branding-shape"
+                                        d="M95.52,29.33h0v51a3.93,3.93,0,0,1-1.78,3.08l-1.67,1L79.35,91.76l-8.59,5-1.78,1V42.6L21.23,15,43.91,1.93,46,0.74a3.94,3.94,0,0,1,3.56,0L81,18.9l14.51,8.38v2.05ZM58.36,48.72l-9.79-5.66L25.66,29.83a4,4,0,0,0-3.56,0L1.77,41.57,0,42.6,34.49,62.51v39.83l20.3-11.73,1.79-1a3.94,3.94,0,0,0,1.78-3.08V48.72ZM0,82.43L23.86,96.21V68.63Z">
+                                    </path>
+                                    <path class="PRGS-branding-text"
+                                        d="M148.09,27.28h-26V97.76h11.55V70.1h14.57c15.77,0,24.45-7.7,24.45-21.69,0-6.35-2.4-21.12-24.55-21.12M160.89,48.6c0,7.95-4.12,11.19-14.24,11.19h-13V37.69h14.57c8.56,0,12.71,3.57,12.71,10.91M207,46.41l0.87,0.42-2,10.42-1.35-.42a11.32,11.32,0,0,0-3.34-.51c-10.79,0-11.67,8.59-11.67,19V97.76H178.87V46h10v6.24c2.73-4.2,6-6.37,10.37-6.9A14.55,14.55,0,0,1,207,46.41M233.29,45c-8.42,0-15.16,3.2-19.5,9.27-4.56,6.37-5.23,13.85-5.23,17.74,0,16.36,9.7,26.92,24.73,26.92,18.26,0,24.73-14.71,24.73-27.3,0-7.25-2.15-13.82-6-18.51-4.41-5.31-10.87-8.12-18.7-8.12m0,44.38c-8.37,0-13.57-6.66-13.57-17.37s5.2-17.55,13.57-17.55S247,61.23,247,71.78c0,10.83-5.24,17.56-13.66,17.56M347.89,46.41l0.87,0.42-2,10.42-1.35-.42a11.26,11.26,0,0,0-3.33-.51c-10.78,0-11.66,8.59-11.66,19V97.76H319.76V46h10v6.24c2.73-4.2,6-6.37,10.37-6.9a14.54,14.54,0,0,1,7.73,1.06m38.4,34.76-0.2.57c-2.23,6.36-7.57,7.7-11.65,7.7-8.09,0-13.3-5.37-13.81-14.09h36.59l0.13-1a31.26,31.26,0,0,0,.12-4.12c0-.34,0-0.64,0-0.93C396.93,54.78,387.48,45,374,45c-7.9,0-14.37,3.1-18.73,9a30.85,30.85,0,0,0-5.54,18c0,16,9.95,26.74,24.74,26.74,11.45,0,19.33-5.82,22.2-16.38L397,81.16h-10.7ZM361,66.05c0.9-7.17,5.81-11.73,12.79-11.73,5.33,0,11.64,3.1,12.52,11.73H361Zm-60.7-15.71c-3.45-3.58-8.06-5.39-13.76-5.39-15.69,0-22.83,13.81-22.83,26.63,0,13.16,7.06,26.44,22.83,26.44a18.33,18.33,0,0,0,13.35-5.42c0,2.28-.1,4.45-0.16,5.38-0.58,8.54-4.68,12.51-12.91,12.51-4.47,0-9.61-1.59-10.6-6l-0.22-1H265.46l0.17,1.41c1.1,9.12,9.11,14.79,20.9,14.79,10.34,0,17.7-3.9,21.28-11.26,1.73-3.55,2.6-8.72,2.6-15.37V46H300.28v4.34ZM287.19,88.49c-3.74,0-12.43-1.69-12.43-17.37,0-10.3,4.87-16.7,12.71-16.7,6.06,0,12.52,4.39,12.52,16.7,0,10.87-4.79,17.37-12.81,17.37m159.67-6.31c0,8.23-6.83,16.53-22.09,16.53-13.5,0-21.53-5.85-22.61-16.45L402,81.16h10.52L412.73,82c1.29,6.38,7.37,7.72,12.24,7.72,5.34,0,11-1.72,11-6.54,0-2.44-1.59-4.18-4.73-5.16-1.86-.55-4.15-1.2-6.56-1.87-4.16-1.16-8.47-2.38-11.12-3.29-6.56-2.35-10.33-6.93-10.33-12.56,0-10.43,10.16-15.11,20.22-15.11,13.46,0,20.42,5.07,21.3,15.49l0.09,1.07H434.5l-0.14-.82c-1-6-7-6.9-10.48-6.9-3,0-10,.53-10,5.5,0,2.25,1.93,3.91,5.89,5.06,1.18,0.33,2.94.78,5,1.31,4.22,1.09,9.48,2.46,12.13,3.37,6.59,2.32,9.93,6.67,9.93,13m49.39,0c0,8.23-6.83,16.53-22.09,16.53-13.5,0-21.53-5.85-22.61-16.45l-0.11-1.09H462L462.12,82c1.29,6.38,7.37,7.72,12.24,7.72,5.34,0,11-1.72,11-6.54,0-2.44-1.59-4.18-4.72-5.16-1.86-.55-4.15-1.2-6.57-1.87-4.16-1.16-8.46-2.38-11.11-3.29-6.57-2.35-10.33-6.93-10.33-12.56,0-10.43,10.16-15.11,20.22-15.11,13.46,0,20.42,5.07,21.29,15.49l0.09,1.07H483.9l-0.14-.82c-1-6-7-6.9-10.48-6.9-3,0-9.95.53-9.95,5.5,0,2.25,1.93,3.91,5.89,5.06,1.18,0.33,2.94.78,5,1.31,4.22,1.09,9.48,2.46,12.13,3.37,6.58,2.32,9.93,6.67,9.93,13">
+                                    </path>
+                                    <path class="PRGS-branding-text"
+                                        d="M504.71,51.49A7.37,7.37,0,1,1,512,44.12a7.23,7.23,0,0,1-7.29,7.37m0-13.49a6.12,6.12,0,1,0,6,6.12,5.91,5.91,0,0,0-6-6.12m-0.85,7.49v2.46h-2.17V40.21h3.62a2.58,2.58,0,0,1,2.86,2.7,2.26,2.26,0,0,1-1.49,2.34l1.77,2.7H506l-1.49-2.46h-0.68ZM505.07,42h-1.21v1.73h1.21a0.86,0.86,0,0,0,1-.85,0.88,0.88,0,0,0-1-.89">
+                                    </path>
+                                    <!--[if lte IE 8]><image width="130" height="32" border="0" src="https://d3ba5g9yhie26y.cloudfront.net/img/progress-logo.png" xlink:href=""><![endif]-->
+                                </svg>
+                                <span class="PRGS-Nav-title">Podio <span class="reg">®</span></span>
+                            </a>
+                        </header>
+                        <div class="PRGS-Nav-content">
+                            <div class="PRGS-Nav-sections">
+                                <ul>
+                                    <li><a href="https://www.progress.com/podio" target="_blank">Overview</a>
+                                    </li>
+                                    <li class="has-dropdown"><a href="javascript:void(0)">Features</a>
+                                        <ul style="min-width:22em;">
+                                            <li class="-db -pl2 -pr2">
+                                                <div class="row">
+                                                    <div class="col-12">
+                                                        <div class="-co-black -fs14 -ttu -fw5 -mb1">Collaboration</div>
+                                                        <hr class="-m1 -ml0 -mr0" /><a
+                                                            href="https://www.progress.com/podio/workspaces"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0-xl-wsnl"
+                                                            target="_blank">Workspaces</a>
+                                                        <a href="https://www.progress.com/podio/task-management"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Task Management</a>
+                                                        <a href="https://www.progress.com/podio/file-sharing"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">File Sharing</a>
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <div class="-co-black -fs14 -ttu -fw5 -mb1">Customization</div>
+                                                        <hr class="-m1 -ml0 -mr0" /><a
+                                                            href="https://www.progress.com/podio/apps"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Podio Apps</a>
+                                                        <a href="https://www.progress.com/podio/workflow-automation"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Workflow Automations</a>
+                                                        <a href="https://www.progress.com/podio/integrations-and-extensions"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Integrations &amp; Extensions</a>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="has-dropdown"><a href="javascript:void(0)">Solutions</a>
+                                        <ul style="min-width:22em;">
+                                            <li class="-db -pl2 -pr2">
+                                                <div class="row">
+                                                    <div class="col-12">
+                                                        <div class="-co-black -fs14 -ttu -fw5 -mb1">By Use Case</div>
+                                                        <hr class="-m1 -ml0 -mr0" /><a
+                                                            href="https://www.progress.com/podio/use-cases/project-management"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0-xl-wsnl"
+                                                            target="_blank">Project Management</a>
+                                                        <a href="https://www.progress.com/podio/use-cases/crm"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">CRM</a>
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <div class="-co-black -fs14 -ttu -fw5 -mb1">By Industry</div>
+                                                        <hr class="-m1 -ml0 -mr0" /><a
+                                                            href="https://www.progress.com/podio/industries/accounting"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Accounting</a>
+                                                        <a href="https://www.progress.com/podio/industries/agencies"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Agencies</a>
+                                                        <a href="https://www.progress.com/podio/industries/real-estate"
+                                                            class="-db -fs15 -fw5 -lh120 -mb1 -pl0 -pr0 -xl-wsnl"
+                                                            target="_blank">Real Estate</a>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li class="has-dropdown"><a href="javascript:void(0)">Resources</a>
+                                        <ul class="-mark-external">
+                                            <li class="-db"><a class="-fs18 -fw6 -mt1 -lh130"
+                                                    href="https://www.progress.com/podio/resources"
+                                                    target="_blank">Resource Center</a>
+                                                <hr class="-m1" />
+                                            </li>
+                                            <li><a href="https://www.progress.com/customers?filter=product%5epodio"
+                                                    target="_blank">Customer Stories</a></li>
+                                            <li><a href="https://www.progress.com/blogs/podio" target="_blank">Blogs</a>
+                                            </li>
+                                            <li><a href="https://docs.sharefile.com/en-us/podio.html"
+                                                    target="_blank">Documentation</a></li>
+                                            <li><a href="https://support.sharefile.com/s/" target="_blank">Community</a>
+                                            </li>
+                                            <li><a href="https://status.podio.com/" target="_blank">Podio Status</a>
+                                            </li>
+                                            <li><a href="https://www.progress.com/podio/contact" target="_blank">Get in
+                                                    touch</a></li>
+                                            <li><a href="https://www.progress.com/podio/partners"
+                                                    target="_blank">Partners</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="https://www.progress.com/podio/pricing" target="_blank">Pricing</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="PRGS-Nav-cta PRGS-Nav-cta--ghost -xl-ml0"><a
+                                    href="https://podio.com/login?force_locale=en_US" class="-pl2 -pr2">Log In</a></div>
+                            <div class="PRGS-Nav-cta"><a href="https://podio.com/signup?force_locale=en_US">Sign Up</a>
+                            </div>
+                            <div class="PRGS-Nav-drop">&nbsp;</div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+
+    </div>
+    <div id="Content_TC11A6E6B002_Col00" class="sf_colsIn ContentWrapper" data-sf-element="EmptyWrapper"
+        data-placeholder-label="EmptyWrapper">
+        <section class="Section" data-sf-element="Section" data-placeholder-label="Section Banner">
+            <div id="Content_C143_Col00" class="sf_colsIn Section-bg Section-bg--n" data-sf-element="Section Background"
+                data-placeholder-label="Section Background"><img loading="eager" fetchpriority="high"
+                    class="-contain -l0 -pa"
+                    src="https://www.progress.com/images/default-source/products/podio/pluses-bg.png?sfvrsn=30e35974_1" /><img
+                    loading="eager" fetchpriority="high" class="-cover"
+                    src="https://www.progress.com/images/default-source/products/podio/hex-bg-ill.svg?sfvrsn=57e17a8a_1" />
+            </div>
+            <div id="Content_C143_Col01" class="sf_colsIn container" data-sf-element="Section Content"
+                data-placeholder-label="Section Content">
+                <div class="row -tac" data-sf-element="Row">
+                    <div id="Content_C148_Col00" class="sf_colsIn col-18" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h1>Simplify Work, Amplify Results with Progress Podio</h1>
+                        <p class="-fs28 -mb4">Unify and automate work with no-code tools, flexible workflows and
+                            customizable business solutions.</p>
+                    </div>
+                </div>
+                <div class="row -tac -mb9" data-sf-element="Row">
+                    <div id="Content_C149_Col00" class="sf_colsIn col-6" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <a href="https://podio.com/signup?force_locale=en_US" class="Btn Btn--prim -db">Sign Up</a>
+                    </div>
+                    <div id="Content_C149_Col01" class="sf_colsIn col-6" data-sf-element="Column 2"
+                        data-placeholder-label="Column 2">
+
+
+                        <a href="https://podio.com/login?force_locale=en_US" class="Btn Btn--sec -db">Log In</a>
+                    </div>
+                </div>
+
+
+                <img loading="lazy"
+                    src="https://www.progress.com/images/default-source/products/podio/podio-head-illustration.png?sfvrsn=aa4cf807_1"
+                    title="podio-head-illustration" />
+                <div class="row -mt9" data-sf-element="Row">
+                    <div id="Content_C153_Col00" class="sf_colsIn col-21" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h2>Structure, Automate and Scale—Your Way</h2>
+                        <p class="-fs24 -mb6">Podio supports building digital workspaces tailored to your team's unique
+                            processes. Whether you're tracking leads, managing projects, streamlining operations or
+                            automating approvals, Podio is built to support a wide range of workflows. With powerful
+                            no-code tools, automation and real-time collaboration, Podio helps you structure, scale and
+                            simplify work&mdash;on your terms.</p>
+                        <h3>Key Capabilities:</h3>
+                    </div>
+                </div>
+                <div class="row" data-sf-element="Row">
+                    <div id="Content_C155_Col00" class="sf_colsIn col-12" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h4 class="-mb3">Customize</h4>
+                        <ul class="ListAdapt -vs1 -fs20 -accent-green5">
+                            <li>No-code drag and drop builder to customize your data structure</li>
+                            <li>Personalized dashboards and workspace layouts</li>
+                            <li>Multiple data views: table, kanban, calendar and badge</li>
+                            <li>Pre-built templates to jumpstart setup</li>
+                            <li>Bidirectional relationship fields to link related data items</li>
+                            <li>Webforms for data intake to capture external submissions</li>
+                        </ul>
+                    </div>
+                    <div id="Content_C155_Col01" class="sf_colsIn col-12" data-sf-element="Column 2"
+                        data-placeholder-label="Column 2">
+
+                        <img loading="lazy"
+                            src="https://www.progress.com/images/default-source/products/podio/customizeeb80215c-77f8-4dbb-8d3d-04a1f08cc322.svg?sfvrsn=2e907118_1"
+                            title="Customize" />
+                    </div>
+                </div>
+
+
+
+                <hr class="-mt4 -mb4" />
+                <div class="row" data-sf-element="Row">
+                    <div id="Content_C156_Col00" class="sf_colsIn col-12" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h4 class="-mb3">Automate</h4>
+                        <ul class="ListAdapt -vs1 -fs20 -accent-green5">
+                            <li>Customize powerful workflows with If-This-Then-That rules</li>
+                            <li>Automate task assignments, status updates and notifications</li>
+                            <li>Use calculations and custom rules to power dynamic workflows</li>
+                            <li>Integrate with 3rd party tools and other systems of records</li>
+                            <li>Trigger actions across systems with API-first flexibility</li>
+                            <li>Generate pdf documents from templates</li>
+                            <li>Initiate signature and approval requests</li>
+                            <li>Automate email and SMS delivery using dynamic content</li>
+                        </ul>
+                    </div>
+                    <div id="Content_C156_Col01" class="sf_colsIn col-12" data-sf-element="Column 2"
+                        data-placeholder-label="Column 2">
+
+                        <img loading="lazy"
+                            src="https://www.progress.com/images/default-source/products/podio/automate5fa4e0cd-6502-46a8-b6cd-d41446ffbfd4.svg?sfvrsn=d6dd6394_1"
+                            title="Automate" />
+                    </div>
+                </div>
+
+
+
+                <hr class="-mt4 -mb4" />
+                <div class="row" data-sf-element="Row">
+                    <div id="Content_C157_Col00" class="sf_colsIn col-12" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h4 class="-mb3">Collaborate</h4>
+                        <ul class="ListAdapt -vs1 -fs20 -accent-green5">
+                            <li>Real-time collaboration with comments, file sharing and mentions</li>
+                            <li>Shared workspaces among team members</li>
+                            <li>Client Access with free external licenses</li>
+                            <li>Mobile apps for iOS, Android and iPad</li>
+                            <li>Contextual search to find relevant content, conversations and records</li>
+                            <li>Multi-level permissions to support controlled sharing and focused teamwork</li>
+                            <li>Detailed user activity and revision history to support transparency and audit
+                                preparation</li>
+                        </ul>
+                    </div>
+                    <div id="Content_C157_Col01" class="sf_colsIn col-12" data-sf-element="Column 2"
+                        data-placeholder-label="Column 2">
+
+                        <img loading="lazy"
+                            src="https://www.progress.com/images/default-source/products/podio/collaborate7a2d3179-299e-4576-815c-fd8f635dae47.svg?sfvrsn=a85a9d99_1"
+                            title="Collaborate" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="Section -pt8 -pb8 -br20" data-sf-element="Section" data-placeholder-label="Section">
+            <div id="Content_C008_Col00" class="sf_colsIn container" data-sf-element="Section Content"
+                data-placeholder-label="Section Content">
+
+
+                <h4 class="-mb5">Trusted Leader in Flexible Work Management Solutions</h4>
+
+
+                <div class="-pr">
+                    <div class="Awwards-Slider -vam  -h--custom">
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img
+                                    src="https://www.progress.com/images/default-source/products/podio/g2-gridleader-podio-1.svg?sfvrsn=d1c11ca7_1"
+                                    alt="ShareFile Reviews & Ratings 2025" /></div><a
+                                href="https://www.g2.com/products/progress-podio/reviews#product-header" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">Progress Podio
+                                Reviews 2025: Details, Pricing &amp; Features | G2 </a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img
+                                    src="https://www.progress.com/images/default-source/products/podio/g2-easiestsetup-podio-1.svg?sfvrsn=55a03acb_1"
+                                    alt="2025 G2 Easiest Setup" /></div><a
+                                href="https://www.g2.com/products/progress-podio/reviews#product-header" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">2025 G2 Easiest
+                                Setup</a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img
+                                    src="https://www.progress.com/images/default-source/products/podio/g2-bestroi-podio-1.svg?sfvrsn=3c2a6a5e_1"
+                                    alt="G2-gridleader.podio 1" /></div><a
+                                href="https://www.g2.com/products/progress-podio/reviews#product-header" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">2025 G2 Best Est.
+                                ROI</a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img
+                                    src="https://www.progress.com/images/default-source/products/podio/editable_date.svg?sfvrsn=ce9091cc_1"
+                                    alt="2025 Capterra Shortlist for Team Communication" /></div><a
+                                href="https://www.capterra.com/team-communication-software/shortlist/" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">2025 Capterra
+                                Shortlist for Team Communication</a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img border="0"
+                                    src="https://brand-assets.capterra.com/badge/4788fa24-8440-416b-b0ee-848939bb1a60.png"
+                                    class="-w10" data-sf-ec-immutable="" /></div><a
+                                href="https://www.capterra.com/digital-workplace-software/shortlist/" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">2024 Capterra
+                                Shortlist for Digital Workplace</a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img
+                                    src="https://static.trustradius.com/images/awards/Tech%20Cares%202024%20Gradient.png"
+                                    alt="2024 TrustRadius Tech Cares Awards" class="-w8" data-sf-ec-immutable="" />
+                            </div><a href="https://www.trustradius.com/products/podio/reviews" target="_blank"
+                                class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">2024 TrustRadius
+                                Tech Cares Awards</a>
+                        </div>
+                        <div class="-tac -vam -pl2 -pr2">
+                            <div class=" -h10 -mb2"><img border="0"
+                                    src="https://brand-assets.softwareadvice.com/badge/96f280d3-6ec6-45d0-bd2f-9f6531f98d40.png"
+                                    data-sf-ec-immutable="" class="-w8" /></div><a
+                                href="https://www.softwareadvice.com/project-management/team-management-comparison/"
+                                target="_blank" class="-fs20 -fw6 -ff-title -lh100" data-sf-ec-immutable=""
+                                referrerpolicy="no-referrer-when-downgrade" data-track-instance="1">Best Team Management
+                                Softwares </a>
+                        </div>
+                    </div><!-- controls -->
+
+                    <div class="Slider-navigation Slider-navigation--outside"><a
+                            class="Slider-awward-prev Slider-prev -i-arrow-l -pl1 -fs36" href="javascript:void(0)"
+                            role="button" title="Go to previous slide" aria-label="Previous"
+                            data-sf-ec-immutable=""></a><a class="Slider-awward-next Slider-next -i-arrow-r -pr1 -fs36"
+                            href="javascript:void(0)" role="button" title="Go to next slide" aria-label="Next"
+                            data-sf-ec-immutable=""></a></div><!-- / controls -->
+                </div>
+
+
+            </div>
+        </section>
+
+        <section class="Section -tint-blue12" data-sf-element="Section" data-placeholder-label="Section">
+            <div id="Content_C144_Col00" class="sf_colsIn container" data-sf-element="Section Content"
+                data-placeholder-label="Section Content">
+                <div class="row -mb6" data-sf-element="Row">
+                    <div id="Content_C145_Col00" class="sf_colsIn col-20" data-sf-element="Column 1"
+                        data-placeholder-label="Column 1">
+
+
+                        <h6>The Business Benefit</h6>
+                        <h2>Boost Efficiency, Empower Teams<br /> and Scale with Confidence</h2>
+                        <p class="-fs24">Podio supports businesses of all sizes streamline operations, improve
+                            visibility and make more informed decisions. Whether you're a startup or a global
+                            enterprise, Podio is built to support a range of needs with advanced automation and
+                            customizable workflows—leaving teams to focus on high-impact work.</p>
+                    </div>
+                </div>
+
+
+
+                <ul class="ListAdapt -multi-3 -i-success -accent-green5">
+                    <li>
+                        <h5 class="-fs24 -fw6">Boost Productivity</h5>
+                        <p class="-fs17 -mt0h -mb3">Automate repetitive tasks and streamline handoffs with structured
+                            workflows that save time and minimize errors.</p>
+                    </li>
+                    <li>
+                        <h5 class="-fs24 -fw6">Improve Collaboration</h5>
+                        <p class="-fs17 -mt0h -mb3">Break down silos with shared workspaces, client access, real-time
+                            updates and mobile-ready tools.</p>
+                    </li>
+                    <li>
+                        <h5 class="-fs24 -fw6">Enhance Visibility</h5>
+                        <p class="-fs17 -mt0h -mb3">Centralize data, conversations and project updates in one place for
+                            real-time insights and accountability.</p>
+                    </li>
+                    <li>
+                        <h5 class="-fs24 -fw6">Scale with Flexibility</h5>
+                        <p class="-fs17 -mt0h -mb3">Tailor Podio to your evolving business needs with flexible
+                            architecture, robust APIs and security features designed to support enterprise needs.&nbsp;
+                        </p>
+                    </li>
+                    <li>
+                        <h5 class="-fs24 -fw6">Accelerate Time to Value</h5>
+                        <p class="-fs17 -mt0h -mb3">Quickly launch custom apps and workspaces using no-code
+                            tools.<br /><br /></p>
+                    </li>
+                    <li>
+                        <h5 class="-fs24 -fw6">One Platform. Endless Possibilities.</h5>
+                        <p class="-fs17 -mt0h -mb3">Support multiple work types&mdash;CRM, project tracking, approvals,
+                            and more&mdash;on a single platform to help reduce tool sprawl and license costs.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="Section Section--patch -pt8 -pb8 -br20" data-sf-element="Section"
+            data-placeholder-label="Section">
+            <div id="Content_C008_Col00" class="sf_colsIn container" data-sf-element="Section Content"
+                data-placeholder-label="Section Content">
+
+
+                <h4 class="-fs40 -fw4 -mb6">Trusted by Thousands of Organisations... All Around the World!</h4>
+
+
+                <div class="-pr -nav-outside--custom">
+                    <div class="LogosSlider -vam">
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/uqam.png?sfvrsn=57953fb2_1"
+                                height="200" width="300" alt="uqam" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-itv-300x200.png?sfvrsn=609ccaba_1"
+                                height="200" width="300" alt="Logo-itv-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-integrity-300x200.png?sfvrsn=c6c21220_1"
+                                height="200" width="300" alt="Logo-Integrity-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-kandio-300x200.png?sfvrsn=abcedd88_1"
+                                height="200" width="300" alt="Logo-kandio-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-dover-300x200.png?sfvrsn=dc82b3ee_1"
+                                height="200" width="300" alt="Logo-Dover-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-markoff-300x200.png?sfvrsn=2e058330_1"
+                                height="200" width="300" alt="Logo-Markoff-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-schuster-300x200.png?sfvrsn=abae1c4_1"
+                                height="200" width="300" alt="Logo-Schuster-300x200" /></div>
+                        <div class="-tac -vam -pl2 -pr2"><img
+                                src="https://www.progress.com/images/default-source/products/podio/logo-microboards-300x200.png?sfvrsn=f387ac8e_1"
+                                height="200" width="300" alt="Logo-Microboards-300x200" /></div>
+                    </div><!-- controls -->
+
+                    <div class="Slider-navigation  Slider-navigation--outside"><a
+                            class="Slider-prev -i-arrow-l -pl1 -fs36" href="javascript:void(0)" role="button"
+                            title="Go to previous slide" aria-label="Previous"></a><a
+                            class="Slider-next -i-arrow-r -pr1 -fs36" href="javascript:void(0)" role="button"
+                            title="Go to next slide" aria-label="Next"></a></div>
+                    <!-- / controls -->
+                </div>
+
+
+            </div>
+        </section>
+
+        <section class="Section -bg-purple4 -pt9 -pb0" data-sf-element="Section" data-placeholder-label="Section">
+            <div id="Content_C131_Col00" class="sf_colsIn container -pr -pb-custom" data-sf-element="Section Content"
+                data-placeholder-label="Section Content">
+
+
+
+
+
+                <h2 class="-mb2">What Our Customers Say</h2>
+                <p class="-fs24">Real Teams. Real Results.</p>
+
+
+                <div class="-pr">
+                    <div class="Testimonials Testimonials-slider prgs-tabs -mb2">
+                        <blockquote class="is-active">
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Grew 30x with Podio generating 5x ROI in six months </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">We wanted to have something custom,
+                                            and Anders (from Workways) told me about his Podio experience and how you
+                                            can build whatever you want and his recommendation on where to start.
+                                            Without Podio and its automations, my company would be a lot less
+                                            profitable.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Stefan
+                                            Stojkovic, </span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb1">Founder, GulvKanonen </p><span
+                                            class=" -fs20 -fw4 -c-white -op-8 -mb3 -db">In collaboration with trusted
+                                            Podio Partner, Workways </span>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/gulvkanonen"
+                                        target="_blank" class="Btn Btn--round -vam -i-mark-arrow"
+                                        alt="Grew 30x with Podio generating 5x ROI in six months"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/forside-bannertop.jpg?sfvrsn=951019_1"
+                                            class="-l-full" alt="forside-bannertop" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                        <blockquote>
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Automate to operate without boundaries </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">What can easily take 4-to-6-person
+                                            team in comparable companies, is handled by 0.25 of an employee in our
+                                            organization with Podio.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Kasper
+                                            Dam</span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb3">Founder and CEO, Kandio </p>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/kandio" target="_blank"
+                                        class="Btn Btn--round -vam -i-mark-arrow"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/website_customer_stories_gettyimages-1356386299.webp?sfvrsn=462c98eb_1"
+                                            class="-l-full" alt="Automate to operate without boundaries" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                        <blockquote>
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Managing growth with technology </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">I now have a product that is as
+                                            simple or as complex as I want it to be. My favorite thing about Podio, is
+                                            how it does only what I need it to do and nothing more and nothing
+                                            less.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Matthew
+                                            Markoff</span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb3">Founder and Tax Partner, Markoff
+                                            &amp; Malatesta CPAs PLLC </p>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/markoff-malatesta-cpas-pllc"
+                                        target="_blank" class="Btn Btn--round -vam -i-mark-arrow"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full
+                                        story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/website_blogs_gettyimages-1183666141.jpg?sfvrsn=59f3c338_1"
+                                            class="-l-full" alt="Managing growth with technology" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                        <blockquote>
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Podio keeps Integrity's teams connected and informed </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">We needed an intuitive solution to
+                                            the problem of collaborating across diverse operating contexts and
+                                            time-zones, and to reduce the pain points of sharing spreadsheets back and
+                                            forth. Podio transformed our entire information environment and instilled a
+                                            culture of collaborative knowledge management.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Will Lowrie
+                                        </span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb3">Head of Data and Knowledge
+                                            Management, Integrity </p>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/integrity-global"
+                                        target="_blank" class="Btn Btn--round -vam -i-mark-arrow"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full
+                                        story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/website_customer_stories_gettyimages-1320523831.jpg?sfvrsn=d90675ce_1"
+                                            class="-l-full"
+                                            alt="Podio keeps Integrity&#39;s teams connected and informed" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                        <blockquote>
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Enterprise collaboration and business process automation
+                                    </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">Everything in Podio has enabled us
+                                            to take the tool, make it ours and do exactly what we want with it as
+                                            opposed to trying to fit our business into something else and does it in a
+                                            way that is simple enough that most people can figure it out.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Chris
+                                            Blanchard </span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb3">Director of IT, Schuster Companies
+                                        </p>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/schuster-concrete-companies"
+                                        target="_blank" class="Btn Btn--round -vam -i-mark-arrow"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full
+                                        story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/website_customer_stories_gettyimages-1320808169.jpg?sfvrsn=9b9bec5f_1"
+                                            class="-l-full"
+                                            alt="Enterprise collaboration and business process automation" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                        <blockquote>
+                            <div class="row -l-dt">
+                                <div class="col-24">
+                                    <h3 class="-fs50 -mb3">Giving a voice to the voiceless with Podio </h3>
+                                </div>
+                                <div class="col-11 -l-full -m-full -m-mb2">
+                                    <p class="-fs28 -fw3 Quote-wrap -mb3"><span
+                                            class="Quote -db -pb1 -ff-title -fs28 ">We shared those records with the
+                                            hospital and identified that the person needed insulin. If that hadn&rsquo;t
+                                            gotten picked up from his Podio records, who knows what could&rsquo;ve
+                                            happened there.</span>
+                                    </p><cite class="-c-black -fw4 -ttn -fsn -db"><span class="h5 -db -mb0">Jaquie Mills
+                                        </span>
+                                        <p class="  -fs20 -fw4 -c-white -op-8 -mb3">Managing Director, Microboards
+                                            Australia </p>
+                                    </cite>
+                                    <a href="https://www.sharefile.com/resource/customer-story/microboards-australia"
+                                        target="_blank" class="Btn Btn--round -vam -i-mark-arrow"
+                                        referrerpolicy="no-referrer-when-downgrade">Read full
+                                        story</a>
+                                </div>
+                                <div class="col-12 col--offset-1 -l-full -l-dtc -l-mb3">
+                                    <div class="ResourceItem-image -l-full "><img
+                                            src="https://www.progress.com/images/default-source/products/podio/website_photography_gettyimages-1084167490.jpg?sfvrsn=d1b842fc_1"
+                                            class="-l-full" alt="Giving a voice to the voiceless with Podio" /></div>
+                                </div>
+                            </div>
+                        </blockquote>
+                    </div>
+                    <div class="-tac -l-tal">
+                        <div class="Dots-wrapper -c-white" data-prgs-plugin="tabs" data-tabs-set-anchors="false"
+                            data-tabs-scroll-to-tabs="false" data-tabs-animate-height="true"
+                            data-tabs-automated-freeze="false"><a href="javascript:void(0)" class="Slider-dot is-active"
+                                aria-label="Slide 1" data-track-instance="1"></a><a href="javascript:void(0)"
+                                class="Slider-dot" aria-label="Slide 2" data-track-instance="2"></a><a
+                                href="javascript:void(0)" class="Slider-dot" aria-label="Slide 3"
+                                data-track-instance="3"></a><a href="javascript:void(0)" class="Slider-dot"
+                                aria-label="Slide 4" data-track-instance="4"></a><a href="javascript:void(0)"
+                                class="Slider-dot" aria-label="Slide 5" data-track-instance="5"></a><a
+                                href="javascript:void(0)" class="Slider-dot" aria-label="Slide 6"
+                                data-track-instance="6"></a></div>
+                    </div>
+                    <div class="Slider-navigation Slider-navigation--outside -xl-dn"><a href="javascript:void(0)"
+                            class="Slider-prev js-prev -i-arrow-l -fs36" aria-label="Previous slide"
+                            data-track-instance="4"></a><a href="javascript:void(0)"
+                            class="Slider-next js-next -i-arrow-r -fs36" aria-label="Next slide"
+                            data-track-instance="5"></a></div>
+                </div>
+            </div>
+        </section>
+        <section class="Section -bg-purple4 -pt0 -pb10" data-sf-element="Section" data-placeholder-label="Section">
+            <div id="Content_C007_Col00" class="sf_colsIn" data-sf-element="Section Content"
+                data-placeholder-label="Section Content"></div>
+        </section>
+    </div>
+
+
+
+    <section class="Section Section--patch -pt7 -pb7 -tint-blue12">
+        <div class="Section-bg"><img
+                src="https://www.progress.com/images/default-source/products/podio/prefooter-bg.svg?sfvrsn=f54f056b_1"
+                loading="lazy" title="prefooter-bg" alt="prefooter-bg" /></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-15 -vam -xl-two-thirds -l-full -l-mb3">
+                    <h2>Get Started on Podio</h2>
+                    <p class="-fs24 -mb0">For streamlined work that will drive your business forward.</p>
+                </div>
+                <div class="col-6 col--offset-3 -vam -xl-ml4 -l-ml0 -l-third -m-half -s-full"><a
+                        href="https://www.progress.com/podio/pricing" class="Btn Btn--prim -db" target="_blank">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<footer class="PRGS-Footer is-large" data-prgs-footer-version="stable" data-lang="en">
+    <div class="PRGS-container">
+        <div class="-mb0 PRGS-Footer-sitemap">
+            <div class="PRGS-row">
+                <div class="PRGS-col-6">
+                    <div class="-ff-base -fs15 h3">Product</div>
+                    <ul class="-ff-base -fw5">
+                        <li>
+                            <a href="https://www.progress.com/podio/use-cases/project-management" target="_blank" aria-label="DevOps (opens in new window)" class="">Project Management <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/podio/use-cases/crm" target="_blank">CRM <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/podio/workflow-automation" target="_blank">Workflow Automation <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/podio/pricing" target="_blank">Pricing <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="PRGS-col-6">
+                    <div class="-ff-base -fs15 h3">Quick Links</div>
+                    <ul class="-ff-base -fw5">
+                        <li>
+                            <a href="https://www.progress.com/podio/resources" target="_blank">Resource Center <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/customers?filter=product^podio" target="_blank">Customer Stories <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://podio.com/extensions">Extensions</a>
+                        </li>
+                        <li>
+                            <a href="https://podio.com/market">App Market</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="PRGS-col-6">
+                    <div class="-ff-base -fs15 h3">Support</div>
+                    <ul class="-ff-base -fw5">
+                        <li>
+                            <a href="https://support.sharefile.com/s/" target="_blank">Help Center <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/podio/sales" target="_blank">Request a Demo <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.progress.com/podio/partners/find" target="_blank">Find a Partner <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://status.podio.com/" target="_blank">Podio Status <span class="-fs16 -i-external -vat"></span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="PRGS-col-6">
+                    <div class="-ff-base -fs15 h3">Connect With Us</div>
+                    <a href="https://www.progress.com/company/contact" class="-bsn -ff-base -fs18 -mb2 Btn" target="_blank">Get in Touch</a>
+                    <div class="PRGS-Footer-social -tal">
+                        <a href="https://www.facebook.com/progresssw" title="facebook" target="_blank" aria-label="facebook (opens in new window)">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" width="24" height="24" role="img" aria-label="Facebook icon">
+                                <path d="m36.8 18.4c0-10.1-8.2-18.4-18.4-18.4-10.1 0-18.4 8.3-18.4 18.4 0 8.7 6 15.9 14 17.9v-12.3l-3.8 0.1v-5.7h3.8v-2.4c0-6.3 2.8-9.2 9-9.2 1.1 0 3.1 0.3 4 0.5v5.1c-0.5-0.1-1.2-0.1-2.2-0.1-3 0-4.2 1.2-4.2 4.1v2h6.1l-1.1 5.7h-5v12.6c9.2-1.1 16.2-8.9 16.2-18.3">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/company/progress-software" title="linkedin" target="_blank" aria-label="linkedin (opens in new window)">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 37 37" width="24" height="24" role="img" aria-label="Linkedin icon">
+                                <path d="m34 3.8v26.4c0 2.1-1.7 3.8-3.8 3.8h-26.4c-2.1 0-3.8-1.7-3.8-3.8v-26.4c0-2.1 1.7-3.8 3.8-3.8h26.4c2.1 0 3.8 1.7 3.8 3.8zm-23.7 9.1h-5.1v16.4h5.1zm0.4-5.2c0-1.6-1.3-3-3-3-1.6 0-3 1.4-3 3 0 1.7 1.4 3.1 3 3.1 1.7 0 3-1.4 3-3.1zm18.6 11.2c0-4.4-2.5-6.5-6-6.5-3.5 0-4.9 2.7-4.9 2.7v-2.2h-4.9v16.4h4.9v-8.6c0-2.3 1-3.7 3.1-3.7 1.8 0 2.7 1.3 2.7 3.7v8.6h5.1z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="https://www.youtube.com/user/Podio" title="youtube" target="_blank" aria-label="youtube (opens in new window)">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 30" width="24" height="24" role="img" aria-label="YouTube icon">
+                                <path d="m41.7 14.6c0 0 0 6.8-0.9 10-0.5 1.8-1.9 3.2-3.7 3.7-3.2 0.9-16.3 0.9-16.3 0.9 0 0-13 0-16.2-0.9-1.8-0.5-3.2-1.9-3.7-3.7-0.9-3.2-0.9-10-0.9-10 0 0 0-6.8 0.9-10 0.5-1.8 1.9-3.2 3.7-3.7 3.2-0.9 16.2-0.9 16.2-0.9 0 0 13.1 0 16.3 0.9 1.8 0.5 3.2 1.9 3.7 3.7 0.9 3.2 0.9 10 0.9 10zm-14.2 0l-10.8-6.3v12.5z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr class="-mb3 -mt0">
+    <div class="PRGS-container">
+        <div class="PRGS-Footer-core -mb4">
+            <div class="row">
+                <div class="-ff-base -l-full col-14">
+                    <a href="https://www.progress.com" class="PRGS-Footer-logo -pr -dib -mb0" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="130" height="32" viewBox="0 0 512 120" role="img" aria-label="Progress logo">
+                            <path class="PRGS-branding-shape" d="M95.52,29.33h0v51a3.93,3.93,0,0,1-1.78,3.08l-1.67,1L79.35,91.76l-8.59,5-1.78,1V42.6L21.23,15,43.91,1.93,46,0.74a3.94,3.94,0,0,1,3.56,0L81,18.9l14.51,8.38v2.05ZM58.36,48.72l-9.79-5.66L25.66,29.83a4,4,0,0,0-3.56,0L1.77,41.57,0,42.6,34.49,62.51v39.83l20.3-11.73,1.79-1a3.94,3.94,0,0,0,1.78-3.08V48.72ZM0,82.43L23.86,96.21V68.63Z">
+                            </path>
+                            <path class="PRGS-branding-text" d="M148.09,27.28h-26V97.76h11.55V70.1h14.57c15.77,0,24.45-7.7,24.45-21.69,0-6.35-2.4-21.12-24.55-21.12M160.89,48.6c0,7.95-4.12,11.19-14.24,11.19h-13V37.69h14.57c8.56,0,12.71,3.57,12.71,10.91M207,46.41l0.87,0.42-2,10.42-1.35-.42a11.32,11.32,0,0,0-3.34-.51c-10.79,0-11.67,8.59-11.67,19V97.76H178.87V46h10v6.24c2.73-4.2,6-6.37,10.37-6.9A14.55,14.55,0,0,1,207,46.41M233.29,45c-8.42,0-15.16,3.2-19.5,9.27-4.56,6.37-5.23,13.85-5.23,17.74,0,16.36,9.7,26.92,24.73,26.92,18.26,0,24.73-14.71,24.73-27.3,0-7.25-2.15-13.82-6-18.51-4.41-5.31-10.87-8.12-18.7-8.12m0,44.38c-8.37,0-13.57-6.66-13.57-17.37s5.2-17.55,13.57-17.55S247,61.23,247,71.78c0,10.83-5.24,17.56-13.66,17.56M347.89,46.41l0.87,0.42-2,10.42-1.35-.42a11.26,11.26,0,0,0-3.33-.51c-10.78,0-11.66,8.59-11.66,19V97.76H319.76V46h10v6.24c2.73-4.2,6-6.37,10.37-6.9a14.54,14.54,0,0,1,7.73,1.06m38.4,34.76-0.2.57c-2.23,6.36-7.57,7.7-11.65,7.7-8.09,0-13.3-5.37-13.81-14.09h36.59l0.13-1a31.26,31.26,0,0,0,.12-4.12c0-.34,0-0.64,0-0.93C396.93,54.78,387.48,45,374,45c-7.9,0-14.37,3.1-18.73,9a30.85,30.85,0,0,0-5.54,18c0,16,9.95,26.74,24.74,26.74,11.45,0,19.33-5.82,22.2-16.38L397,81.16h-10.7ZM361,66.05c0.9-7.17,5.81-11.73,12.79-11.73,5.33,0,11.64,3.1,12.52,11.73H361Zm-60.7-15.71c-3.45-3.58-8.06-5.39-13.76-5.39-15.69,0-22.83,13.81-22.83,26.63,0,13.16,7.06,26.44,22.83,26.44a18.33,18.33,0,0,0,13.35-5.42c0,2.28-.1,4.45-0.16,5.38-0.58,8.54-4.68,12.51-12.91,12.51-4.47,0-9.61-1.59-10.6-6l-0.22-1H265.46l0.17,1.41c1.1,9.12,9.11,14.79,20.9,14.79,10.34,0,17.7-3.9,21.28-11.26,1.73-3.55,2.6-8.72,2.6-15.37V46H300.28v4.34ZM287.19,88.49c-3.74,0-12.43-1.69-12.43-17.37,0-10.3,4.87-16.7,12.71-16.7,6.06,0,12.52,4.39,12.52,16.7,0,10.87-4.79,17.37-12.81,17.37m159.67-6.31c0,8.23-6.83,16.53-22.09,16.53-13.5,0-21.53-5.85-22.61-16.45L402,81.16h10.52L412.73,82c1.29,6.38,7.37,7.72,12.24,7.72,5.34,0,11-1.72,11-6.54,0-2.44-1.59-4.18-4.73-5.16-1.86-.55-4.15-1.2-6.56-1.87-4.16-1.16-8.47-2.38-11.12-3.29-6.56-2.35-10.33-6.93-10.33-12.56,0-10.43,10.16-15.11,20.22-15.11,13.46,0,20.42,5.07,21.3,15.49l0.09,1.07H434.5l-0.14-.82c-1-6-7-6.9-10.48-6.9-3,0-10,.53-10,5.5,0,2.25,1.93,3.91,5.89,5.06,1.18,0.33,2.94.78,5,1.31,4.22,1.09,9.48,2.46,12.13,3.37,6.59,2.32,9.93,6.67,9.93,13m49.39,0c0,8.23-6.83,16.53-22.09,16.53-13.5,0-21.53-5.85-22.61-16.45l-0.11-1.09H462L462.12,82c1.29,6.38,7.37,7.72,12.24,7.72,5.34,0,11-1.72,11-6.54,0-2.44-1.59-4.18-4.72-5.16-1.86-.55-4.15-1.2-6.57-1.87-4.16-1.16-8.46-2.38-11.11-3.29-6.57-2.35-10.33-6.93-10.33-12.56,0-10.43,10.16-15.11,20.22-15.11,13.46,0,20.42,5.07,21.29,15.49l0.09,1.07H483.9l-0.14-.82c-1-6-7-6.9-10.48-6.9-3,0-9.95.53-9.95,5.5,0,2.25,1.93,3.91,5.89,5.06,1.18,0.33,2.94.78,5,1.31,4.22,1.09,9.48,2.46,12.13,3.37,6.58,2.32,9.93,6.67,9.93,13">
+                            </path>
+                            <path class="PRGS-branding-text" d="M504.71,51.49A7.37,7.37,0,1,1,512,44.12a7.23,7.23,0,0,1-7.29,7.37m0-13.49a6.12,6.12,0,1,0,6,6.12,5.91,5.91,0,0,0-6-6.12m-0.85,7.49v2.46h-2.17V40.21h3.62a2.58,2.58,0,0,1,2.86,2.7,2.26,2.26,0,0,1-1.49,2.34l1.77,2.7H506l-1.49-2.46h-0.68ZM505.07,42h-1.21v1.73h1.21a0.86,0.86,0,0,0,1-.85,0.88,0.88,0,0,0-1-.89">
+                            </path>
+
+                        </svg>
+                    </a>
+                    <p class="-ff-base -fs11 -ml0 -mt0 -mwn -pb2 PRGS-Footer-copyright">Copyright © 2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.</p>
+                    <a href="https://www.progress.com/company?_gl=1*e3v823*_gcl_au*MTUyNjc1MDk1MC4xNzU5ODIwNzI3*_ga*MjE0OTQxMTkzLjE3MjYwMzY2MjU.*_ga_9JSNBCSF54*czE3NjIxNTU2ODgkbzk3JGcwJHQxNzYyMTU1Njk3JGo1MSRsMCRoMA.." target="_blank" rel="noopener" data-sf-ec-immutable="" class="-c-black -fs18 -fw5 -mr1 -dib" referrerpolicy="no-referrer-when-downgrade">About Us</a>
+                    <a href="/awards" data-sf-ec-immutable="" class="-c-black -fs18 -fw5 -mr1 -dib" referrerpolicy="no-referrer-when-downgrade">Awards</a>
+                    <a href="https://investors.progress.com/press-releases" target="_blank" rel="noopener" data-sf-ec-immutable="" class="-c-black -fs18 -fw5 -mr1 -dib">Press Releases</a>
+                    <a href="https://www.progress.com/company/press-coverage" target="_blank" rel="noopener" data-sf-ec-immutable="" class="-c-black -fs18 -fw5 -mr1 -dib" referrerpolicy="no-referrer-when-downgrade">Media Coverage</a>
+                    <a href="/careers" data-sf-ec-immutable="" class="-c-black -fs18 -fw5 -mr1 -dib" referrerpolicy="no-referrer-when-downgrade">Careers</a>
+                    <a href="https://www.progress.com/company/offices" target="_blank" rel="noopener" data-sf-ec-immutable="" class="-c-black -dib -fs18 -fw5 -mr1" referrerpolicy="no-referrer-when-downgrade">Offices</a>
+
+                    <p class="-c-grey -ff-base -fs11 -mt2">Progress and certain product names used herein are trademarks or registered trademarks of Progress Software Corporation and/or one of its subsidiaries or affiliates in the U.S. and/or other countries. See <a class="-c-black -dib -h-op-6 -ntdu" href="https://www.progress.com/legal/trademarks" target="_blank" data-sf-ec-immutable="" referrerpolicy="no-referrer-when-downgrade">Trademarks</a> for appropriate markings. All rights in any other trademarks contained herein are reserved by their respective owners and their inclusion does not imply an endorsement, affiliation, or sponsorship as between Progress and the respective owners.</p>
+                </div>
+                <div class="col-10 -l-full -vab -tar -l-tal">
+                    <ul class="List0 -fs15 -fw5 -pl0 -mb0 -vs0">
+                        <li class="-dib">
+                            <a href="https://www.progress.com/trust-center" target="_blank" rel="noopener" data-sf-ec-immutable="" class="-pr1 -ntdu -fs11 -fw5 -ff-base" referrerpolicy="no-referrer-when-downgrade">Security Center</a>
+                        </li>
+                        <li class="-dib">
+                            <a href="https://www.progress.com/legal/privacy-center" target="_blank" rel="noopener" data-sf-ec-immutable="" class="-pr1 -ntdu -fs11 -fw5 -ff-base" referrerpolicy="no-referrer-when-downgrade">Privacy Center</a>
+                        </li>
+                        <li class="-dib -ml1">
+                            <a href="https://www.progress.com/legal" target="_blank" class="-ntdu -fs11 -fw5 -ff-base" rel="noopener" data-sf-ec-immutable="" referrerpolicy="no-referrer-when-downgrade">License Agreement</a>
+                        </li>
+                    </ul>
+                    <p class="-fs15 -mb1">
+                        <a href="https://forms.progress.com/ccpa-subscription" target="_blank" rel="noopener" class="-ntdu -c-black -h-op-6 -fs11 -fw5 -ff-base" data-sf-ec-immutable="">Do Not Sell or Share My Personal Information</a>
+                    </p>
+                    <p class="-fs13">Powered by <a href="https://www.progress.com/sitefinity-cms" target="_blank" rel="noopener" class="-dib -fw5 -ntdu -c-black -h-op-6 -ff-base" data-sf-ec-immutable="" referrerpolicy="no-referrer-when-downgrade">Progress Sitefinity</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="https://d3ba5g9yhie26y.cloudfront.net/cache/1000/js/all.min.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+        navigator.sayswho = function () { var u = navigator.userAgent, n, t, r, f, i = u.match(/(opera|chrome|safari|firefox|msie|trident(?=\/))\/?\s*(\d+)/i) || []; /trident/i.test(i[1]) ? (console.log("in trident"), n = /\brv[ :]+(\d+)/g.exec(u) || [], t = "ie", r = n[1] || "") : i[1] === "Chrome" ? (n = u.match(/\b(OPR|Edge)\/(\d+)/), n != null ? (t = n.slice(1, 2).toString().toLowerCase().replace("opr", "opera"), r = n.slice(2)) : (t = i[1].toString().toLowerCase(), r = i[2].toString())) : (t = i[1].toString().toLowerCase(), r = i[2].toString()); f = "t-" + t + " t-" + t + r; document.querySelector("html").setAttribute("class", f) }()
+    </script>
+
+    <!-- <script data-sf-pers-id="5eb48eca-4a14-4f3d-a4b8-d1c94062263a" data-sf-pers-raise-events="True"
+        data-sf-pers-page-node-id="a60b8f99-60db-4322-85c6-df5f3495b2ac"
+        data-sf-pers-page-data-id="690bc460-cddb-4dab-a23b-19348fa4721f"
+        data-sf-pers-page-node-key="A60B8F99-60DB-4322-85C6-DF5F3495B2AC/3df8bdf1-9630-4d26-8de0-de3659b0e294/SitefinitySiteMap"
+        data-sf-app-path="/"
+        data-sf-loaded-scripts="['https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/3.4.0/jquery-migrate.min.js', '/Frontend-Assembly/Web.Widgets.SEO/Mvc/Scripts/Shared/referrer-policy.min.js?package=PureMvc&v=MS4wLjAuNDgzNjk%3d', 'https://d3ba5g9yhie26y.cloudfront.net/cache/1000/js/all.min.js']"
+        data-sf-culture="en"></script> -->
+
+    <!-- <script data-sf-pers-id="9c304d44-280c-4702-a1b7-7286fe4975f7" data-sf-pers-raise-events="True"></script> -->
+
+    <!-- <script type="text/javascript">
+        var oneTrustHelper = (function () {
+            function evalGTMScript() {
+                var gtmScript = document.getElementById("GTMScript");
+                gtmScript.type = "text/javascript";
+                gtmScript.classList.remove("optanon-category-1");
+                eval(gtmScript.innerHTML);
+            };
+
+            return {
+                gtmFallback: function () {
+                    console.warn('OneTrust not loaded.');
+                    if (document.readyState !== 'loading') {
+                        evalGTMScript();
+                    } else {
+                        document.addEventListener('readystatechange', function () {
+                            if (document.readyState === 'interactive') {
+                                evalGTMScript();
+                            }
+                        });
+                    };
+                }
+            };
+        })();
+    </script> -->
+
+    <!-- <script onerror="oneTrustHelper.gtmFallback()"
+        src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
+        data-language="en" type="text/javascript" charset="UTF-8"
+        data-domain-script="019348e7-84ba-73ef-a77a-7915d235e3db"></script> -->
+
+    <!-- <script type="text/javascript">
+        (function (w) {
+            w.OptanonGroups = { "StrictlyNecessaryCookies": "1", "PerformanceCookies": "2", "FunctionalCookies": "3", "TargetingCookies": "4" };
+
+            w.isOptanonGroupActive = function (groupId, explicit) {
+                if (!w.OptanonActiveGroups) return false;
+                var groupMatchKey = ',' + groupId + ',';
+
+                return w.OptanonActiveGroups.indexOf(groupMatchKey) !== -1;
+            }
+
+            function toggleSitefinityTrackingConsent() {
+                var performanceCookiesGroupId = w.OptanonGroups.PerformanceCookies;
+                var isPerformanceCookiesGroupIdActive = w.isOptanonGroupActive(performanceCookiesGroupId, true);
+
+                if (w.TrackingConsentManager) {
+                    w.TrackingConsentManager.updateUserConsent(isPerformanceCookiesGroupIdActive);
+                }
+            };
+
+            var trackingScriptsQueue = [];
+            w.invokeTrackingScript = function (thisReference, trackingGroup, functionReference) {
+                if (isOptanonGroupActive(trackingGroup, true)) {
+                    functionReference.call(thisReference);
+                }
+                else {
+                    trackingScriptsQueue.push({
+                        thisReference: thisReference,
+                        trackingGroup: trackingGroup,
+                        functionReference: functionReference
+                    });
+                }
+            }
+
+            var isOptanonToggled = false;
+            var preferenceChangeHandlerAdded = false;
+
+            w.OptanonWrapper = function () {
+                var newTrackingScriptsQueue = [];
+                for (var i = 0; i < trackingScriptsQueue.length; i++) {
+                    var trackingScriptData = trackingScriptsQueue[i];
+                    if (isOptanonGroupActive(trackingScriptData.trackingGroup, true)) {
+                        trackingScriptData.functionReference.call(trackingScriptData.thisReference);
+                    }
+                    else {
+                        newTrackingScriptsQueue.push(trackingScriptData);
+                    }
+                }
+
+                trackingScriptsQueue = newTrackingScriptsQueue;
+
+                if (!isOptanonToggled && w.location.hash === '#cookie-settings' && true) {
+                    isOptanonToggled = true;
+                    Optanon.ToggleInfoDisplay();
+                }
+
+                if (!preferenceChangeHandlerAdded) {
+
+                    OneTrust.OnConsentChanged(function () {
+
+                        // Trigger cookie check process after user makes changes to allowed cookie groups from the OneTrust cookie settings dialog.
+                        $.ajax(
+                            {
+                                url: '/webapi/CookiePreferences/Update',
+                                type: 'HEAD'
+                            });
+                    });
+
+                    preferenceChangeHandlerAdded = true;
+                }
+
+                toggleSitefinityTrackingConsent();
+            }
+        })(window);
+    </script> -->
+    <!-- <script id="GTMScript" type="text/plain"
+        class="optanon-category-1">(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-TX8G7Q');</script>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TX8G7Q" height="0" width="0"
+            style="display: none; visibility: hidden"></iframe></noscript> -->
+    <!-- <script type="text/plain"
+        class="optanon-category-2">!function (e) { for (var r = document.getElementsByTagName("script")[0], s = r.parentNode, t = 0; t < e.length; t++) { var i = e[t], c = document.createElement("script"); c.src = i.src, c.type = "text/javascript", i.id && (c.id = i.id), s.insertBefore(c, r) } }([{ id: "atcOverride", src: "https://secure-test.progress.com/js/atcOverride.js" }, { id: "redirect", src: "https://secure-test.progress.com/js/redirect.js" }]);</script> -->
+    <!-- <script
+        src="https://www.progress.com/Frontend-Assembly/Web.Widgets.SEO/Mvc/Scripts/Shared/referrer-policy.min.js?package=PureMvc&amp;v=MS4wLjAuNDgzNjk%3d"
+        type="text/javascript"></script> -->
+    <!-- <script type="text/javascript">
+
+        (function () {
+            if (window._dataLayerTimeout) {
+                clearTimeout(window._dataLayerTimeout);
+            }
+
+            window._dataLayerTaxLoadedEvent = {
+                ...(window._dataLayerTaxLoadedEvent || {}),
+                ...{ "tax_pagenode_products": "podio", "event": "tax_loaded" }
+            };
+
+            window._dataLayerTimeout = setTimeout(function () {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push(window._dataLayerTaxLoadedEvent);
+            });
+        })();
+
+    </script>
+    <script type="text/javascript">
+        (function () {
+            if (window._dataLayerTimeout) {
+                clearTimeout(window._dataLayerTimeout);
+            }
+
+            window._dataLayerTaxLoadedEvent = {
+                ...(window._dataLayerTaxLoadedEvent || {}),
+                ...{ "tax_lastmodified": "20250923", "event": "tax_loaded" }
+            };
+
+            window._dataLayerTimeout = setTimeout(function () {
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push(window._dataLayerTaxLoadedEvent);
+            });
+        })();
+    </script> -->
+    <!-- <script type="text/plain" class="optanon-category-2">
+	(function() {
+				var script = 'https://s1325.t.eloqua.com/visitor/v200/svrGP?pps=70&siteid=1325';
+				(function getScript(source, callback) {
+					var script = document.createElement('script');
+					var prior = document.getElementsByTagName('script')[0];
+					script.async = 1;
+					prior.parentNode.insertBefore(script, prior);
+					script.onload = script.onreadystatechange = function( _, isAbort ) {
+						if(isAbort || !script.readyState || /loaded|complete/.test(script.readyState) ) {
+							script.onload = script.onreadystatechange = null;
+							script = undefined;
+
+							if(!isAbort) { if(callback) callback(); }
+						}
+					};
+					script.src = source;
+				})(script, function() {
+					if (typeof GetElqCustomerGUID == 'function') {
+						var userId = GetElqCustomerGUID();
+						document.cookie = 'elqUserId=' + userId + '; path=/;SameSite=Lax;';
+					}
+				});
+			})();
+</script> -->
+
+    <script type="text/javascript">
+        $(function () { var n = StickyElement.create({ top: 0, resize: !0, elevation: !0, breakpoint: 960, classOnly: !1, fixClass: "is-fixed", selector: ".js-sticky-nav", stopSelector: ".PRGS-Footer", placeholderClass: "sticky-nav-placeholder" }) })
+    </script>
+    <script type="text/javascript">
+        $(".LogosSlider").siema({ duration: 200, easing: "ease-out", perPage: 6, startIndex: 0, draggable: !0, loop: !0, btnPrev: ".Slider-prev", btnNext: ".Slider-next", automated: !0, perPage: { 480: 1, 768: 3, 1280: 6 }, automatedTimer: 1e4 })
+    </script>
+    <script type="text/javascript">
+        $(".Awwards-Slider").siema({ duration: 200, easing: "ease-out", perPage: 6, startIndex: 0, draggable: !0, loop: !0, btnPrev: ".Slider-awward-prev", btnNext: ".Slider-awward-next", automated: !0, perPage: { 480: 2, 768: 4, 1280: 6 }, automatedTimer: 1e4 })
+    </script>
+    <script type="text/javascript">
+        window.addEventListener("load", function () { const n = $('[data-prgs-plugin="tabs"]').data("plugin_tabs"); n && (document.querySelector(".js-next").addEventListener("click", function () { n._showNextTab() }), document.querySelector(".js-prev").addEventListener("click", function () { n._showPrevTab() })) }); window.addEventListener("DOMContentLoaded", function () { let n = !1; window.addEventListener("resize", function () { n = !0 }); window.setInterval(() => { n && (n = !1) }, 500) })
+    </script>
+
+    <!-- <script type="text/javascript" defer
+        src='https://www.progress.com/jsbundle/browsersession?v=tcPOfRs72PHBT4ETxfZH-MdC4rhmdlgJ9r1ORpYO_0Q1'></script> -->
+</body>
+
+
+
+</html>

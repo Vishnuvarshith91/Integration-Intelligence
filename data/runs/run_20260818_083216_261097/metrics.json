@@ -1,0 +1,10 @@
+{
+  "confidence_components": {
+    "source_authority": 1.0,
+    "evidence_completeness": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 1.0,
+    "verification": 1.0
+  },
+  "external_calls_made": []
+}

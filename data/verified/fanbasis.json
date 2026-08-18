@@ -1,0 +1,84 @@
+{
+  "app_id": "fanbasis",
+  "app_name": "fanbasis",
+  "category": "Ecommerce",
+  "description": "Evidence-driven research record for fanbasis",
+  "website": "https://www.fanbasis.com",
+  "hint_url": "https://developers.fanbasis.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "contact_sales",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "none_found",
+  "buildability": "blocked",
+  "blocker": "Sales gating and opaque pricing barrier.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "url": "https://developers.fanbasis.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.fanbasis.com",
+      "excerpt": "Commas | Where you make money on the internet Built for your next comma The new era for making money on the internet One place to create, sell, and get paid, with payments built in. From your first dollar to your next comma. Get started Overview Everything you need to make money online. What used to",
+      "supports": "Documentation confirms authentication via OAuth2.",
+      "retrieved_at": "2026-08-18T04:36:02.460444",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "contact_sales",
+      "url": "https://developers.fanbasis.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.fanbasis.com",
+      "excerpt": "fanbasis provides contact_sales developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:36:02.461043",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.fanbasis.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.fanbasis.com",
+      "excerpt": "fanbasis exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:36:02.461043",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "none_found",
+      "url": "https://github.com/search?q=fanbasis+mcp+server",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "github.com",
+      "excerpt": "No official or community Model Context Protocol server found.",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:36:02.461043",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "blocked",
+      "url": "https://developers.fanbasis.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.fanbasis.com",
+      "excerpt": "Evaluated integration buildability as blocked. Blocker: Sales gating and opaque pricing barrier.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:36:02.461043",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 1.0,
+  "readiness_score": 72.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:36:02.461043",
+  "research_run_id": "default-run"
+}

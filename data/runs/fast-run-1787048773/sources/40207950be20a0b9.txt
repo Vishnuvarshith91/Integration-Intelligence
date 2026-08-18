@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en" data-layout="api2-layout">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Harvest API V2 Documentation</title>
+    <meta name="description" content="Support documentation for the Harvest API">
+
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+    <link rel="shortcut icon" type="image/x-icon" href="/images/favicon.ico">
+
+    <link rel="stylesheet" href="/css/main.css">
+  </head>
+
+  <body>
+
+    <header class="page-header forecast-header pds-pt-md">
+      <div class="pds-container-lg">
+        <div class="pds-flex-list pds-justify-between">
+          <a class="logo" href="/api-v2">
+            <img src="/images/harvest-logo.svg" alt="Harvest">
+            <span>API V2 Documentation</span>
+          </a>
+          <a class="pds-button pds-button-primary" href="https://www.getharvest.com/contact?from=helpcenter" target="_blank">
+            <img src="/images/icon-email-rebrand.svg" alt="email" class="pds-mr-sm">
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main role="main">
+      <div id="search">
+        <div class="pds-container-md">
+          <h1 class="pds-mb-md">Welcome to the Harvest API v2 Help Center</h1>
+          <input type="text" class="st-default-search-input" placeholder="Search the API Documentation" autofocus>
+        </div>
+      </div>
+
+      
+
+      <div class=" pds-container  pds-py-sm pds-mb-lg">
+        <div role="alert" class="pds-card pds-card-notice pds-p-sm">This is the <a href="https://www.getharvest.com/blog/2017/09/introducing-harvest-api-v2/">current</a> API V2 documentation. You can still view the <a href="/api-v1/">legacy API V1 documentation</a>.</div>
+      </div>
+
+      <div class="pds-container">
+  <div class="pds-row">
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/introduction" class="pds-color-inherit">API Introduction</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/general/">Overview</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/postman-collection/">Postman Collection</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/code-samples/">Code Samples</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/supported-timezones/">Supported Time Zones</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/supported-currencies/">Supported Currencies</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/introduction/overview/pagination/">Pagination</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/introduction" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/authentication-api" class="pds-color-inherit">Authentication</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/authentication-api/authentication/authentication/">Authentication</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/authentication-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/clients-api" class="pds-color-inherit">Clients API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/clients-api/clients/contacts/">Client Contacts</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/clients-api/clients/clients/">Clients</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/clients-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/company-api" class="pds-color-inherit">Company Settings</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/company-api/company/company/">Company</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/company-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/invoices-api" class="pds-color-inherit">Invoices API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/invoices-api/invoices/invoice-messages/">Invoice Messages</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/invoices-api/invoices/invoice-payments/">Invoice Payments</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/invoices-api/invoices/invoices/">Invoices</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/invoices-api/invoices/invoice-item-categories/">Invoice Item Categories</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/invoices-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/estimates-api" class="pds-color-inherit">Estimates API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/estimates-api/estimates/estimate-messages/">Estimate Messages</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/estimates-api/estimates/estimates/">Estimates</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/estimates-api/estimates/estimate-item-categories/">Estimate Item Categories</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/estimates-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/expenses-api" class="pds-color-inherit">Expenses API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/expenses-api/expenses/expenses/">Expenses</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/expenses-api/expenses/expense-categories/">Expense Categories</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/expenses-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/tasks-api" class="pds-color-inherit">Tasks API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/tasks-api/tasks/tasks/">Tasks</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/tasks-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/timesheets-api" class="pds-color-inherit">Timesheets API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/timesheets-api/timesheets/time-entries/">Time Entries</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/timesheets-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/projects-api" class="pds-color-inherit">Projects API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/projects-api/projects/user-assignments/">Project User Assignments</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/projects-api/projects/task-assignments/">Project Task Assignments</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/projects-api/projects/projects/">Projects</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/projects-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/roles-api" class="pds-color-inherit">Roles API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/roles-api/roles/roles/">Roles</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/roles-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/users-api" class="pds-color-inherit">Users API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/users-api/users/teammates/">User Teammates</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/users-api/users/billable-rates/">User Billable Rates</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/users-api/users/cost-rates/">User Cost Rates</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/users-api/users/project-assignments/">User Project Assignments</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/users-api/users/users/">Users</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/users-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+    
+    <section class="pds-column-4 pds-mb-md pds-mb@lg-xl">
+      <div class="pds-card pds-p-lg bucket">
+        <h3 class="pds-mb-sm"><a href="/api-v2/reports-api" class="pds-color-inherit">Reports API</a></h3>
+        <ul>
+          
+            
+            
+              
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/reports-api/reports/expense-reports/">Expense Reports</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/reports-api/reports/uninvoiced-report/">Uninvoiced Report</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/reports-api/reports/time-reports/">Time Reports</a></li>
+                
+              
+                
+                <li class="pds-mt-xs"><a href="/api-v2/reports-api/reports/project-budget-report/">Project Budget Report</a></li>
+                
+              
+            
+          
+        </ul>
+        <a href="/api-v2/reports-api" class="pds-color-inherit pds-flex pds-items-center pds-gap-xs pds-mt-md">See all docs<img src="/images/arrow-right.svg" alt="" aria-hidden="true"></a>
+      </div>
+    </section>
+  
+  </div>
+</div>
+
+    </main>
+
+    <footer class="page-footer">
+  <div class="pds-container-lg pds-py-lg">
+    <div class="footer-box">
+      Just need to add time tracking to your app?
+      <a href="https://www.getharvest.com/add-time-tracking" class="pds-color-inherit" target="_blank">Check out the
+        easy-to-use Harvest Button & Widget</a>.
+    </div>
+
+    <div class="pds-row">
+      <div class="pds-column-6">
+        <a href="https://www.getharvest.com" class="footer-box footer-hf" target="_blank">
+          <div class="pds-h3 pds-mb-xs">Harvest</div>
+          Modern time tracking trusted by 70,000+ businesses. Learn more
+        </a>
+      </div>
+
+      <div class="pds-column-6">
+        <a href="https://www.getharvest.com/forecast" class="footer-box footer-hf" target="_blank">
+          <div class="pds-h3 pds-mb-xs">Harvest Forecast</div>
+          The fast and simple way to schedule your team across projects. Learn more
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <a href="https://www.getharvest.com/about">© 2006–2026 Harvest | <a
+          href="https://www.harveststatus.com/">Status</a></a>
+    </div>
+  </div>
+</footer>
+
+
+    <script type="text/javascript" src="/javascript/helpcenter.js"></script>
+    <script type="text/javascript" src="/javascript/api.js"></script>
+    <script type="text/javascript">
+      (function(w,d,t,u,n,s,e){w['SwiftypeObject']=n;w[n]=w[n]||function(){
+      (w[n].q=w[n].q||[]).push(arguments);};s=d.createElement(t);
+      e=d.getElementsByTagName(t)[0];s.async=1;s.src=u;e.parentNode.insertBefore(s,e);
+      })(window,document,'script','//s.swiftypecdn.com/install/v2/st.js','_st');
+
+      _st('install','chnWDsKrQ3LfUecds3z4','2.0.0');
+    </script>
+  </body>
+</html>

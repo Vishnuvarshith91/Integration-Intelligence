@@ -1,0 +1,25 @@
+# Environment & Secret Files
+.env
+.env.local
+.env.*.local
+*.env
+*.pem
+*.key
+secrets/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Data Outputs & Artifacts
+data/cache/
+*.log

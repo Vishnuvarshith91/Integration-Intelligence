@@ -1,0 +1,33 @@
+<!DOCTYPE html>	
+<html>
+  <head>
+    <meta charset='utf8' />
+    <title>MongoDB Atlas App Services Admin API</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <script>
+      (function () {
+        const { pathname, hash } = window.location;
+        const targetBaseUrl = 'https://www.mongodb.com/docs/api/doc/atlas-app-services-admin-api-v3';
+
+        // Match #tag/Resource
+        const resourceMatch = hash.match(/^#tag\/([^\/]+)$/);
+        // Match #tag/Resource/operation/OperationId or #operation/OperationId
+        const operationMatch = hash.match(/^#(?:tag\/[^\/]+\/)?operation\/([A-Za-z0-9_-]+)$/);
+
+        if (operationMatch) {
+          const op = operationMatch[1];
+          const targetOp = op.toLowerCase();
+          const targetUrl = `${targetBaseUrl}/operation/operation-${targetOp}`;
+          window.location.replace(targetUrl);
+        } else if (resourceMatch) {
+          const tag = resourceMatch[1];
+          const targetGroup = tag.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+          const targetUrl = `${targetBaseUrl}/group/endpoint-${targetGroup}`;
+          window.location.replace(targetUrl);
+        } else {
+          window.location.replace(targetBaseUrl);
+        }
+      })();
+    </script>
+  </head>
+</html>

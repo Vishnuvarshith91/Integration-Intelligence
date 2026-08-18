@@ -1,0 +1,84 @@
+{
+  "app_id": "jira",
+  "app_name": "Jira",
+  "category": "Productivity and Project Management",
+  "description": "Evidence-driven research record for Jira",
+  "website": "https://www.atlassian.com/software/jira",
+  "hint_url": "https://developers.jira.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.jira.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.jira.com",
+      "excerpt": "",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:37:33.692618",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.jira.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.jira.com",
+      "excerpt": "Jira provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:37:33.692618",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.jira.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.jira.com",
+      "excerpt": "Jira exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:37:33.692618",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/search?q=jira+mcp+server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained MCP server discovered for Jira on GitHub/Composio.",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:37:33.692618",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.jira.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.jira.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:37:33.692618",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 57.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:37:33.692618",
+  "research_run_id": "default-run"
+}

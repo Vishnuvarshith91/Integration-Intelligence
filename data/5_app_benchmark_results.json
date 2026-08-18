@@ -1,0 +1,108 @@
+[
+  {
+    "app_id": "hubspot",
+    "app_name": "HubSpot",
+    "auth_methods": [
+      "API_key",
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "REST"
+    ],
+    "api_breadth": "broad",
+    "mcp_status": "third_party",
+    "buildability": "partially_buildable",
+    "confidence": 0.94,
+    "readiness_score": 92.0,
+    "verification_status": "needs_review",
+    "evidence_count": 7,
+    "fetched_sources_count": 3,
+    "status": "NEEDS_REVIEW"
+  },
+  {
+    "app_id": "salesforce",
+    "app_name": "Salesforce",
+    "auth_methods": [
+      "API_key",
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "REST"
+    ],
+    "api_breadth": "moderate",
+    "mcp_status": "third_party",
+    "buildability": "ready",
+    "confidence": 0.99,
+    "readiness_score": 87.5,
+    "verification_status": "machine_verified",
+    "evidence_count": 7,
+    "fetched_sources_count": 3,
+    "status": "PASS"
+  },
+  {
+    "app_id": "slack",
+    "app_name": "Slack",
+    "auth_methods": [
+      "API_key",
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "REST",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "mcp_status": "official",
+    "buildability": "partially_buildable",
+    "confidence": 0.9,
+    "readiness_score": 95.0,
+    "verification_status": "needs_review",
+    "evidence_count": 8,
+    "fetched_sources_count": 8,
+    "status": "NEEDS_REVIEW"
+  },
+  {
+    "app_id": "twenty",
+    "app_name": "Twenty",
+    "auth_methods": [
+      "API_key",
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "REST",
+      "SDK"
+    ],
+    "api_breadth": "broad",
+    "mcp_status": "third_party",
+    "buildability": "ready",
+    "confidence": 0.97,
+    "readiness_score": 92.0,
+    "verification_status": "needs_review",
+    "evidence_count": 7,
+    "fetched_sources_count": 3,
+    "status": "NEEDS_REVIEW"
+  },
+  {
+    "app_id": "stripe",
+    "app_name": "Stripe",
+    "auth_methods": [
+      "API_key"
+    ],
+    "access_model": "paid_required",
+    "api_types": [
+      "REST"
+    ],
+    "api_breadth": "broad",
+    "mcp_status": "third_party",
+    "buildability": "ready_with_constraints",
+    "confidence": 0.96,
+    "readiness_score": 86.0,
+    "verification_status": "machine_verified",
+    "evidence_count": 6,
+    "fetched_sources_count": 3,
+    "status": "PASS"
+  }
+]

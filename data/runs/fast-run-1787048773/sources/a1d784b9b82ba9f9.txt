@@ -1,0 +1,1440 @@
+<html>
+
+<head>
+  <title>Introduction | Zoho Cliq | API Documentation</title>
+  <meta name="description" content="">
+
+  <meta name="theme-color" content="#fff">
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <meta zs_custom_field="tags" zs_content=cliq-help-restapi-v2>
+
+  <link href="https://www.zohowebstatic.com/sites/zweb/images/cliq/images/cliq-logo.png" rel="shortcut icon">
+  <link rel="preload" as="font" href="https://webfonts.zoho.com/css?family=Roboto+Mono:100,300,400,500,700/Inter:100,200,300,400,500,600,700,800,900">
+  <link href="/cliq/help/restapi/v2/styles/styles-new-theme.css" rel="stylesheet" media="screen">
+  <link href="/cliq/help/restapi/v2/styles/vendor.css" rel="stylesheet" media="screen">
+
+  <script type="text/javascript" src="/cliq/help/restapi/v2/js/darkmode.js"></script>
+
+</head>
+
+<body class="index">
+  <zf-toast id="success-toast" type="success"></zf-toast>
+  <zf-toast id="failed-toast" type="failed"></zf-toast>
+  <div class="top-wrapper">
+    <div class="top-band">
+      <span class='navbar-toggle' onclick="showresource('tocify-wrapper')">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </span>
+      <div class="innerwrapper">
+          <a href="https://www.zoho.com/cliq/" target="_blank" class="brand-logo">
+            <img name="logo" src="https://www.zoho.com/sites/zweb/images/cliq/restapi/cliq-logo.png" alt="Zoho Cliq" height="30">
+          </a>
+        <span class="title">API Docs</span>
+
+        <div id="search-bar-wrapper">
+          <input id="search-bar" name="search" placeholder="Search Documentation" type="search" aria-label="Search" autocomplete="off">
+          <button style="background: url('/cliq/help/restapi/v2/images/close-rounded.svg') no-repeat scroll;" id="close-search-icon"></button>  
+          <div id="search-shortcut-icon">/</div>  
+          <div id="search-result"></div>
+          <div id="search-result-empty">No Results Found</div>      
+        </div>
+        <button onclick="showaction()" class="search-close close-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.4 342.4" class="icon"><path d="M193.8 171.2 320.3 45.1c6.3-6.2 6.3-16.4 0-22.6-6.2-6.3-16.4-6.3-22.6 0L171.2 148.6 45.1 22.1c-6.2-6.3-16.4-6.3-22.6 0-6.3 6.2-6.3 16.4 0 22.6l126.1 126.5L22.1 297.3c-6.3 6.2-6.3 16.4 0 22.6 3.1 3.1 7.2 4.7 11.3 4.7 4.1 0 8.2-1.6 11.3-4.7l126.5-126.1 126.1 126.5c3.1 3.1 7.2 4.7 11.3 4.7 4.1 0 8.2-1.6 11.3-4.7 6.3-6.2 6.3-16.4 0-22.6L193.8 171.2z"/></svg>
+
+        </button>
+
+        <div class="navbar-top desktop-view">
+            <div class="postman-button">
+              <a href="https://god.gw.postman.com/run-collection/54780813-32374891-7876-42c0-bc86-789878d5a628" target="_blank"><img src="https://run.pstmn.io/button.svg" alt="Run In Postman"></a>
+            </div>
+          <div class="theme-toggle-label" id="dark-mode-toggle">
+            <div class="toggle-icon sun"><svg fill=currentColor xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve"><circle transform="rotate(-45.001 255.998 256.004)" cx="256" cy="256" r="128.5"/><path d="M486.4 231h-30.1c-13.8 0-25 11.2-25 25s11.2 25 25 25h30.1c13.8 0 25-11.2 25-25s-11.2-25-25-25zM80.7 256c0-13.8-11.2-25-25-25H25.6c-13.8 0-25 11.2-25 25s11.2 25 25 25h30.1c13.8 0 25-11.2 25-25zM415.3 379.9c-9.8-9.8-25.6-9.8-35.4 0-9.8 9.8-9.8 25.6 0 35.4l21.3 21.3c4.9 4.9 11.3 7.3 17.7 7.3 6.4 0 12.8-2.4 17.7-7.3 9.8-9.8 9.8-25.6 0-35.4l-21.3-21.3zM96.7 132.1c4.9 4.9 11.3 7.3 17.7 7.3s12.8-2.4 17.7-7.3c9.8-9.8 9.8-25.6 0-35.4l-21.3-21.3c-9.8-9.8-25.6-9.8-35.4 0-9.8 9.8-9.8 25.6 0 35.4l21.3 21.3zM397.6 139.4c6.4 0 12.8-2.4 17.7-7.3l21.3-21.3c9.8-9.8 9.8-25.6 0-35.4-9.8-9.8-25.6-9.8-35.4 0l-21.3 21.3c-9.8 9.8-9.8 25.6 0 35.4 4.9 4.9 11.3 7.3 17.7 7.3zM96.7 379.9l-21.3 21.3c-9.8 9.8-9.8 25.6 0 35.4 4.9 4.9 11.3 7.3 17.7 7.3s12.8-2.4 17.7-7.3l21.3-21.3c9.8-9.8 9.8-25.6 0-35.4-9.8-9.7-25.6-9.7-35.4 0zM256 80.7c13.8 0 25-11.2 25-25V25.6c0-13.8-11.2-25-25-25s-25 11.2-25 25v30.1c0 13.8 11.2 25 25 25zM256 431.3c-13.8 0-25 11.2-25 25v30.1c0 13.8 11.2 25 25 25s25-11.2 25-25v-30.1c0-13.8-11.2-25-25-25z"/></svg>
+</div>
+            <div class="toggle-icon moon"><svg fill=currentColor xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve"><path d="M232.8 108.6c0-37.8 8.3-73.6 23.1-105.9C121.4 8.8 14.1 119.8 14.1 255.9c0 140 113.5 253.4 253.4 253.4 102.2 0 190.2-60.5 230.3-147.6-3.9.2-7.8.3-11.7.3-139.9 0-253.3-113.5-253.3-253.4z"/></svg>
+</div>
+          </div>
+          <div class="nav-separator"></div>
+            <div class="dropdown-container">
+  <button role="button" class="dropdown-btn" onclick="dropDownClicked(this)">
+      <span class="btn-text">V2</span>
+  </button>
+  <div class="dropdown-content d-none">
+    <ul class="m-3 pl-0 list-none">
+        <li>
+            <a role="option" class="dropdown-btn-item" href="/cliq/help/restapi/v2/introduction/#overview" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">V2</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="/cliq/help/restapi/v3/introduction/#overview" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">V3 (Latest)</span>
+            </a>
+        </li>
+    </ul>
+  </div>
+</div>
+            <div class="dropdown-container">
+  <button role="button" class="dropdown-btn" onclick="dropDownClicked(this)">
+      <span class="btn-text">Resources</span>
+  </button>
+  <div class="dropdown-content d-none">
+    <ul class="m-3 pl-0 list-none">
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://www.zoho.com/cliq/help/developers.html" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">Help Docs</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://www.zoho.com/cliq/help/platform/faq.html" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">FAQ</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://www.zoho.com/cliq/help/platform/getting-started-with-cliq-platform.html" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">Developer Platform</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://marketplace.zoho.com/app/cliq" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">Extensions</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://help.zoho.com/portal/en/community/zoho-cliq/developers" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">Developer Community</span>
+            </a>
+        </li>
+        <li>
+            <a role="option" class="dropdown-btn-item" href="https://www.zoho.com/cliq/pricing.html" target="_blank" rel="noopener noreferrer">
+              <span class="btn-text">Plans &amp; Pricing</span>
+            </a>
+        </li>
+    </ul>
+  </div>
+</div>
+            <div class="nav-separator"></div>
+            <div class="access-btn">
+              <a role="button" href="https://www.zoho.com/cliq/" target="_blank" class="topbar-btn access" style="display:none;">Access Zoho Cliq</a>
+              <a role="button" href="https://www.zoho.com/cliq/" target="_blank" class="topbar-btn signin">Sign In</a>
+            </div>
+        </div>
+        <button class="navbar-links" type="button" data-target="#navbarLinks" aria-controls="navbarLinks"
+          aria-expanded="false" aria-label="Toggle Top navigation" onclick="toggleNavbar(this)">
+          API Docs
+        </button>
+        <div class="navbar-top mobile-view">
+            <div class="nav-group">
+              <div class="group-name m-0">Versions</div>
+              <ul class="list-none pl-0 m-0">
+                  <li>
+                    <a href="/cliq/help/restapi/v2/introduction/#overview" target="_blank" rel="noopener noreferrer">V2</a>
+                  </li>
+                  <li>
+                    <a href="/cliq/help/restapi/v3/introduction/#overview" target="_blank" rel="noopener noreferrer">V3 (Latest)</a>
+                  </li>
+              </ul>
+            </div>
+            <div class="nav-separator"></div>
+            <div class="nav-group">
+              <div class="group-name m-0">Resources</div>
+              <ul class="list-none pl-0 m-0">
+                  <li>
+                    <a href="https://www.zoho.com/cliq/help/developers.html" target="_blank" rel="noopener noreferrer">Help Docs</a>
+                  </li>
+                  <li>
+                    <a href="https://www.zoho.com/cliq/help/platform/faq.html" target="_blank" rel="noopener noreferrer">FAQ</a>
+                  </li>
+                  <li>
+                    <a href="https://www.zoho.com/cliq/help/platform/getting-started-with-cliq-platform.html" target="_blank" rel="noopener noreferrer">Developer Platform</a>
+                  </li>
+                  <li>
+                    <a href="https://marketplace.zoho.com/app/cliq" target="_blank" rel="noopener noreferrer">Extensions</a>
+                  </li>
+                  <li>
+                    <a href="https://help.zoho.com/portal/en/community/zoho-cliq/developers" target="_blank" rel="noopener noreferrer">Developer Community</a>
+                  </li>
+                  <li>
+                    <a href="https://www.zoho.com/cliq/pricing.html" target="_blank" rel="noopener noreferrer">Plans &amp; Pricing</a>
+                  </li>
+              </ul>
+            </div>
+            <div class="nav-separator"></div>
+            <div class="access-btn">
+              <a role="button" href="https://www.zoho.com/cliq/" target="_blank" class="topbar-btn access" style="display:none;">Access Zoho Cliq</a>
+              <a role="button" href="https://www.zoho.com/cliq/" target="_blank" class="topbar-btn signin">Sign In</a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="mobile-search">
+    <button class="btn p-0 ml-auto search-trigger ze-toggler" type="button" data-target="#searchForm" aria-controls="searchForm" aria-expanded="false" aria-label="Open Help Search" onclick="showaction()">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-ember-extension="1" class="icon"><path d="M469.5 470.9l-116.6-139c67.6-66.7 73.8-175.6 11.7-249.6-65.3-78-181.8-88.2-259.7-22.9C67.2 91.1 44 135.5 39.7 184.6c-4.3 49.1 10.7 96.9 42.4 134.6 31.6 37.7 76.1 60.9 125.1 65.2 5.5.5 11 .7 16.4.7 38.2 0 75.1-11.8 106.3-33.9l116.6 139.1c3 3.5 7.2 5.4 11.5 5.4 3.4 0 6.8-1.2 9.6-3.5 6.4-5.5 7.3-14.9 1.9-21.3zm-364.4-171C78.6 268.3 66 228.3 69.6 187.2s23-78.3 54.6-104.8c28.9-24.2 64.1-36 99.1-36 44.1 0 87.9 18.8 118.4 55.1 54.7 65.2 46.1 162.8-19.1 217.5-31.6 26.5-71.6 39.1-112.7 35.5-41.1-3.6-78.3-23-104.8-54.6z" fill="#9392a1"></path></svg>
+    </button>
+  </div>
+  <div class="fixed-band">Introduction</div>
+  <div class="main-wrapper">
+    <div class="main-outer-wrapper">
+      <div class="tocify-wrapper">
+        <div>
+          <button type="button" class="btn close-icon" data-target="#sidebarMenu"
+            aria-controls="sidebarMenu" aria-expanded="true" aria-label="Close Sidebar Menu" onclick="showresource('tocify-wrapper')">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342.4 342.4" class="icon"><path d="M193.8 171.2 320.3 45.1c6.3-6.2 6.3-16.4 0-22.6-6.2-6.3-16.4-6.3-22.6 0L171.2 148.6 45.1 22.1c-6.2-6.3-16.4-6.3-22.6 0-6.3 6.2-6.3 16.4 0 22.6l126.1 126.5L22.1 297.3c-6.3 6.2-6.3 16.4 0 22.6 3.1 3.1 7.2 4.7 11.3 4.7 4.1 0 8.2-1.6 11.3-4.7l126.5-126.1 126.1 126.5c3.1 3.1 7.2 4.7 11.3 4.7 4.1 0 8.2-1.6 11.3-4.7 6.3-6.2 6.3-16.4 0-22.6L193.8 171.2z"/></svg>
+
+          </button>
+          <ul>
+                <li class="nested-menu" id='introduction-menu'>
+                  <a class="accordian" onclick="registerAccordionClick(this)" >Introduction</a>
+                    <ul class='panel -acc-wrapper'>
+                        <li class='item overview' id='overview-item'>
+                          <a href="/cliq/help/restapi/v2/introduction/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                        </li>
+                        <li class='item authentication' id='authentication-item'>
+                          <a href="/cliq/help/restapi/v2/introduction/#authentication" onclick="toggleAccordionMenu(this)">Authentication</a>
+                        </li>
+                        <li class='item networks' id='networks-item'>
+                          <a href="/cliq/help/restapi/v2/introduction/#networks" onclick="toggleAccordionMenu(this)">Networks</a>
+                        </li>
+                        <li class='item multiple-data-centers' id='multiple-data-centers-item'>
+                          <a href="/cliq/help/restapi/v2/introduction/#multiple-data-centers" onclick="toggleAccordionMenu(this)">Multiple Data Centers</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="group-name">Authentication</li>
+                  <li class="nested-menu" id='oauth-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Introduction to OAuth 2.0</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item oauth-overview' id='oauth-overview-item'>
+                            <a href="/cliq/help/restapi/v2/oauth/#oauth-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item terminologies' id='terminologies-item'>
+                            <a href="/cliq/help/restapi/v2/oauth/#terminologies" onclick="toggleAccordionMenu(this)">Terminologies</a>
+                          </li>
+                          <li class='item scopes' id='scopes-item'>
+                            <a href="/cliq/help/restapi/v2/oauth/#scopes" onclick="toggleAccordionMenu(this)">Scopes</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='registerclient-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Register your application</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item overview' id='overview-item'>
+                            <a href="/cliq/help/restapi/v2/registerclient/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">API Reference</li>
+                  <li class="nested-menu" id='httpmethods-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">HTTP Methods</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item http-methods-overview' id='http-methods-overview-item'>
+                            <a href="/cliq/help/restapi/v2/httpmethods/#http-methods-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='pagination-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Pagination</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item pagination-overview' id='pagination-overview-item'>
+                            <a href="/cliq/help/restapi/v2/pagination/#pagination-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item v2-pagination-modules' id='v2-pagination-modules-item'>
+                            <a href="/cliq/help/restapi/v2/pagination/#v2-pagination-modules" onclick="toggleAccordionMenu(this)">Token Reference</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='errors-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Errors</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item errors-overview' id='errors-overview-item'>
+                            <a href="/cliq/help/restapi/v2/errors/#errors-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='glossary-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Glossary</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item glossary-overview' id='glossary-overview-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#glossary-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item CHAT_ID' id='CHAT_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#CHAT_ID" onclick="toggleAccordionMenu(this)">CHAT_ID</a>
+                          </li>
+                          <li class='item MESSAGE_ID' id='MESSAGE_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#MESSAGE_ID" onclick="toggleAccordionMenu(this)">MESSAGE_ID</a>
+                          </li>
+                          <li class='item THREAD_CHAT_ID' id='THREAD_CHAT_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#THREAD_CHAT_ID" onclick="toggleAccordionMenu(this)">THREAD_CHAT_ID</a>
+                          </li>
+                          <li class='item SCHEDULED_MESSAGE_ID' id='SCHEDULED_MESSAGE_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#SCHEDULED_MESSAGE_ID" onclick="toggleAccordionMenu(this)">SCHEDULED_MESSAGE_ID</a>
+                          </li>
+                          <li class='item FILE_ID' id='FILE_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#FILE_ID" onclick="toggleAccordionMenu(this)">FILE_ID</a>
+                          </li>
+                          <li class='item CHANNEL_ID' id='CHANNEL_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#CHANNEL_ID" onclick="toggleAccordionMenu(this)">CHANNEL_ID</a>
+                          </li>
+                          <li class='item CHANNEL_UNIQUE_NAME' id='CHANNEL_UNIQUE_NAME-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#CHANNEL_UNIQUE_NAME" onclick="toggleAccordionMenu(this)">CHANNEL_UNIQUE_NAME</a>
+                          </li>
+                          <li class='item REMINDER_ID' id='REMINDER_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#REMINDER_ID" onclick="toggleAccordionMenu(this)">REMINDER_ID</a>
+                          </li>
+                          <li class='item EVENT_ID' id='EVENT_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#EVENT_ID" onclick="toggleAccordionMenu(this)">EVENT_ID</a>
+                          </li>
+                          <li class='item BOT_UNIQUE_NAME' id='BOT_UNIQUE_NAME-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#BOT_UNIQUE_NAME" onclick="toggleAccordionMenu(this)">BOT_UNIQUE_NAME</a>
+                          </li>
+                          <li class='item BOT_ID' id='BOT_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#BOT_ID" onclick="toggleAccordionMenu(this)">BOT_ID</a>
+                          </li>
+                          <li class='item SLASH_COMMAND_ID' id='SLASH_COMMAND_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#SLASH_COMMAND_ID" onclick="toggleAccordionMenu(this)">SLASH_COMMAND_ID</a>
+                          </li>
+                          <li class='item MESSAGE_ACTION_ID' id='MESSAGE_ACTION_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#MESSAGE_ACTION_ID" onclick="toggleAccordionMenu(this)">MESSAGE_ACTION_ID</a>
+                          </li>
+                          <li class='item EXTENSION_ID' id='EXTENSION_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#EXTENSION_ID" onclick="toggleAccordionMenu(this)">EXTENSION_ID</a>
+                          </li>
+                          <li class='item EXTENSION_KEY' id='EXTENSION_KEY-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#EXTENSION_KEY" onclick="toggleAccordionMenu(this)">EXTENSION_KEY</a>
+                          </li>
+                          <li class='item EXTENSION_PROPERTY_KEY_NAME' id='EXTENSION_PROPERTY_KEY_NAME-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#EXTENSION_PROPERTY_KEY_NAME" onclick="toggleAccordionMenu(this)">EXTENSION_PROPERTY_KEY_NAME</a>
+                          </li>
+                          <li class='item FUNCTION_ID' id='FUNCTION_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#FUNCTION_ID" onclick="toggleAccordionMenu(this)">FUNCTION_ID</a>
+                          </li>
+                          <li class='item WIDGET_ID' id='WIDGET_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#WIDGET_ID" onclick="toggleAccordionMenu(this)">WIDGET_ID</a>
+                          </li>
+                          <li class='item MAP_ID' id='MAP_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#MAP_ID" onclick="toggleAccordionMenu(this)">MAP_ID</a>
+                          </li>
+                          <li class='item DATASTORE_ID' id='DATASTORE_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#DATASTORE_ID" onclick="toggleAccordionMenu(this)">DATASTORE_ID</a>
+                          </li>
+                          <li class='item DATABASE_UNIQUE_NAME' id='DATABASE_UNIQUE_NAME-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#DATABASE_UNIQUE_NAME" onclick="toggleAccordionMenu(this)">DATABASE_UNIQUE_NAME</a>
+                          </li>
+                          <li class='item RECORD_ID' id='RECORD_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#RECORD_ID" onclick="toggleAccordionMenu(this)">RECORD_ID</a>
+                          </li>
+                          <li class='item USER_ID' id='USER_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#USER_ID" onclick="toggleAccordionMenu(this)">USER_ID</a>
+                          </li>
+                          <li class='item EMAIL_ID' id='EMAIL_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#EMAIL_ID" onclick="toggleAccordionMenu(this)">EMAIL_ID</a>
+                          </li>
+                          <li class='item STATUS_ID' id='STATUS_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#STATUS_ID" onclick="toggleAccordionMenu(this)">STATUS_ID</a>
+                          </li>
+                          <li class='item USER_FIELD_ID' id='USER_FIELD_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#USER_FIELD_ID" onclick="toggleAccordionMenu(this)">USER_FIELD_ID</a>
+                          </li>
+                          <li class='item DEPARTMENT_ID' id='DEPARTMENT_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#DEPARTMENT_ID" onclick="toggleAccordionMenu(this)">DEPARTMENT_ID</a>
+                          </li>
+                          <li class='item DESIGNATION_ID' id='DESIGNATION_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#DESIGNATION_ID" onclick="toggleAccordionMenu(this)">DESIGNATION_ID</a>
+                          </li>
+                          <li class='item TEAM_ID' id='TEAM_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#TEAM_ID" onclick="toggleAccordionMenu(this)">TEAM_ID</a>
+                          </li>
+                          <li class='item ROLE_ID' id='ROLE_ID-item'>
+                            <a href="/cliq/help/restapi/v2/glossary/#ROLE_ID" onclick="toggleAccordionMenu(this)">ROLE_ID</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">OpenAPI Specification (OAS)</li>
+                  <li class="nested-menu" id='oascliq-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">OpenAPI Specification (OAS)</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item oas-overview' id='oas-overview-item'>
+                            <a href="/cliq/help/restapi/v2/oascliq/#oas-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item why-use-oas' id='why-use-oas-item'>
+                            <a href="/cliq/help/restapi/v2/oascliq/#why-use-oas" onclick="toggleAccordionMenu(this)">Why use the OAS?</a>
+                          </li>
+                          <li class='item swagger-api-hub' id='swagger-api-hub-item'>
+                            <a href="/cliq/help/restapi/v2/oascliq/#swagger-api-hub" onclick="toggleAccordionMenu(this)">Swagger API Hub</a>
+                          </li>
+                          <li class='item downloadoas' id='downloadoas-item'>
+                            <a href="/cliq/help/restapi/v2/oascliq/#downloadoas" onclick="toggleAccordionMenu(this)">Download OAS</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Postman Collection</li>
+                  <li class="nested-menu" id='postman-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Postman Collection</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item postman-overview' id='postman-overview-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item postman-structure' id='postman-structure-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-structure" onclick="toggleAccordionMenu(this)">What&#x27;s in the collection?</a>
+                          </li>
+                          <li class='item postman-why' id='postman-why-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-why" onclick="toggleAccordionMenu(this)">Why use the collection?</a>
+                          </li>
+                          <li class='item postman-prerequisites' id='postman-prerequisites-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-prerequisites" onclick="toggleAccordionMenu(this)">Prerequisites</a>
+                          </li>
+                          <li class='item postman-steps' id='postman-steps-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-steps" onclick="toggleAccordionMenu(this)">Using the collection</a>
+                          </li>
+                          <li class='item postman-updates' id='postman-updates-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-updates" onclick="toggleAccordionMenu(this)">Keeping your fork up to date</a>
+                          </li>
+                          <li class='item postman-dc' id='postman-dc-item'>
+                            <a href="/cliq/help/restapi/v2/postman/#postman-dc" onclick="toggleAccordionMenu(this)">Data center configuration</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">User &amp; Organization Management</li>
+                  <li class="nested-menu" id='users-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Users</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item users-overview' id='users-overview-item'>
+                            <a href="/cliq/help/restapi/v2/users/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item add-users' id='add-users-item'>
+                            <a href="/cliq/help/restapi/v2/users/#add-users" onclick="toggleAccordionMenu(this)">Add Users</a>
+                          </li>
+                          <li class='item retrieve-all-users' id='retrieve-all-users-item'>
+                            <a href="/cliq/help/restapi/v2/users/#retrieve-all-users" onclick="toggleAccordionMenu(this)">Retrieve all users</a>
+                          </li>
+                          <li class='item update-user-details' id='update-user-details-item'>
+                            <a href="/cliq/help/restapi/v2/users/#update-user-details" onclick="toggleAccordionMenu(this)">Update user details</a>
+                          </li>
+                          <li class='item retrieve-a-particular-user' id='retrieve-a-particular-user-item'>
+                            <a href="/cliq/help/restapi/v2/users/#retrieve-a-particular-user" onclick="toggleAccordionMenu(this)">Retrieve a particular user</a>
+                          </li>
+                          <li class='item fetch-list-of-user-teams' id='fetch-list-of-user-teams-item'>
+                            <a href="/cliq/help/restapi/v2/users/#fetch-list-of-user-teams" onclick="toggleAccordionMenu(this)">Fetch list of user teams</a>
+                          </li>
+                          <li class='item list-user-field-layouts' id='list-user-field-layouts-item'>
+                            <a href="/cliq/help/restapi/v2/users/#list-user-field-layouts" onclick="toggleAccordionMenu(this)">List user field layouts</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='usersstatus-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">User Status</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item usersstatus-overview' id='usersstatus-overview-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item add-a-new-status' id='add-a-new-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#add-a-new-status" onclick="toggleAccordionMenu(this)">Add a new status</a>
+                          </li>
+                          <li class='item retrieve-all-statuses' id='retrieve-all-statuses-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#retrieve-all-statuses" onclick="toggleAccordionMenu(this)">Retrieve all statuses</a>
+                          </li>
+                          <li class='item add-a-transient-status' id='add-a-transient-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#add-a-transient-status" onclick="toggleAccordionMenu(this)">Add a transient status</a>
+                          </li>
+                          <li class='item delete-transient-status' id='delete-transient-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#delete-transient-status" onclick="toggleAccordionMenu(this)">Delete transient status</a>
+                          </li>
+                          <li class='item retrieve-current-status' id='retrieve-current-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#retrieve-current-status" onclick="toggleAccordionMenu(this)">Retrieve current status</a>
+                          </li>
+                          <li class='item retrieve-a-users-status' id='retrieve-a-users-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#retrieve-a-users-status" onclick="toggleAccordionMenu(this)">Retrieve a user&#x27;s status</a>
+                          </li>
+                          <li class='item update-current-status' id='update-current-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#update-current-status" onclick="toggleAccordionMenu(this)">Update current status</a>
+                          </li>
+                          <li class='item delete-status' id='delete-status-item'>
+                            <a href="/cliq/help/restapi/v2/usersstatus/#delete-status" onclick="toggleAccordionMenu(this)">Delete status</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='userfields-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Userfields</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item userfields-overview' id='userfields-overview-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item add-a-userfield' id='add-a-userfield-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#add-a-userfield" onclick="toggleAccordionMenu(this)">Add a userfield</a>
+                          </li>
+                          <li class='item get-all-userfields' id='get-all-userfields-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#get-all-userfields" onclick="toggleAccordionMenu(this)">Get all userfields</a>
+                          </li>
+                          <li class='item update-a-userfield' id='update-a-userfield-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#update-a-userfield" onclick="toggleAccordionMenu(this)">Update a userfield</a>
+                          </li>
+                          <li class='item retrieve-a-particular-userfield' id='retrieve-a-particular-userfield-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#retrieve-a-particular-userfield" onclick="toggleAccordionMenu(this)">Retrieve a particular userfield</a>
+                          </li>
+                          <li class='item delete-a-userfield' id='delete-a-userfield-item'>
+                            <a href="/cliq/help/restapi/v2/userfields/#delete-a-userfield" onclick="toggleAccordionMenu(this)">Delete a userfield</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='roles-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Roles</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item roles-overview' id='roles-overview-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-role' id='create-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#create-a-role" onclick="toggleAccordionMenu(this)">Create a Role</a>
+                          </li>
+                          <li class='item get-roles' id='get-roles-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#get-roles" onclick="toggleAccordionMenu(this)">Get Roles</a>
+                          </li>
+                          <li class='item edit-a-role' id='edit-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#edit-a-role" onclick="toggleAccordionMenu(this)">Edit a Role</a>
+                          </li>
+                          <li class='item retrieve-role-details' id='retrieve-role-details-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#retrieve-role-details" onclick="toggleAccordionMenu(this)">Retrieve role details</a>
+                          </li>
+                          <li class='item delete-a-role' id='delete-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#delete-a-role" onclick="toggleAccordionMenu(this)">Delete a Role</a>
+                          </li>
+                          <li class='item update-permissions-of-a-role' id='update-permissions-of-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#update-permissions-of-a-role" onclick="toggleAccordionMenu(this)">Update permissions of a role</a>
+                          </li>
+                          <li class='item get-permissions-of-a-role' id='get-permissions-of-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#get-permissions-of-a-role" onclick="toggleAccordionMenu(this)">Get permissions of a role</a>
+                          </li>
+                          <li class='item add-users-to-a-role' id='add-users-to-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#add-users-to-a-role" onclick="toggleAccordionMenu(this)">Add users to a role</a>
+                          </li>
+                          <li class='item get-users-in-a-role' id='get-users-in-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#get-users-in-a-role" onclick="toggleAccordionMenu(this)">Get users in a role</a>
+                          </li>
+                          <li class='item delete-users-from-a-role' id='delete-users-from-a-role-item'>
+                            <a href="/cliq/help/restapi/v2/roles/#delete-users-from-a-role" onclick="toggleAccordionMenu(this)">Delete users from a role</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='departments-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Departments</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item departments-overview' id='departments-overview-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-department' id='create-a-department-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#create-a-department" onclick="toggleAccordionMenu(this)">Create a Department</a>
+                          </li>
+                          <li class='item list-all-departments' id='list-all-departments-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#list-all-departments" onclick="toggleAccordionMenu(this)">List all Departments</a>
+                          </li>
+                          <li class='item update-department' id='update-department-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#update-department" onclick="toggleAccordionMenu(this)">Update Department</a>
+                          </li>
+                          <li class='item get-department-details' id='get-department-details-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#get-department-details" onclick="toggleAccordionMenu(this)">Get Department Details</a>
+                          </li>
+                          <li class='item delete-department' id='delete-department-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#delete-department" onclick="toggleAccordionMenu(this)">Delete Department</a>
+                          </li>
+                          <li class='item add-department-members' id='add-department-members-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#add-department-members" onclick="toggleAccordionMenu(this)">Add Department Members</a>
+                          </li>
+                          <li class='item get-department-members' id='get-department-members-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#get-department-members" onclick="toggleAccordionMenu(this)">Get Department Members</a>
+                          </li>
+                          <li class='item delete-department-members' id='delete-department-members-item'>
+                            <a href="/cliq/help/restapi/v2/departments/#delete-department-members" onclick="toggleAccordionMenu(this)">Delete Department Members</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='designations-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Designations</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item designations-overview' id='designations-overview-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-designation' id='create-a-designation-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#create-a-designation" onclick="toggleAccordionMenu(this)">Create a Designation</a>
+                          </li>
+                          <li class='item get-designation-details' id='get-designation-details-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#get-designation-details" onclick="toggleAccordionMenu(this)">Get Designation Details</a>
+                          </li>
+                          <li class='item update-designation' id='update-designation-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#update-designation" onclick="toggleAccordionMenu(this)">Update Designation</a>
+                          </li>
+                          <li class='item get-designation-details' id='get-designation-details-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#get-designation-details" onclick="toggleAccordionMenu(this)">Get Designation Details</a>
+                          </li>
+                          <li class='item delete-department' id='delete-department-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#delete-department" onclick="toggleAccordionMenu(this)">Delete Department</a>
+                          </li>
+                          <li class='item add-designation-members' id='add-designation-members-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#add-designation-members" onclick="toggleAccordionMenu(this)">Add Designation Members</a>
+                          </li>
+                          <li class='item get-designation-members' id='get-designation-members-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#get-designation-members" onclick="toggleAccordionMenu(this)">Get Designation Members</a>
+                          </li>
+                          <li class='item delete-designation-members' id='delete-designation-members-item'>
+                            <a href="/cliq/help/restapi/v2/designations/#delete-designation-members" onclick="toggleAccordionMenu(this)">Delete Designation Members</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='teams-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Teams</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item teams-overview' id='teams-overview-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-team' id='create-a-team-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#create-a-team" onclick="toggleAccordionMenu(this)">Create a Team</a>
+                          </li>
+                          <li class='item list-all-teams' id='list-all-teams-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#list-all-teams" onclick="toggleAccordionMenu(this)">List all Teams</a>
+                          </li>
+                          <li class='item update-a-team' id='update-a-team-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#update-a-team" onclick="toggleAccordionMenu(this)">Update a Team</a>
+                          </li>
+                          <li class='item retrieve-a-team' id='retrieve-a-team-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#retrieve-a-team" onclick="toggleAccordionMenu(this)">Retrieve a Team</a>
+                          </li>
+                          <li class='item delete-a-team' id='delete-a-team-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#delete-a-team" onclick="toggleAccordionMenu(this)">Delete a Team</a>
+                          </li>
+                          <li class='item add-team-members' id='add-team-members-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#add-team-members" onclick="toggleAccordionMenu(this)">Add Team Members</a>
+                          </li>
+                          <li class='item get-team-members' id='get-team-members-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#get-team-members" onclick="toggleAccordionMenu(this)">Get Team Members</a>
+                          </li>
+                          <li class='item delete-team-members' id='delete-team-members-item'>
+                            <a href="/cliq/help/restapi/v2/teams/#delete-team-members" onclick="toggleAccordionMenu(this)">Delete Team Members</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Communication &amp; Collaboration</li>
+                  <li class="nested-menu" id='chats-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Chats</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item chats-overview' id='chats-overview-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item retrieve-all-direct-chats' id='retrieve-all-direct-chats-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#retrieve-all-direct-chats" onclick="toggleAccordionMenu(this)">Retrieve all direct chats</a>
+                          </li>
+                          <li class='item retrieve-the-members-of-a-chat' id='retrieve-the-members-of-a-chat-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#retrieve-the-members-of-a-chat" onclick="toggleAccordionMenu(this)">Retrieve the members of a chat</a>
+                          </li>
+                          <li class='item mute-a-chat' id='mute-a-chat-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#mute-a-chat" onclick="toggleAccordionMenu(this)">Mute a chat</a>
+                          </li>
+                          <li class='item unmute-a-chat' id='unmute-a-chat-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#unmute-a-chat" onclick="toggleAccordionMenu(this)">Unmute a chat</a>
+                          </li>
+                          <li class='item pin-a-message' id='pin-a-message-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#pin-a-message" onclick="toggleAccordionMenu(this)">Pin a message</a>
+                          </li>
+                          <li class='item retrieve-a-pinned-message' id='retrieve-a-pinned-message-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#retrieve-a-pinned-message" onclick="toggleAccordionMenu(this)">Retrieve a pinned message</a>
+                          </li>
+                          <li class='item unpin-a-message' id='unpin-a-message-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#unpin-a-message" onclick="toggleAccordionMenu(this)">Unpin a message</a>
+                          </li>
+                          <li class='item leave-a-group-chat' id='leave-a-group-chat-item'>
+                            <a href="/cliq/help/restapi/v2/chats/#leave-a-group-chat" onclick="toggleAccordionMenu(this)">Leave a group chat</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='messages-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Messages</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item messages-overview' id='messages-overview-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item get-messages' id='get-messages-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#get-messages" onclick="toggleAccordionMenu(this)">Get Messages</a>
+                          </li>
+                          <li class='item post-message-in-a-channel-with-channel_unique_name' id='post-message-in-a-channel-with-channel_unique_name-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-in-a-channel-with-channel_unique_name" onclick="toggleAccordionMenu(this)">Post message in a channel with CHANNEL_UNIQUE_NAME</a>
+                          </li>
+                          <li class='item post-message-in-a-channel-with-channel_id' id='post-message-in-a-channel-with-channel_id-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-in-a-channel-with-channel_id" onclick="toggleAccordionMenu(this)">Post message in a channel with CHANNEL_ID</a>
+                          </li>
+                          <li class='item post-message-to-a-channel-as-bot' id='post-message-to-a-channel-as-bot-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-to-a-channel-as-bot" onclick="toggleAccordionMenu(this)">Post message to a channel as bot</a>
+                          </li>
+                          <li class='item post-message-to-a-bot' id='post-message-to-a-bot-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-to-a-bot" onclick="toggleAccordionMenu(this)">Post message to a bot</a>
+                          </li>
+                          <li class='item post-message-in-chat' id='post-message-in-chat-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-in-chat" onclick="toggleAccordionMenu(this)">Post message in chat</a>
+                          </li>
+                          <li class='item post-message-to-a-user-with-email_id' id='post-message-to-a-user-with-email_id-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-to-a-user-with-email_id" onclick="toggleAccordionMenu(this)">Post message to a user with EMAIL_ID</a>
+                          </li>
+                          <li class='item post-message-to-a-user-with-zuid' id='post-message-to-a-user-with-zuid-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#post-message-to-a-user-with-zuid" onclick="toggleAccordionMenu(this)">Post message to a user with ZUID</a>
+                          </li>
+                          <li class='item edit-a-message' id='edit-a-message-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#edit-a-message" onclick="toggleAccordionMenu(this)">Edit a message</a>
+                          </li>
+                          <li class='item retrieve-a-message' id='retrieve-a-message-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#retrieve-a-message" onclick="toggleAccordionMenu(this)">Retrieve a message</a>
+                          </li>
+                          <li class='item delete-a-message' id='delete-a-message-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#delete-a-message" onclick="toggleAccordionMenu(this)">Delete a message</a>
+                          </li>
+                          <li class='item add-a-reaction' id='add-a-reaction-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#add-a-reaction" onclick="toggleAccordionMenu(this)">Add a reaction</a>
+                          </li>
+                          <li class='item get-reactions' id='get-reactions-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#get-reactions" onclick="toggleAccordionMenu(this)">Get Reactions</a>
+                          </li>
+                          <li class='item delete-a-reaction' id='delete-a-reaction-item'>
+                            <a href="/cliq/help/restapi/v2/messages/#delete-a-reaction" onclick="toggleAccordionMenu(this)">Delete a reaction</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='threads-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Threads</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item threads-overview' id='threads-overview-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-and-send-a-thread-message' id='create-and-send-a-thread-message-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#create-and-send-a-thread-message" onclick="toggleAccordionMenu(this)">Create and send a thread message</a>
+                          </li>
+                          <li class='item send-a-message-to-an-existing-thread' id='send-a-message-to-an-existing-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#send-a-message-to-an-existing-thread" onclick="toggleAccordionMenu(this)">Send a message to an existing thread</a>
+                          </li>
+                          <li class='item get-threads-of-a-channel' id='get-threads-of-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#get-threads-of-a-channel" onclick="toggleAccordionMenu(this)">Get threads of a channel</a>
+                          </li>
+                          <li class='item auto-follow' id='auto-follow-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#auto-follow" onclick="toggleAccordionMenu(this)">Auto follow</a>
+                          </li>
+                          <li class='item add-followers-to-a-thread' id='add-followers-to-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#add-followers-to-a-thread" onclick="toggleAccordionMenu(this)">Add followers to a thread</a>
+                          </li>
+                          <li class='item get-thread-followers' id='get-thread-followers-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#get-thread-followers" onclick="toggleAccordionMenu(this)">Get thread followers</a>
+                          </li>
+                          <li class='item remove-followers-from-a-thread' id='remove-followers-from-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#remove-followers-from-a-thread" onclick="toggleAccordionMenu(this)">Remove followers from a thread</a>
+                          </li>
+                          <li class='item get-non-followers-of-a-thread' id='get-non-followers-of-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#get-non-followers-of-a-thread" onclick="toggleAccordionMenu(this)">Get non-followers of a thread</a>
+                          </li>
+                          <li class='item join-follow-a-thread' id='join-follow-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#join-follow-a-thread" onclick="toggleAccordionMenu(this)">Join (follow) a thread</a>
+                          </li>
+                          <li class='item leave-unfollow-a-thread' id='leave-unfollow-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#leave-unfollow-a-thread" onclick="toggleAccordionMenu(this)">Leave (unfollow) a thread</a>
+                          </li>
+                          <li class='item update-the-state-of-a-thread' id='update-the-state-of-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#update-the-state-of-a-thread" onclick="toggleAccordionMenu(this)">Update the state of a thread</a>
+                          </li>
+                          <li class='item get-main-message-of-a-thread' id='get-main-message-of-a-thread-item'>
+                            <a href="/cliq/help/restapi/v2/threads/#get-main-message-of-a-thread" onclick="toggleAccordionMenu(this)">Get main message of a thread</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='channels-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Channels</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item channels-overview' id='channels-overview-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-channel' id='create-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#create-a-channel" onclick="toggleAccordionMenu(this)">Create a channel</a>
+                          </li>
+                          <li class='item list-all-channels' id='list-all-channels-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#list-all-channels" onclick="toggleAccordionMenu(this)">List all channels</a>
+                          </li>
+                          <li class='item update-a-channel' id='update-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#update-a-channel" onclick="toggleAccordionMenu(this)">Update a channel</a>
+                          </li>
+                          <li class='item retrieve-a-channel' id='retrieve-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#retrieve-a-channel" onclick="toggleAccordionMenu(this)">Retrieve a channel</a>
+                          </li>
+                          <li class='item delete-a-channel' id='delete-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#delete-a-channel" onclick="toggleAccordionMenu(this)">Delete a channel</a>
+                          </li>
+                          <li class='item add-channel-members' id='add-channel-members-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#add-channel-members" onclick="toggleAccordionMenu(this)">Add Channel Members</a>
+                          </li>
+                          <li class='item get-channel-members' id='get-channel-members-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#get-channel-members" onclick="toggleAccordionMenu(this)">Get Channel Members</a>
+                          </li>
+                          <li class='item delete-channel-members' id='delete-channel-members-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#delete-channel-members" onclick="toggleAccordionMenu(this)">Delete Channel Members</a>
+                          </li>
+                          <li class='item add-a-bot-to-a-channel' id='add-a-bot-to-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#add-a-bot-to-a-channel" onclick="toggleAccordionMenu(this)">Add a Bot to a Channel</a>
+                          </li>
+                          <li class='item update-a-channel-members-role' id='update-a-channel-members-role-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#update-a-channel-members-role" onclick="toggleAccordionMenu(this)">Update a Channel members role</a>
+                          </li>
+                          <li class='item approve-a-channel' id='approve-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#approve-a-channel" onclick="toggleAccordionMenu(this)">Approve a Channel</a>
+                          </li>
+                          <li class='item reject-a-channel' id='reject-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#reject-a-channel" onclick="toggleAccordionMenu(this)">Reject a Channel</a>
+                          </li>
+                          <li class='item join-a-channel' id='join-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#join-a-channel" onclick="toggleAccordionMenu(this)">Join a Channel</a>
+                          </li>
+                          <li class='item leave-a-channel' id='leave-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#leave-a-channel" onclick="toggleAccordionMenu(this)">Leave a Channel</a>
+                          </li>
+                          <li class='item archive-a-channel' id='archive-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#archive-a-channel" onclick="toggleAccordionMenu(this)">Archive a Channel</a>
+                          </li>
+                          <li class='item unarchive-a-channel' id='unarchive-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/channels/#unarchive-a-channel" onclick="toggleAccordionMenu(this)">Unarchive a Channel</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='scheduledmessages-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Scheduled Messages</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item scheduledmessages-overview' id='scheduledmessages-overview-item'>
+                            <a href="/cliq/help/restapi/v2/scheduledmessages/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item send-a-scheduled-message' id='send-a-scheduled-message-item'>
+                            <a href="/cliq/help/restapi/v2/scheduledmessages/#send-a-scheduled-message" onclick="toggleAccordionMenu(this)">Send a scheduled message</a>
+                          </li>
+                          <li class='item get-the-list-of-scheduled-messages' id='get-the-list-of-scheduled-messages-item'>
+                            <a href="/cliq/help/restapi/v2/scheduledmessages/#get-the-list-of-scheduled-messages" onclick="toggleAccordionMenu(this)">Get the list of scheduled messages</a>
+                          </li>
+                          <li class='item update-a-scheduled-message' id='update-a-scheduled-message-item'>
+                            <a href="/cliq/help/restapi/v2/scheduledmessages/#update-a-scheduled-message" onclick="toggleAccordionMenu(this)">Update a scheduled message</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='reminders-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Reminders</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item reminders-overview' id='reminders-overview-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-a-reminder' id='create-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#create-a-reminder" onclick="toggleAccordionMenu(this)">Create a reminder</a>
+                          </li>
+                          <li class='item get-list-of-all-reminders' id='get-list-of-all-reminders-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#get-list-of-all-reminders" onclick="toggleAccordionMenu(this)">Get list of all reminders</a>
+                          </li>
+                          <li class='item update-a-reminder' id='update-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#update-a-reminder" onclick="toggleAccordionMenu(this)">Update a reminder</a>
+                          </li>
+                          <li class='item retrieve-a-reminder' id='retrieve-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#retrieve-a-reminder" onclick="toggleAccordionMenu(this)">Retrieve a reminder</a>
+                          </li>
+                          <li class='item delete-a-reminder' id='delete-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#delete-a-reminder" onclick="toggleAccordionMenu(this)">Delete a reminder</a>
+                          </li>
+                          <li class='item delete-reminders' id='delete-reminders-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#delete-reminders" onclick="toggleAccordionMenu(this)">Delete Reminders</a>
+                          </li>
+                          <li class='item delete-completed-reminders' id='delete-completed-reminders-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#delete-completed-reminders" onclick="toggleAccordionMenu(this)">Delete completed reminders</a>
+                          </li>
+                          <li class='item mark-a-reminder-as-complete' id='mark-a-reminder-as-complete-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#mark-a-reminder-as-complete" onclick="toggleAccordionMenu(this)">Mark a reminder as complete</a>
+                          </li>
+                          <li class='item mark-a-reminder-as-incomplete' id='mark-a-reminder-as-incomplete-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#mark-a-reminder-as-incomplete" onclick="toggleAccordionMenu(this)">Mark a reminder as incomplete</a>
+                          </li>
+                          <li class='item snooze-a-reminder' id='snooze-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#snooze-a-reminder" onclick="toggleAccordionMenu(this)">Snooze a reminder</a>
+                          </li>
+                          <li class='item dismiss-a-snoozed-reminder' id='dismiss-a-snoozed-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#dismiss-a-snoozed-reminder" onclick="toggleAccordionMenu(this)">Dismiss a snoozed reminder</a>
+                          </li>
+                          <li class='item assign-users-to-a-reminder' id='assign-users-to-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#assign-users-to-a-reminder" onclick="toggleAccordionMenu(this)">Assign users to a reminder</a>
+                          </li>
+                          <li class='item unassign-a-user-from-a-reminder' id='unassign-a-user-from-a-reminder-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#unassign-a-user-from-a-reminder" onclick="toggleAccordionMenu(this)">Unassign a user from a reminder</a>
+                          </li>
+                          <li class='item remind-assignee' id='remind-assignee-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#remind-assignee" onclick="toggleAccordionMenu(this)">Remind assignee</a>
+                          </li>
+                          <li class='item remind-assignees' id='remind-assignees-item'>
+                            <a href="/cliq/help/restapi/v2/reminders/#remind-assignees" onclick="toggleAccordionMenu(this)">Remind assignees</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Message Components</li>
+                  <li class="nested-menu" id='messageformat-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Message Content</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item messageformat-overview' id='messageformat-overview-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item plain-text' id='plain-text-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#plain-text" onclick="toggleAccordionMenu(this)">Plain text</a>
+                          </li>
+                          <li class='item table' id='table-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#table" onclick="toggleAccordionMenu(this)">Table</a>
+                          </li>
+                          <li class='item list' id='list-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#list" onclick="toggleAccordionMenu(this)">List</a>
+                          </li>
+                          <li class='item label' id='label-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#label" onclick="toggleAccordionMenu(this)">Label</a>
+                          </li>
+                          <li class='item image' id='image-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#image" onclick="toggleAccordionMenu(this)">Image</a>
+                          </li>
+                          <li class='item charts' id='charts-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#charts" onclick="toggleAccordionMenu(this)">Charts</a>
+                          </li>
+                          <li class='item graphs' id='graphs-item'>
+                            <a href="/cliq/help/restapi/v2/messageformat/#graphs" onclick="toggleAccordionMenu(this)">Graphs</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='mentions-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Mentions</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item mentions-overview' id='mentions-overview-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item mentioning-a-user' id='mentioning-a-user-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#mentioning-a-user" onclick="toggleAccordionMenu(this)">Mentioning a User</a>
+                          </li>
+                          <li class='item silent-mentions' id='silent-mentions-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#silent-mentions" onclick="toggleAccordionMenu(this)">Silent mentions</a>
+                          </li>
+                          <li class='item mentioning-a-channel' id='mentioning-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#mentioning-a-channel" onclick="toggleAccordionMenu(this)">Mentioning a Channel</a>
+                          </li>
+                          <li class='item mentioning-all-users-in-a-channel' id='mentioning-all-users-in-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#mentioning-all-users-in-a-channel" onclick="toggleAccordionMenu(this)">Mentioning all users in a channel</a>
+                          </li>
+                          <li class='item mentioning-available-users-in-a-channel' id='mentioning-available-users-in-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#mentioning-available-users-in-a-channel" onclick="toggleAccordionMenu(this)">Mentioning available users in a Channel</a>
+                          </li>
+                          <li class='item mentioning-a-team' id='mentioning-a-team-item'>
+                            <a href="/cliq/help/restapi/v2/mentions/#mentioning-a-team" onclick="toggleAccordionMenu(this)">Mentioning a Team</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='buttons-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Buttons</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item buttons-overview' id='buttons-overview-item'>
+                            <a href="/cliq/help/restapi/v2/buttons/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item message-card-buttons' id='message-card-buttons-item'>
+                            <a href="/cliq/help/restapi/v2/buttons/#message-card-buttons" onclick="toggleAccordionMenu(this)">Message card buttons</a>
+                          </li>
+                          <li class='item confirmation-popup' id='confirmation-popup-item'>
+                            <a href="/cliq/help/restapi/v2/buttons/#confirmation-popup" onclick="toggleAccordionMenu(this)">Confirmation popup</a>
+                          </li>
+                          <li class='item instant-buttons' id='instant-buttons-item'>
+                            <a href="/cliq/help/restapi/v2/buttons/#instant-buttons" onclick="toggleAccordionMenu(this)">Instant buttons</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='messagecards-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Message Cards</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item messagecards-overview' id='messagecards-overview-item'>
+                            <a href="/cliq/help/restapi/v2/messagecards/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item post-a-message-card-to-a-channel' id='post-a-message-card-to-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/messagecards/#post-a-message-card-to-a-channel" onclick="toggleAccordionMenu(this)">Post a Message Card to a Channel</a>
+                          </li>
+                          <li class='item post-a-message-card-to-a-user' id='post-a-message-card-to-a-user-item'>
+                            <a href="/cliq/help/restapi/v2/messagecards/#post-a-message-card-to-a-user" onclick="toggleAccordionMenu(this)">Post a Message Card to a User</a>
+                          </li>
+                          <li class='item post-a-message-card-to-a-chat' id='post-a-message-card-to-a-chat-item'>
+                            <a href="/cliq/help/restapi/v2/messagecards/#post-a-message-card-to-a-chat" onclick="toggleAccordionMenu(this)">Post a Message Card to a Chat</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Meetings &amp; Events</li>
+                  <li class="nested-menu" id='callsmeetings-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Calls &amp; Meetings</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item callsmeetings-overview' id='callsmeetings-overview-item'>
+                            <a href="/cliq/help/restapi/v2/callsmeetings/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item history' id='history-item'>
+                            <a href="/cliq/help/restapi/v2/callsmeetings/#history" onclick="toggleAccordionMenu(this)">History</a>
+                          </li>
+                          <li class='item get-participants' id='get-participants-item'>
+                            <a href="/cliq/help/restapi/v2/callsmeetings/#get-participants" onclick="toggleAccordionMenu(this)">Get Participants</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='events-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Events</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item events-overview' id='events-overview-item'>
+                            <a href="/cliq/help/restapi/v2/events/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item get-calendars' id='get-calendars-item'>
+                            <a href="/cliq/help/restapi/v2/events/#get-calendars" onclick="toggleAccordionMenu(this)">Get Calendars</a>
+                          </li>
+                          <li class='item create-an-event' id='create-an-event-item'>
+                            <a href="/cliq/help/restapi/v2/events/#create-an-event" onclick="toggleAccordionMenu(this)">Create an Event</a>
+                          </li>
+                          <li class='item get-events' id='get-events-item'>
+                            <a href="/cliq/help/restapi/v2/events/#get-events" onclick="toggleAccordionMenu(this)">Get Events</a>
+                          </li>
+                          <li class='item edit-an-event' id='edit-an-event-item'>
+                            <a href="/cliq/help/restapi/v2/events/#edit-an-event" onclick="toggleAccordionMenu(this)">Edit an Event</a>
+                          </li>
+                          <li class='item get-event-details' id='get-event-details-item'>
+                            <a href="/cliq/help/restapi/v2/events/#get-event-details" onclick="toggleAccordionMenu(this)">Get Event Details</a>
+                          </li>
+                          <li class='item delete-an-event' id='delete-an-event-item'>
+                            <a href="/cliq/help/restapi/v2/events/#delete-an-event" onclick="toggleAccordionMenu(this)">Delete an Event</a>
+                          </li>
+                          <li class='item update-an-event-status' id='update-an-event-status-item'>
+                            <a href="/cliq/help/restapi/v2/events/#update-an-event-status" onclick="toggleAccordionMenu(this)">Update an Event Status</a>
+                          </li>
+                          <li class='item upload-attachments-to-event-calendar' id='upload-attachments-to-event-calendar-item'>
+                            <a href="/cliq/help/restapi/v2/events/#upload-attachments-to-event-calendar" onclick="toggleAccordionMenu(this)">Upload Attachments to Event Calendar</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Remote Work</li>
+                  <li class="nested-menu" id='remotework-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Remote Work</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item remotework-overview' id='remotework-overview-item'>
+                            <a href="/cliq/help/restapi/v2/remotework/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item get-remote-status' id='get-remote-status-item'>
+                            <a href="/cliq/help/restapi/v2/remotework/#get-remote-status" onclick="toggleAccordionMenu(this)">Get remote status</a>
+                          </li>
+                          <li class='item trigger-remote-check-in' id='trigger-remote-check-in-item'>
+                            <a href="/cliq/help/restapi/v2/remotework/#trigger-remote-check-in" onclick="toggleAccordionMenu(this)">Trigger Remote Check in</a>
+                          </li>
+                          <li class='item trigger-remote-check-out' id='trigger-remote-check-out-item'>
+                            <a href="/cliq/help/restapi/v2/remotework/#trigger-remote-check-out" onclick="toggleAccordionMenu(this)">Trigger Remote Check out</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Developer Platform</li>
+                  <li class="nested-menu" id='bots-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Bots</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item bots-overview' id='bots-overview-item'>
+                            <a href="/cliq/help/restapi/v2/bots/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item retrieve-bot-subscribers' id='retrieve-bot-subscribers-item'>
+                            <a href="/cliq/help/restapi/v2/bots/#retrieve-bot-subscribers" onclick="toggleAccordionMenu(this)">Retrieve Bot Subscribers</a>
+                          </li>
+                          <li class='item trigger-bot-calls' id='trigger-bot-calls-item'>
+                            <a href="/cliq/help/restapi/v2/bots/#trigger-bot-calls" onclick="toggleAccordionMenu(this)">Trigger Bot Calls</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='icons-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Icons</a>
+                  </li>
+                  <li class="nested-menu" id='databases-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Databases</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item databases-overview' id='databases-overview-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item add-a-record' id='add-a-record-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#add-a-record" onclick="toggleAccordionMenu(this)">Add a record</a>
+                          </li>
+                          <li class='item list-records' id='list-records-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#list-records" onclick="toggleAccordionMenu(this)">List records</a>
+                          </li>
+                          <li class='item update-a-record' id='update-a-record-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#update-a-record" onclick="toggleAccordionMenu(this)">Update a record</a>
+                          </li>
+                          <li class='item retrieve-a-record' id='retrieve-a-record-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#retrieve-a-record" onclick="toggleAccordionMenu(this)">Retrieve a record</a>
+                          </li>
+                          <li class='item delete-a-record' id='delete-a-record-item'>
+                            <a href="/cliq/help/restapi/v2/databases/#delete-a-record" onclick="toggleAccordionMenu(this)">Delete a record</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='maptickers-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Widget Map Tickers</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item maptickers-overview' id='maptickers-overview-item'>
+                            <a href="/cliq/help/restapi/v2/maptickers/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item addupdate-a-ticker' id='addupdate-a-ticker-item'>
+                            <a href="/cliq/help/restapi/v2/maptickers/#addupdate-a-ticker" onclick="toggleAccordionMenu(this)">Add/Update a ticker</a>
+                          </li>
+                          <li class='item delete-a-ticker' id='delete-a-ticker-item'>
+                            <a href="/cliq/help/restapi/v2/maptickers/#delete-a-ticker" onclick="toggleAccordionMenu(this)">Delete a ticker</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">File and Data Management</li>
+                  <li class="nested-menu" id='files-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Files</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item files-overview' id='files-overview-item'>
+                            <a href="/cliq/help/restapi/v2/files/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item get-files' id='get-files-item'>
+                            <a href="/cliq/help/restapi/v2/files/#get-files" onclick="toggleAccordionMenu(this)">Get Files</a>
+                          </li>
+                          <li class='item share-files-to-a-channel' id='share-files-to-a-channel-item'>
+                            <a href="/cliq/help/restapi/v2/files/#share-files-to-a-channel" onclick="toggleAccordionMenu(this)">Share files to a channel</a>
+                          </li>
+                          <li class='item share-files-to-a-bot' id='share-files-to-a-bot-item'>
+                            <a href="/cliq/help/restapi/v2/files/#share-files-to-a-bot" onclick="toggleAccordionMenu(this)">Share files to a bot</a>
+                          </li>
+                          <li class='item share-files-in-a-chat' id='share-files-in-a-chat-item'>
+                            <a href="/cliq/help/restapi/v2/files/#share-files-in-a-chat" onclick="toggleAccordionMenu(this)">Share files in a chat</a>
+                          </li>
+                          <li class='item share-files-to-a-user' id='share-files-to-a-user-item'>
+                            <a href="/cliq/help/restapi/v2/files/#share-files-to-a-user" onclick="toggleAccordionMenu(this)">Share files to a user</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='bulkexport-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Maintenance - Bulk Export</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item bulkexport-overview' id='bulkexport-overview-item'>
+                            <a href="/cliq/help/restapi/v2/bulkexport/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item export-conversations' id='export-conversations-item'>
+                            <a href="/cliq/help/restapi/v2/bulkexport/#export-conversations" onclick="toggleAccordionMenu(this)">Export Conversations</a>
+                          </li>
+                          <li class='item export-channels' id='export-channels-item'>
+                            <a href="/cliq/help/restapi/v2/bulkexport/#export-channels" onclick="toggleAccordionMenu(this)">Export Channels</a>
+                          </li>
+                          <li class='item export-members-in-a-conversation' id='export-members-in-a-conversation-item'>
+                            <a href="/cliq/help/restapi/v2/bulkexport/#export-members-in-a-conversation" onclick="toggleAccordionMenu(this)">Export Members in a Conversation</a>
+                          </li>
+                          <li class='item export-messages' id='export-messages-item'>
+                            <a href="/cliq/help/restapi/v2/bulkexport/#export-messages" onclick="toggleAccordionMenu(this)">Export Messages</a>
+                          </li>
+                      </ul>
+                  </li>
+                <li class="group-name">Customization</li>
+                  <li class="nested-menu" id='customdomain-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Custom Domain</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item customdomain-overview' id='customdomain-overview-item'>
+                            <a href="/cliq/help/restapi/v2/customdomain/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item add-a-custom-domain' id='add-a-custom-domain-item'>
+                            <a href="/cliq/help/restapi/v2/customdomain/#add-a-custom-domain" onclick="toggleAccordionMenu(this)">Add a custom domain</a>
+                          </li>
+                          <li class='item verify-a-custom-domain' id='verify-a-custom-domain-item'>
+                            <a href="/cliq/help/restapi/v2/customdomain/#verify-a-custom-domain" onclick="toggleAccordionMenu(this)">Verify a custom domain</a>
+                          </li>
+                          <li class='item retrieve-a-custom-domain' id='retrieve-a-custom-domain-item'>
+                            <a href="/cliq/help/restapi/v2/customdomain/#retrieve-a-custom-domain" onclick="toggleAccordionMenu(this)">Retrieve a custom domain</a>
+                          </li>
+                          <li class='item delete-a-custom-domain' id='delete-a-custom-domain-item'>
+                            <a href="/cliq/help/restapi/v2/customdomain/#delete-a-custom-domain" onclick="toggleAccordionMenu(this)">Delete a custom domain</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='customemail-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Custom Email</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item customemail-overview' id='customemail-overview-item'>
+                            <a href="/cliq/help/restapi/v2/customemail/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item update-mail-configuration' id='update-mail-configuration-item'>
+                            <a href="/cliq/help/restapi/v2/customemail/#update-mail-configuration" onclick="toggleAccordionMenu(this)">Update mail configuration</a>
+                          </li>
+                          <li class='item retrieve-global-mail-configuration' id='retrieve-global-mail-configuration-item'>
+                            <a href="/cliq/help/restapi/v2/customemail/#retrieve-global-mail-configuration" onclick="toggleAccordionMenu(this)">Retrieve global mail configuration</a>
+                          </li>
+                          <li class='item reset-mail-configuration' id='reset-mail-configuration-item'>
+                            <a href="/cliq/help/restapi/v2/customemail/#reset-mail-configuration" onclick="toggleAccordionMenu(this)">Reset mail configuration</a>
+                          </li>
+                      </ul>
+                  </li>
+                  <li class="nested-menu" id='customthemes-menu'>
+                    <a class="accordian" onclick="registerAccordionClick(this)">Custom Themes</a>
+                      <ul class='panel -acc-wrapper'>
+                          <li class='item customthemes-overview' id='customthemes-overview-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#overview" onclick="toggleAccordionMenu(this)">Overview</a>
+                          </li>
+                          <li class='item create-custom-theme' id='create-custom-theme-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#create-custom-theme" onclick="toggleAccordionMenu(this)">Create custom theme</a>
+                          </li>
+                          <li class='item get-all-themes' id='get-all-themes-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#get-all-themes" onclick="toggleAccordionMenu(this)">Get all themes</a>
+                          </li>
+                          <li class='item update-custom-theme' id='update-custom-theme-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#update-custom-theme" onclick="toggleAccordionMenu(this)">Update custom theme</a>
+                          </li>
+                          <li class='item get-specific-theme' id='get-specific-theme-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#get-specific-theme" onclick="toggleAccordionMenu(this)">Get specific theme</a>
+                          </li>
+                          <li class='item delete-custom-theme' id='delete-custom-theme-item'>
+                            <a href="/cliq/help/restapi/v2/customthemes/#delete-custom-theme" onclick="toggleAccordionMenu(this)">Delete custom theme</a>
+                          </li>
+                      </ul>
+                  </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-wrapper" id='page-wrapper'>
+        <div class="content">
+          <div class="wrapper wrapper-intro" >
+  <div class="flex-wrapper">
+    <div class="flex-wrapper-left">
+      <h1 class="pt-70 scroll-observer" id="introduction-overview">Zoho Cliq REST API Documentation
+  <zf-menu class="md-menu">
+  <zf-button class="md-menu-button" appearance="secondary" slot="trigger" onclick="mdMenuClicked(this)"><svg class="sparkle-icon" xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="none" viewBox="0 0 512 512"><path fill="#f29f56" d="M104.6 453c4.4-.4 7.9 2.6 8.4 7 .1 1 .3 2 .4 2.9 1.5 7.6 5.2 11 12.9 11.5 4 .3 6.5 2.2 7.6 5.6 1.4 4.6-1.8 9.4-6.6 9.9-1.7.2-3.5.4-5.1.9-5.5 1.6-7.9 4.7-8.3 10.4-.1 1.1-.2 2.2-.4 3.2-.3 1.8-1.2 3.4-2.6 4.5-1.3 1.4-3 2.1-4.8 2.1-3.7 0-6.7-2.401-7.6-5.9-.3-1.2-.3-2.5-.6-3.7-1.6-7.4-5.8-10.8-13.9-11.3-5.4-.3-8.8-4.9-7.4-10 .9-3 3.4-5.2 6.6-5.6 1.1-.1 2.1-.3 3.2-.4 7.2-1.2 10.8-5.3 11.1-12.7.2-4.799 2.9-8 7.1-8.4m173-405.7c13.4 0 22.7 9.5 23.5 21.7 2.3 34 11.3 66.1 29.2 95.3 20.8 33.7 50.9 54.3 89.6 62.6 13.2 2.8 26.501 4 40 4 10.3.001 18.6 6.4 21.4 16.1 3.9 13.8-6 27.599-20.4 28.1-24.6.9-48.2 6.2-70.7 16.1-43.5 19.1-70 52-79.6 98.5-2.8 13.6-3.9 27.4-4 41.2-.101 11.6-8.2 20.7-19.8 22-11.4 1.3-22.6-7.9-23.6-19.3-2.3-28.6-9.8-55.7-23.4-80.9-21.2-39.2-53.8-63.6-97.4-73.1-14.4-3.1-28.9-4.4-43.6-4.5-11.6-.101-20.5-7.9-22.1-19.1-1.9-13.1 8-24.6 21.3-25.1 28.3-1 55.2-7.5 80.5-20.1 40.3-20.1 64.9-52.5 74.5-96.5 3.1-14.4 4.5-28.9 4.5-43.6 0-6.9 2.1-12.9 7.2-17.6 4.1-3.9 9-5.7 12.9-5.8M88.1 1c8.4 0 14.6 6.4 15.5 15.3.4 4.2 1.4 8.5 2.9 12.5 3.8 10 11.4 14.9 22 15.1 5.7.1 10.6 1.6 14.2 6.3 3.8 5 4.3 10.5 1.7 16.1-2.6 5.5-7.2 8.6-13.3 8.9-4.9.3-9.5 1.3-13.9 3.4-7.6 3.5-11.2 9.7-12.1 17.8-.3 2.8-.2 5.7-.8 8.4-1.7 7.5-8.7 12.8-15.9 12.2-8-.6-13.9-6.8-14.6-15-.8-8.4-3.5-16-10.4-21.5-5.1-4.1-11.2-5.2-17.5-5.2-4.7-.1-8.8-1.7-11.9-5.3-4.3-4.9-5.3-10.5-2.8-16.4 2.6-6.1 7.5-9 14.1-9.8 4.6-.6 9.3-1.6 13.6-3.3 8.6-3.4 12.4-10.5 13.3-19.4.3-3 .3-6.2 1-9.1 1.9-6.6 8-11 14.9-11"/><defs><linearGradient id="a" x1="256.003" x2="256.003" y1="1" y2="511" gradientUnits="userSpaceOnUse"><stop stop-color="#3381f6"/><stop offset="1" stop-color="#e960ff"/></linearGradient></defs></svg> AI Tools <svg class="menu-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve"><path fill="#9F9FAB" d="m302.3 397 190.3-188.9c12.9-12.8 19.4-29.7 19.4-46.5 0-16.7-6.4-33.4-19.1-46.2-25.5-25.7-67.1-25.8-92.8-.3L256 258 111.9 115c-25.7-25.5-67.3-25.4-92.8.3-25.6 25.7-25.4 67.2.3 92.7l190.4 189c25.5 25.4 66.9 25.4 92.5 0z"/></svg>
+</zf-button>
+  <zf-menu-list class="md-menu-list" alignment="right">
+    <zf-menu-item class="md-menu-item" onclick="openInChatGPT('overview', this)"> 
+      <div class="md-menu-item-icon"><svg class="icon-md" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.9814 5.32048C12.0912 4.99057 12.1472 4.64515 12.1472 4.29745C12.1472 3.72211 11.9939 3.15716 11.7032 2.66067C11.1191 1.64384 10.0355 1.01607 8.86266 1.01607C8.63193 1.01607 8.40082 1.04045 8.17526 1.08887C7.8714 0.746504 7.49841 0.472442 7.0809 0.284754C6.66338 0.0970656 6.21083 1.45831e-05 5.75307 0H5.73251C5.73041 7.1366e-05 5.72719 7.13268e-05 5.7248 7.13268e-05C4.30437 7.13268e-05 3.04472 0.916625 2.60804 2.26787C1.69362 2.45481 0.904243 3.02827 0.442719 3.83899C0.15291 4.33849 0.000185044 4.90568 0 5.48316C0.000115198 6.29473 0.301387 7.07738 0.845473 7.67956C0.735643 8.00946 0.679629 8.35488 0.679583 8.70259C0.679632 9.27792 0.83287 9.84287 1.12355 10.3394C1.70765 11.3565 2.79138 11.9839 3.96428 11.9839C4.1952 11.9839 4.42548 11.9595 4.65128 11.9111C4.95519 12.2535 5.32821 12.5275 5.74576 12.7152C6.16331 12.9029 6.6159 13 7.07369 13H7.09425L7.1026 13C8.52382 13 9.78307 12.0834 10.2198 10.731C11.1342 10.5439 11.9236 9.97048 12.3851 9.15972C12.6746 8.66068 12.827 8.09399 12.8269 7.51705C12.8268 6.70549 12.5256 5.92283 11.9815 5.32066L11.9814 5.32048ZM7.0951 12.1501H7.09175C6.52306 12.1499 5.97242 11.9504 5.53558 11.5863C5.56152 11.5723 5.58716 11.5578 5.61247 11.5427L8.20092 10.0476C8.26551 10.0108 8.31922 9.95761 8.35658 9.89336C8.39395 9.82912 8.41364 9.75612 8.41366 9.6818V6.03011L9.50774 6.66184C9.51937 6.66766 9.52737 6.67893 9.52901 6.69181V9.71392C9.52751 11.0575 8.43878 12.1474 7.0951 12.1501ZM1.8608 9.9146C1.647 9.5449 1.53436 9.12541 1.53423 8.69834C1.53423 8.55903 1.54639 8.41941 1.57009 8.28217C1.58932 8.2937 1.6229 8.31418 1.64699 8.32802L4.23543 9.82318C4.29998 9.86079 4.37336 9.88061 4.44808 9.8806C4.52279 9.88058 4.59616 9.86074 4.6607 9.82311L7.8209 7.99838V9.26185C7.82125 9.26829 7.82001 9.27473 7.81728 9.28058C7.81456 9.28643 7.81043 9.29151 7.80527 9.29539L5.18863 10.8062C4.81837 11.0193 4.39868 11.1315 3.97148 11.1316C3.54385 11.1315 3.12376 11.0191 2.75331 10.8054C2.38286 10.5918 2.07508 10.2845 1.86083 9.91445L1.8608 9.9146ZM1.17986 4.26383C1.46413 3.77002 1.91302 3.39192 2.44796 3.1957C2.44796 3.218 2.44668 3.25747 2.44668 3.28491V6.27518L2.44664 6.27768C2.44666 6.35192 2.46632 6.42484 2.50363 6.48903C2.54095 6.55322 2.59459 6.60639 2.6591 6.64314L5.81933 8.46761L4.72525 9.09935C4.71986 9.10291 4.71366 9.10507 4.70722 9.10565C4.70078 9.10623 4.6943 9.1052 4.68836 9.10267L2.07147 7.5906C1.70152 7.3763 1.3944 7.06853 1.18087 6.69814C0.967342 6.32774 0.854916 5.90773 0.854858 5.4802C0.855034 5.05332 0.967144 4.63396 1.18 4.26394L1.17986 4.26383ZM10.1687 6.35561L7.00847 4.53089L8.10254 3.8994C8.10794 3.89584 8.11413 3.89367 8.12057 3.89309C8.12701 3.8925 8.13349 3.89352 8.13944 3.89605L10.7563 5.40683C11.5096 5.84199 11.9743 6.64668 11.9743 7.51684C11.9743 8.53752 11.3374 9.45082 10.3797 9.80334V6.72361C10.3799 6.72247 10.3799 6.72129 10.3799 6.72018C10.3799 6.56963 10.2992 6.43047 10.1687 6.35561ZM11.2576 4.71669C11.2384 4.70488 11.2048 4.68464 11.1807 4.6708L8.59229 3.17565C8.52775 3.13803 8.45439 3.11819 8.37969 3.11816C8.30504 3.11816 8.23161 3.13807 8.16713 3.17565L5.0069 5.00037V3.7369L5.00686 3.73473C5.00686 3.72863 5.00828 3.72262 5.01101 3.71717C5.01373 3.71172 5.01769 3.70698 5.02256 3.70333L7.6392 2.19383C8.00933 1.98045 8.42904 1.86811 8.85627 1.86808C10.2017 1.86808 11.2927 2.95916 11.2927 4.30455C11.2927 4.44261 11.2809 4.58042 11.2576 4.71651V4.71669ZM4.4121 6.96861L3.31777 6.33687C3.31203 6.33402 3.30708 6.32979 3.30337 6.32456C3.29966 6.31933 3.2973 6.31326 3.2965 6.3069V3.28484C3.29707 1.94012 4.38815 0.849969 5.73298 0.849969C6.30254 0.850097 6.85409 1.04961 7.29193 1.4139C7.26602 1.42793 7.24038 1.44247 7.21503 1.45751L4.62659 2.95263C4.56201 2.98938 4.50831 3.04257 4.47095 3.1068C4.43359 3.17103 4.4139 3.244 4.41388 3.31831V3.32073L4.4121 6.96861ZM5.0064 5.68723L6.41391 4.8743L7.8214 5.68669V7.31206L6.41391 8.12445L5.0064 7.31206V5.68723Z"/>
+</svg>
+</div>
+      <div>
+        <p>Open in ChatGPT <svg class="icon-xs" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1" viewBox="0 0 16 16"><path d="M15.87 9.16v3.01c0 2.1-1.71 3.8-3.8 3.8H3.8c-2.1 0-3.8-1.7-3.8-3.8V3.9C0 1.81 1.7.1 3.8.1h3.01c.39 0 .7.31.7.7s-.31.7-.7.7H3.8c-1.32 0-2.4 1.08-2.4 2.4v8.27c0 1.32 1.08 2.4 2.4 2.4h8.27c1.32 0 2.4-1.08 2.4-2.4V9.16c0-.39.31-.7.7-.7s.7.31.7.7zM15.66.29a.69.69 0 00-.59-.19h-4.46c-.39 0-.7.31-.7.7s.31.7.7.7h2.85L6.09 8.87a.706.706 0 00.5 1.2c.18 0 .36-.07.5-.21l7.39-7.39v3.02c0 .39.31.7.7.7s.7-.31.7-.7V.8c0-.18-.06-.37-.2-.5z"/></svg>
+</p>
+        <p class="description">Open in ChatGPT to ask questions about this page</p>
+      </div>
+    </zf-menu-item>
+    <zf-menu-item class="md-menu-item" onclick="openInClaude('overview', this)"> 
+      <div class="md-menu-item-icon"><svg class="icon-md" width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.54851 8.64503L5.10504 7.21062L5.14801 7.08605L5.10504 7.01677L4.98047 7.01674L4.55319 6.99039L3.09248 6.95089L1.82565 6.89827L0.598288 6.83246L0.289477 6.76669L0 6.38506L0.0298155 6.19471L0.289512 6.02012L0.661494 6.05258L1.48352 6.1087L2.71699 6.19381L3.61187 6.24646L4.93753 6.38419H5.14801L5.17786 6.29912L5.10591 6.24646L5.04975 6.19381L3.77327 5.32878L2.39149 4.4146L1.66772 3.88819L1.27644 3.62152L1.07905 3.37147L0.993976 2.82581L1.3493 2.43453L1.82655 2.46698L1.94849 2.49947L2.43192 2.87141L3.4645 3.67067L4.81289 4.66378L5.01028 4.82785L5.08925 4.77172L5.0989 4.73223L5.01028 4.58398L4.27687 3.25832L3.49431 1.90993L3.146 1.35107L3.05388 1.01595C3.02143 0.87822 2.99776 0.762429 2.99776 0.621161L3.40219 0.0719528L3.62589 0L4.16545 0.0719528L4.3927 0.269346L4.72782 1.03615L5.27088 2.24335L6.11311 3.88479L6.35965 4.3717L6.49123 4.82264L6.54038 4.96037L6.62539 4.96034V4.88137L6.6947 3.95668L6.82278 2.82143L6.94735 1.36072L6.99036 0.949271L7.19386 0.456187L7.59829 0.189514L7.91412 0.340431L8.17381 0.712378L8.13785 0.952776L7.98343 1.9564L7.68076 3.52853L7.48337 4.58131H7.59836L7.72998 4.44973L8.2625 3.74262L9.15738 2.62404L9.55216 2.18014L10.0128 1.68973L10.3084 1.45634L10.8672 1.45631L11.2786 2.06778L11.0944 2.69946L10.5189 3.42937L10.0417 4.04786L9.35734 4.96905L8.9301 5.70597L8.9696 5.76476L9.07137 5.75512L10.6172 5.4261L11.4524 5.27522L12.449 5.10417L12.9 5.31472L12.9491 5.52877L12.7719 5.96657L11.706 6.22977L10.4558 6.47982L8.59411 6.92024L8.57131 6.93691L8.59762 6.96936L9.43634 7.04832L9.79513 7.06762H10.6733L12.3086 7.18959L12.7359 7.47209L12.992 7.81776L12.9491 8.08097L12.2911 8.41609L11.4033 8.20554L9.33103 7.71249L8.62039 7.53526L8.52216 7.53523V7.59403L9.11434 8.17305L10.1996 9.153L11.5585 10.4163L11.6278 10.7287L11.4532 10.9752L11.269 10.9489L10.075 10.0505L9.6144 9.64609L8.57127 8.76787L8.50199 8.76783V8.85995L8.74239 9.21177L10.0119 11.1199L10.0776 11.7051L9.98555 11.8955L9.65653 12.0104L9.29507 11.9446L8.55201 10.9015L7.78521 9.72675L7.16672 8.67398L7.09129 8.71695L6.72632 12.6482L6.55524 12.8491L6.16045 13L5.83148 12.75L5.65689 12.3455L5.83148 11.5463L6.04202 10.5032L6.21307 9.6741L6.3675 8.64413L6.45962 8.30196L6.45347 8.27916L6.37805 8.28881L5.6016 9.35474L4.42074 10.9506L3.4864 11.9507L3.26269 12.0393L2.87489 11.8384L2.91088 11.4796L3.12757 11.1603L4.42074 9.51534L5.20067 8.49588L5.70423 7.90717L5.70073 7.8221H5.67091L2.23626 10.0522L1.62475 10.1312L1.36155 9.88465L1.39404 9.48021L1.51861 9.34863L2.55118 8.63798L2.54768 8.64152L2.54851 8.64503Z" fill="#D77655"/>
+</svg>
+</div>
+      <div>
+        <p>Open in Claude <svg class="icon-xs" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1" viewBox="0 0 16 16"><path d="M15.87 9.16v3.01c0 2.1-1.71 3.8-3.8 3.8H3.8c-2.1 0-3.8-1.7-3.8-3.8V3.9C0 1.81 1.7.1 3.8.1h3.01c.39 0 .7.31.7.7s-.31.7-.7.7H3.8c-1.32 0-2.4 1.08-2.4 2.4v8.27c0 1.32 1.08 2.4 2.4 2.4h8.27c1.32 0 2.4-1.08 2.4-2.4V9.16c0-.39.31-.7.7-.7s.7.31.7.7zM15.66.29a.69.69 0 00-.59-.19h-4.46c-.39 0-.7.31-.7.7s.31.7.7.7h2.85L6.09 8.87a.706.706 0 00.5 1.2c.18 0 .36-.07.5-.21l7.39-7.39v3.02c0 .39.31.7.7.7s.7-.31.7-.7V.8c0-.18-.06-.37-.2-.5z"/></svg>
+</p>
+        <p class="description">Open in Claude to ask questions about this page</p>
+      </div>
+    </zf-menu-item>
+    <div class="md-menu-divider"></div>
+    <zf-menu-item class="md-menu-item" onclick="copyMarkdown('overview', this)"> 
+      <div class="md-menu-item-icon"><svg class="icon-md" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve" class="copyimage"><g><path d="M477.6 346c-13.8 0-25-11.2-25-25V71c0-6.4-5.2-11.6-11.6-11.6H191c-13.8 0-25-11.2-25-25s11.2-25 25-25h250c34 0 61.6 27.6 61.6 61.6v250c0 13.8-11.2 25-25 25z"/><path d="M331 492.6H81c-34 0-61.6-27.6-61.6-61.6V181c0-34 27.6-61.6 61.6-61.6h250c34 0 61.6 27.6 61.6 61.6v250c0 33.9-27.7 61.6-61.6 61.6zM81 169.4c-6.4 0-11.6 5.2-11.6 11.6v250c0 6.4 5.2 11.6 11.6 11.6h250c6.4 0 11.6-5.2 11.6-11.6V181c0-6.4-5.2-11.6-11.6-11.6H81z"/></g></svg>
+</div>
+      <div>
+        <p>Copy as Markdown</p>
+        <p class="description">Copy this page as markdown to use with AI assistants</p>
+      </div>
+    </zf-menu-item>
+    <zf-menu-item class="md-menu-item" onclick="viewMarkdown('overview')">
+      <div class="md-menu-item-icon"><svg class="icon-md" width="14" height="12" viewBox="0 0 14 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.5 0C12.8978 0 13.2792 0.158149 13.5605 0.439453C13.8419 0.720758 14 1.10218 14 1.5V10.5C14 10.8978 13.8419 11.2792 13.5605 11.5605C13.2792 11.8419 12.8978 12 12.5 12H1.5C1.10218 12 0.720758 11.8419 0.439453 11.5605C0.158149 11.2792 0 10.8978 0 10.5V1.5C0 1.10218 0.158148 0.720758 0.439453 0.439453C0.720758 0.158148 1.10218 0 1.5 0H12.5ZM1.5 1C1.36739 1 1.24025 1.05272 1.14648 1.14648C1.05272 1.24025 1 1.36739 1 1.5V10.5C1 10.6326 1.05272 10.7597 1.14648 10.8535C1.24025 10.9473 1.36739 11 1.5 11H12.5C12.6326 11 12.7597 10.9473 12.8535 10.8535C12.9473 10.7597 13 10.6326 13 10.5V1.5C13 1.36739 12.9473 1.24025 12.8535 1.14648C12.7597 1.05272 12.6326 1 12.5 1H1.5ZM6.14648 3.64648C6.28948 3.50349 6.50457 3.4607 6.69141 3.53809C6.87821 3.61549 7 3.79779 7 4V8C7 8.27614 6.77614 8.5 6.5 8.5C6.22386 8.5 6 8.27614 6 8V5.20703L4.85352 6.35352C4.65825 6.54878 4.34175 6.54878 4.14648 6.35352L3 5.20703V8C3 8.27614 2.77614 8.5 2.5 8.5C2.22386 8.5 2 8.27614 2 8V4C2 3.79779 2.12179 3.61549 2.30859 3.53809C2.49543 3.4607 2.71052 3.50349 2.85352 3.64648L4.5 5.29297L6.14648 3.64648ZM10.25 3C10.5261 3 10.75 3.22386 10.75 3.5V6.79297L11.6465 5.89648C11.8417 5.70122 12.1583 5.70122 12.3535 5.89648C12.5488 6.09175 12.5488 6.40825 12.3535 6.60352L10.6035 8.35352C10.4083 8.54878 10.0917 8.54878 9.89648 8.35352L8.14648 6.60352C7.95122 6.40825 7.95122 6.09175 8.14648 5.89648C8.34175 5.70122 8.65825 5.70122 8.85352 5.89648L9.75 6.79297V3.5C9.75 3.22386 9.97386 3 10.25 3Z" />
+</svg>
+</div>
+      <div>
+        <p>View as Markdown <svg class="icon-xs" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1" viewBox="0 0 16 16"><path d="M15.87 9.16v3.01c0 2.1-1.71 3.8-3.8 3.8H3.8c-2.1 0-3.8-1.7-3.8-3.8V3.9C0 1.81 1.7.1 3.8.1h3.01c.39 0 .7.31.7.7s-.31.7-.7.7H3.8c-1.32 0-2.4 1.08-2.4 2.4v8.27c0 1.32 1.08 2.4 2.4 2.4h8.27c1.32 0 2.4-1.08 2.4-2.4V9.16c0-.39.31-.7.7-.7s.7.31.7.7zM15.66.29a.69.69 0 00-.59-.19h-4.46c-.39 0-.7.31-.7.7s.31.7.7.7h2.85L6.09 8.87a.706.706 0 00.5 1.2c.18 0 .36-.07.5-.21l7.39-7.39v3.02c0 .39.31.7.7.7s.7-.31.7-.7V.8c0-.18-.06-.37-.2-.5z"/></svg>
+</p>
+        <p class="description">Open this page as markdown in a new tab</p>
+      </div>
+    </zf-menu-item>
+  </zf-menu-list>
+</zf-menu>
+
+</h1>
+      <p>Zoho Cliq's REST API is built on RESTful architecture principles, enabling seamless communication between your applications and the Zoho Cliq platform. Our API leverages standard HTTP protocols, making integration straightforward and intuitive for developers.</p>
+      <b>API Root Endpoint</b>
+      <ul>
+        <li>The Zoho Cliq API is based on REST principles. It enables you to perform read-and-write operations similar to those available with our web client.</li>
+        <li>The relative path prefix <code class="url">/v2/</code> indicates that we currently use version 2 of our API. This API adheres to HTTP standards, identifies Cliq users through OAuth, and responds to JSON objects.</li>
+        <li>Each resource URL serves as a unique identifier, and you can access the URL for each resource by navigating to the API Root Endpoint.</li>
+      </ul>
+       <div class="d-flex align-items-center p-2 download-openapi-container">
+  <svg class="icon-md download-icon-color" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 13 17"><path d="M7.2373.501v3.6074c0 .8833.7173 1.6002 1.6006 1.6006h3.5498V14.37a2.1334 2.1334 0 0 1-.625 1.5049 2.1334 2.1334 0 0 1-1.5049.625h-8.128a2.1352 2.1352 0 0 1-1.5058-.625A2.133 2.133 0 0 1 0 14.3701V2.6279A2.1317 2.1317 0 0 1 .624 1.124 2.134 2.134 0 0 1 2.13.5H7.208c.0098.0001.0195.0007.0293.001ZM6.2168 7.4707c-.255 0-.4627.2047-.4629.457v3.4141l-.9326-.9844-.337.3145-.3378.3125 1.7324 1.8281a.4662.4662 0 0 0 .6748 0l1.7324-1.8281a.4542.4542 0 0 0-.0214-.6465c-.186-.1724-.4778-.1641-.6524.0195l-.9336.9844v-3.414c-.0002-.2523-.207-.457-.4619-.4571Zm-1.3955 2.8867c-.1746-.1838-.4673-.1921-.6533-.0195a.4545.4545 0 0 0-.0215.6465l.6748-.627ZM8.1533.7676c.1193.0734.231.1612.331.2617l3.3741 3.374c.1172.1165.2158.2489.2959.3907H8.8379a.6853.6853 0 0 1-.6846-.6856V.7676Z"/></svg>
+  <div class="ms-2">Download Zoho Cliq OpenAPI Document</div>
+  <div class="download-dropdown">
+    <a href="/cliq/help/restapi/v2/openapi-all.zip" class="d-flex align-items-center download-dropdown-label" download>
+      <?xml version="1.0" encoding="UTF-8"?><svg class="icon-sm" id="Layer_2" fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 477.98 397.92"><g id="Layer_1-2"><g><path d="M337.87,183.82l-82.2,82.21c-4.43,4.42-10.42,6.9-16.68,6.9s-12.25-2.48-16.67-6.9l-82.2-82.21c-9.21-9.21-9.21-24.13,0-33.34,9.21-9.21,24.13-9.21,33.34,0l41.96,41.96V23.58c0-13.03,10.55-23.58,23.57-23.58s23.58,10.55,23.58,23.58V192.43l41.96-41.95c9.21-9.21,24.13-9.21,33.34,0,9.21,9.21,9.21,24.13,0,33.34Z"/><path d="M393.79,397.92H84.2C37.77,397.92,0,357.13,0,306.98v-90.17c0-13.02,10.56-23.58,23.58-23.58s23.58,10.56,23.58,23.58v90.17c0,24.14,16.62,43.79,37.04,43.79H393.79c20.42,0,37.04-19.64,37.04-43.79v-91.27c0-13.02,10.56-23.58,23.58-23.58s23.58,10.56,23.58,23.58v91.27c0,50.14-37.77,90.94-84.2,90.94Z"/></g></g></svg>
+      <span class="ms-2">Download</span>
+    </a>
+  </div>
+</div>
+    </div>
+    <div class="flex-wrapper-right pt-70 mt-55">
+      <div class="request-topbar">
+        <p class="intro">API Root Endpoint</p>
+        <div class="tooltiptext">
+          <span role="tooltip" class="tooltip tooltipcopytext">
+            <span class="copytext">Click to copy </span>
+            <div class="arrow" data-popper-arrow></div>
+          </span>
+          <button onclick="copyToClipboard('intro',this)"  class="copybutton">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve" class="copyimage"><g><path d="M477.6 346c-13.8 0-25-11.2-25-25V71c0-6.4-5.2-11.6-11.6-11.6H191c-13.8 0-25-11.2-25-25s11.2-25 25-25h250c34 0 61.6 27.6 61.6 61.6v250c0 13.8-11.2 25-25 25z"/><path d="M331 492.6H81c-34 0-61.6-27.6-61.6-61.6V181c0-34 27.6-61.6 61.6-61.6h250c34 0 61.6 27.6 61.6 61.6v250c0 33.9-27.7 61.6-61.6 61.6zM81 169.4c-6.4 0-11.6 5.2-11.6 11.6v250c0 6.4 5.2 11.6 11.6 11.6h250c6.4 0 11.6-5.2 11.6-11.6V181c0-6.4-5.2-11.6-11.6-11.6H81z"/></g></svg>
+
+          </button>
+        </div>
+      </div>
+      <div class="intro-content" id="intro">
+        <code>
+https://cliq.zoho.com/api/v2
+        </code>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="divider"></div>
+<div class="wrapper">
+  <div class="flex-wrapper ">
+    <div class="flex-wrapper-left">
+      <h1 class="pt-70 scroll-observer" id="networks">Authentication</h1>
+      <p>Zoho Cliq API uses the OAuth 2.0 protocol for authentication. <b>OAuth 2.0</b> is an industry-standard protocol specification that enables third-party applications (also known as clients) to gain delegated access to protected resources in Zoho Cliq via an API.</p>
+      <b>What is OAuth 2.0?</b>
+      <p>
+        OAuth 2.0 is an industry-standard protocol that allows you to grant a third-party website or application (i.e., a client) delegated access to Zoho Cliq's protected resources via Zoho Cliq APIs. It is a way to authenticate and authorise API requests made to Zoho Cliq.
+      </p>
+      <b>Advantages of OAuth 2.0</b>
+      <ul>
+        <li>Clients are not required to support password authentication or store user credentials, as authentication and authorisation are handled by exchanging OAuth tokens.</li>
+        <li>Clients gain delegated access, i.e., access only to resources authorised by the user.</li>
+        <li>Users can revoke a third-party application's delegated access at any time.</li>
+        <li>OAuth access tokens expire after a set time. If the client faces a security breach, user data will be compromised only as long as the access token remains valid.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="divider"></div>
+<div class="wrapper">
+  <div class="flex-wrapper">
+    <div class="flex-wrapper-left">
+      <h1 class="pt-70 scroll-observer" id="networks">Networks</h1>
+      <p>Cliq network is a dedicated space for collaborating with external business stakeholders such as partners, vendors, agencies, consultants, volunteers, and more. It equips you with an extensive set of configurable permissions to facilitate controlled, secure, and full-fledged external collaboration.</p>
+      <p>In the case of networks, the API Root endpoint differs. All the network endpoints should have the prefix as <code>/network/{NETWORK_UNIQUE_NAME}</code> or <code>/network/{NETWORK_ID}</code></p>
+      <p>For example, the API Root endpoints to call information from a Cliq network named 'Zylker Clients' would be:</p>
+      <p><code class="url">https://cliq.zoho.com/network/zylkerclients</code></p>
+      <p><code>zylkerclients</code> is the unique name of the network.</p>
+    </div>
+    <div class="flex-wrapper-right pt-70 mt-55">
+      <div class="request-topbar">
+        <p class="intro">API Root Endpoint for Networks</p>
+        <div class="tooltiptext">
+          <span role="tooltip" class="tooltip tooltipcopytext">
+            <span class="copytext">Click to copy </span>
+            <div class="arrow" data-popper-arrow></div>
+          </span>
+          <button onclick="copyToClipboard('networks-endpoint',this)" class="copybutton">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" xml:space="preserve" class="copyimage"><g><path d="M477.6 346c-13.8 0-25-11.2-25-25V71c0-6.4-5.2-11.6-11.6-11.6H191c-13.8 0-25-11.2-25-25s11.2-25 25-25h250c34 0 61.6 27.6 61.6 61.6v250c0 13.8-11.2 25-25 25z"/><path d="M331 492.6H81c-34 0-61.6-27.6-61.6-61.6V181c0-34 27.6-61.6 61.6-61.6h250c34 0 61.6 27.6 61.6 61.6v250c0 33.9-27.7 61.6-61.6 61.6zM81 169.4c-6.4 0-11.6 5.2-11.6 11.6v250c0 6.4 5.2 11.6 11.6 11.6h250c6.4 0 11.6-5.2 11.6-11.6V181c0-6.4-5.2-11.6-11.6-11.6H81z"/></g></svg>
+
+          </button>
+        </div>
+      </div>
+      <div class="intro-content" id="networks-endpoint">
+        <code>
+https://cliq.zoho.com/network/<span class="token punctuation">{</span>NETWORK_UNIQUE_NAME<span class="token punctuation">}</span>
+https://cliq.zoho.com/network/<span class="token punctuation">{</span>NETWORK_ID<span class="token punctuation">}</span>
+        </code>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="divider"></div>
+<div class="wrapper">
+  <div class="flex-wrapper">
+    <div class="flex-wrapper-left">
+      <h1 class="pt-70 scroll-observer" id="multiple-data-centers">Multiple Data Centers</h1>
+      <p>Zoho Cliq is hosted at multiple data centers, and therefore available on different domains.</p>
+      <p>There are 9 different domains for Zoho Cliq's APIs, so you can use the one that is applicable to you.</p>
+      <div style="margin: 20px 0; overflow-x: auto;">
+        <table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 100%;">
+          <thead>
+            <tr style="background: #f5f5f5;">
+              <th>Data Center</th>
+              <th>Domain</th>
+              <th>Base API URI</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>United States</td>
+              <td>.com</td>
+              <td><code class="url">https://cliq.zoho.com/</code></td>
+            </tr>
+            <tr>
+              <td>Europe</td>
+              <td>.eu</td>
+              <td><code class="url">https://cliq.zoho.eu/</code></td>
+            </tr>
+            <tr>
+              <td>India</td>
+              <td>.in</td>
+              <td><code class="url">https://cliq.zoho.in/</code></td>
+            </tr>
+            <tr>
+              <td>Australia</td>
+              <td>.au</td>
+              <td><code class="url">https://cliq.zoho.com.au/</code></td>
+            </tr>
+            <tr>
+              <td>China</td>
+              <td>.cn</td>
+              <td><code class="url">https://cliq.zoho.com.cn/</code></td>
+            </tr>
+            <tr>
+              <td>Japan</td>
+              <td>.jp</td>
+              <td><code class="url">https://cliq.zoho.jp/</code></td>
+            </tr>
+            <tr>
+              <td>Saudi Arabia</td>
+              <td>.sa</td>
+              <td><code class="url">https://cliq.zoho.sa/</code></td>
+            </tr>
+            <tr>
+              <td>United Kingdom</td>
+              <td>.uk</td>
+              <td><code class="url">https://cliq.zoho.uk/</code></td>
+            </tr>
+            <tr>
+              <td>Canada</td>
+              <td>.zohocloud.ca</td>
+              <td><code class="url">https://cliq.zohocloud.ca/</code></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The APIs on this page are for organizations hosted on the <code>.com</code> domain. If your organization is on a different domain, replace ".com" with the appropriate domain for the API endpoints on this page before using them.</p>
+      <div style="display: block; padding: 16px 20px; margin: 20px 0; background: #fffbea; border-left: 4px solid #facc15; border-radius: 6px; font-family: Arial, sans-serif; font-size: 14px; color: #444;">
+        <strong>Note:</strong> You can find out which domain you're accessing Zoho Cliq by checking the URL while accessing Zoho Cliq.
+      </div>
+    </div>
+  </div>
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="/cliq/help/restapi/v2/js/vendor.js"></script>
+  <script src="/cliq/help/restapi/v2/js/app.js"></script>
+  <script type="module" src="https://static.zohocdn.com/zfwebcomponents/zf-webcomponents/v1.0.0/zf-webcomponents/zf-webcomponents.esm.js"></script>
+  <script nomodule src="https://static.zohocdn.com/zfwebcomponents/zf-webcomponents/v1.0.0/zf-webcomponents/zf-webcomponents.js"></script>
+
+
+  <template role="none" id="search-result-template">
+    <a target="_self" onclick="goToSearchResult(this)">
+      <div class="result-link" onmousemove="showPropDescription(this)">
+        <div class="result-link-padding">
+          <div class="result-first-line">
+            <span class="result-prop-name"></span>
+            <span class="result-prop-title"></span>
+          </div>
+          <div class="result-second-line">
+            <span class="result-prop-description">${resultObj.description}</span>
+          </div>
+        </div>
+      </div>
+    </a>
+  </template>
+</body>
+
+</html>

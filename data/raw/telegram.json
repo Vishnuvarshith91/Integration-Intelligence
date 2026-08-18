@@ -1,0 +1,84 @@
+{
+  "app_id": "telegram",
+  "app_name": "Telegram",
+  "category": "Communications and Messaging",
+  "description": "Evidence-driven research record for Telegram",
+  "website": "https://telegram.org",
+  "hint_url": "https://developers.telegram.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.telegram.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.telegram.com",
+      "excerpt": "Worcester Telegram : Local News, Politics & Sports in Worcester, MA Fox that bit 2 people in Worcester neighborhood tests positive for rabies Feds: ICE arrests man with murder conviction at Westboroug",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:34:57.891818",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.telegram.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.telegram.com",
+      "excerpt": "Telegram provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:34:57.891818",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.telegram.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.telegram.com",
+      "excerpt": "Telegram exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:34:57.891818",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/chigwell/telegram-mcp",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: chigwell/telegram-mcp (1472 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:34:57.891818",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.telegram.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.telegram.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:34:57.891818",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 57.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:34:57.892355",
+  "research_run_id": "default-run"
+}

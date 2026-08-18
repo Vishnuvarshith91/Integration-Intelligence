@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20260818_075415_40b1b3",
+  "mode": "LIVE",
+  "start_time": "2026-08-18T07:54:15.389108+00:00",
+  "end_time": "2026-08-18T07:55:42.645474+00:00",
+  "provider": "openrouter",
+  "model": "openrouter/free",
+  "app_count": 1,
+  "apps": [
+    "hubspot"
+  ],
+  "sources_discovered": 8,
+  "sources_fetched": 8,
+  "evidence_count": 5,
+  "llm_calls": 14,
+  "verification_checks": 5,
+  "verdict": "machine_verified",
+  "confidence": 0.97,
+  "failures": 0,
+  "human_review_count": 0
+}

@@ -1,0 +1,84 @@
+{
+  "app_id": "xero",
+  "app_name": "Xero",
+  "category": "Finance and Fintech",
+  "description": "Evidence-driven research record for Xero",
+  "website": "https://www.xero.com",
+  "hint_url": "https://developers.xero.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.xero.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.xero.com",
+      "excerpt": "",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:38:42.353554",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.xero.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.xero.com",
+      "excerpt": "Xero provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:38:42.353554",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.xero.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.xero.com",
+      "excerpt": "Xero exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:38:42.354566",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/XeroAPI/xero-mcp-server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: XeroAPI/xero-mcp-server (349 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:38:42.354566",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.xero.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.xero.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:38:42.354566",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 57.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:38:42.354566",
+  "research_run_id": "default-run"
+}

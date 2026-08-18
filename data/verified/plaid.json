@@ -1,0 +1,84 @@
+{
+  "app_id": "plaid",
+  "app_name": "Plaid",
+  "category": "Finance and Fintech",
+  "description": "Evidence-driven research record for Plaid",
+  "website": "https://plaid.com",
+  "hint_url": "https://developers.plaid.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.plaid.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.plaid.com",
+      "excerpt": "",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:38:03.261573",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.plaid.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.plaid.com",
+      "excerpt": "Plaid provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:38:03.261573",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.plaid.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.plaid.com",
+      "excerpt": "Plaid exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:38:03.261573",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/304techmaven/plaid-mcp-server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: 304techmaven/plaid-mcp-server (10 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:38:03.261573",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.plaid.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.plaid.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:38:03.262619",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 57.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:38:03.262619",
+  "research_run_id": "default-run"
+}

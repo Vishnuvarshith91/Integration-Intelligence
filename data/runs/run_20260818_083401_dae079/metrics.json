@@ -1,0 +1,75 @@
+{
+  "confidence_components": {
+    "source_authority": 1.0,
+    "evidence_completeness": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 0.5,
+    "verification": 1.0
+  },
+  "external_calls_made": [
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20developer%20documentation",
+      "status_code": 202,
+      "duration_ms": 599,
+      "timestamp": "2026-08-18T08:34:02.270198+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20authentication%20documentation",
+      "status_code": 202,
+      "duration_ms": 191,
+      "timestamp": "2026-08-18T08:34:02.464052+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20API%20documentation",
+      "status_code": 202,
+      "duration_ms": 290,
+      "timestamp": "2026-08-18T08:34:02.759427+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20developer%20pricing%20access%20requirements",
+      "status_code": 202,
+      "duration_ms": 339,
+      "timestamp": "2026-08-18T08:34:03.103405+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20MCP%20server%20documentation%20repository",
+      "status_code": 202,
+      "duration_ms": 261,
+      "timestamp": "2026-08-18T08:34:03.371368+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/?q=HubSpot%20official%20GitHub%20repository",
+      "status_code": 202,
+      "duration_ms": 199,
+      "timestamp": "2026-08-18T08:34:03.570765+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1318,
+      "content_hash": "642e788f597d2761ba3bf032d90c2b6a0d911f702e99b67b8082112796d9ad52",
+      "timestamp": "2026-08-18T08:34:03.577702+00:00",
+      "duration_ms": 2375
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://www.hubspot.com",
+      "canonical_url": "https://www.hubspot.com",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 5116,
+      "content_hash": "4c1cf3ab18d7104394e8d028789d15d41d06e770b770fcbc8c99ecac23bb6970",
+      "timestamp": "2026-08-18T08:34:05.953025+00:00",
+      "duration_ms": 1926
+    }
+  ]
+}

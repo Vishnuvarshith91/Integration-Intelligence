@@ -1,0 +1,84 @@
+{
+  "app_id": "sentry",
+  "app_name": "Sentry",
+  "category": "Developer, Infra and Data platforms",
+  "description": "Evidence-driven research record for Sentry",
+  "website": "https://sentry.io",
+  "hint_url": "https://developers.sentry.com/docs/api/overview",
+  "auth_methods": [
+    "unknown"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "official",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "unknown",
+      "url": "https://developers.sentry.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.sentry.com",
+      "excerpt": "",
+      "supports": "Documentation confirms authentication via unknown.",
+      "retrieved_at": "2026-08-18T04:37:21.068088",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.sentry.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.sentry.com",
+      "excerpt": "Sentry provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:37:21.068088",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.sentry.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.sentry.com",
+      "excerpt": "Sentry exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:37:21.068088",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "official",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "github.com",
+      "excerpt": "Official Model Context Protocol server discovered in modelcontextprotocol/servers repository for Sentry.",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:37:21.068088",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.sentry.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.sentry.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:37:21.068088",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.92,
+  "readiness_score": 60.0,
+  "verification_status": "machine_verified",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:37:21.068088",
+  "research_run_id": "default-run"
+}

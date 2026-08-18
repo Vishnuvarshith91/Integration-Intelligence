@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+<script>
+window.dataLayer = window.dataLayer || [];
+dataLayer.push({"rcms_cd1":"topics","rcms_cd2":0,"rcms_cd3":"top","rcms_cd4":3});
+</script>
+
+
+<!-- Google Tag Manager -->
+<script>
+
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MTNQJWH');
+
+</script>
+<!-- End Google Tag Manager -->
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>決済代行サービス・EC決済ならペイジェント</title>
+    <meta name="description" content="決済代行サービスなら導入実績約13,000社、三菱UFJニコス×NTTデータのペイジェント。ネットショップに必須のクレジットカード決済、コンビニ決済、キャリア決済、QRコード・バーコード決済、国際決済等が一括導入できます。">
+
+    <!-- OGP -->
+    <meta property="og:title" content="決済代行サービス・EC決済ならペイジェント">
+    <meta property="og:description" content="決済代行サービスなら導入実績約13,000社、三菱UFJニコス×NTTデータのペイジェント。ネットショップに必須のクレジットカード決済、コンビニ決済、キャリア決済、QRコード・バーコード決済、国際決済等が一括導入できます。">
+    <meta property="og:image" content="https://www.paygent.co.jp/files/user/opg.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="株式会社ペイジェント">
+    <meta property="og:url" content="https://www.paygent.co.jp/">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="決済代行サービス・EC決済ならペイジェント">
+    <meta property="twitter:description" content="決済代行サービスなら導入実績約13,000社、三菱UFJニコス×NTTデータのペイジェント。ネットショップに必須のクレジットカード決済、コンビニ決済、キャリア決済、QRコード・バーコード決済、国際決済等が一括導入できます。">
+    <meta property="twitter:image" content="https://www.paygent.co.jp/files/user/opg.png">
+    <!-- / OGP -->
+
+    <meta name="robots" content="index,follow">
+    <meta name="robots" content="NOODP">
+    <meta name="robots" content="NOYDIR">
+    <meta name="author" content="">
+
+    <link rel="shortcut icon" href="/files/user/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="/files/user/apple-touch-icon.png">
+    <link rel="icon" sizes="192x192" href="/files/user/android-touch-icon.png" type="image/png">
+
+    <link rel="home" href="/" title="ペイジェント" >
+    <link rel="index" href="/sitemap/" title="ペイジェント サイトマップ" >
+    <link rel="canonical" href="https://www.paygent.co.jp/">
+    <link rel="alternate" media="handheld" href="https://www.paygent.co.jp/" >
+    <link rel="alternate" type="application/rss+xml" title="ペイジェント" href="https://www.paygent.co.jp/RSS.rdf">
+    
+    <!-- CSS -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;family=Viga&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link href="/files/user/css/style.css?v=2021020901" rel="stylesheet">
+    <link href="/files/css/front/user/request_bottun.css" rel="stylesheet">
+      <!-- 追加CSS 導入事例 -->
+      <link href="/files/user/css/result2025/result2025_top.css" rel="stylesheet" />
+      <!-- / 追加CSS 導入事例 -->
+    <!-- / CSS -->
+    <!-- JS-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/picturefill/3.0.3/picturefill.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="/files/user/js/script.js?v=2021020901"></script>
+      <!-- 追加JS 導入事例 -->
+      <script src="/files/user/js/result2025/result2025_top.js"></script>
+      <!-- / 追加JS 導入事例 -->
+      <!-- 追加JS メガメニュー -->
+      <script src="/files/user/js/megamenu.js"></script>
+      <!-- / 追加JS メガメニュー -->
+    <!-- / JS-->
+
+  <style type="text/css" ><!--
+a .cs_link {
+color: #14a83b;
+}
+--></style>
+<style type="text/css" ><!--
+.p-service--top .p-service__heading--lv3 {
+    background: none;
+    text-align: center;
+}
+@media screen and (max-width: 767px){
+    .p-service--top .p-service__heading--lv3 {
+        padding-left: 20px;
+    }
+}
+@media screen and (min-width: 768px){
+    .p-service--top .p-service__item {
+        width: 264px;
+        margin-right: 27px;
+        margin-bottom: 80px;
+        margin-left: 27px;
+        border-radius: 10px;
+    }
+    .p-service--top .p-service__heading--lv3 {
+        padding-left: 24px;
+        padding-bottom: 10px;
+    }
+}
+
+--></style>
+
+</head>
+<body id="page_top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MTNQJWH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="l-container--wrap is-top">
+<header class="p-header js-header">
+        <div class="p-header__inner">
+          <h1 class="p-header__logo"><span><img src="/files/user/images/logo_paygent01_01.svg" width="207" height="48" alt="決済代行サービス・EC決済ならペイジェント"></span></h1>
+          <div class="p-header__contactBtn"><a href="https://www.paygent.co.jp/contact/">お問い合わせ</a></div>
+          <div class="p-header__navBtn js-header__navBtn">
+            <span class="p-header__navBtn__icon"></span>
+          </div><!-- /p-header__navBtn -->
+          <nav class="p-header__nav js-header__nav">
+            <ul class="p-header__navMenu">
+              <li class="p-header__navMenu__item p-header__navMenu__item--has-sub is-type1">
+                <span>
+                  <a href="https://www.paygent.co.jp/payment_service/">
+                    ペイジェントの<br class="u-hidden-sp" />特徴
+                  </a>
+                  <i class="p-header__navMenu__item-toggle u-hidden-pc js-accordion-btn-sp"></i>
+                </span>
+                <!--submenu-->
+                <ul class="p-header-sub js-accordion-contents-sp">
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/payment_service/#sec1">
+                      ① 豊富な決済手段
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/payment_service/#sec2">
+                      ② 導入しやすいシステムと多様な利用方法
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/payment_service/#sec3">
+                      ③ 締日から最短で5営業日で入金
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/payment_service/#sec4">
+                      ④ 効率的・安全な売上・情報管理
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/payment_service/#sec5">
+                      ⑤ 優れた技術力と安定した経営基盤
+                    </a>
+                  </li>
+                </ul>
+                <!--/submenu-->
+              </li>
+              <li class="p-header__navMenu__item p-header__navMenu__item--has-sub is-type2">
+                <span>
+                  <a href="https://www.paygent.co.jp/service/">
+                    対応<br class="u-hidden-sp" />決済サービス
+                  </a>
+                  <i class="p-header__navMenu__item-toggle u-hidden-pc js-accordion-btn-sp"></i>
+                </span>
+                <!--submenu-->
+                <ul class="p-header-sub js-accordion-contents-sp">
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/credit_card/">
+                      クレジットカード決済
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/cvs/">
+                      コンビニ決済
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/paypay/">
+                      PayPay
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/dbarai/">
+                      d払い（オンライン決済）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/aupay/">
+                      au PAY（ネット支払い）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/rakutenpay/">
+                      楽天ペイ(オンライン決済)
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/amazonpay/">
+                      Amazon Pay
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/atm_pay-easy/">
+                      ATM決済（ペイジー）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a
+                      href="https://www.paygent.co.jp/service/internet_banking/"
+                    >
+                      銀行ネット決済
+                      <br class="u-hidden-sp" />
+                      （ネットバンキング）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/widenet/">
+                      口座振替（ワイドネット）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/paidy/">
+                      Paidy（後払い決済）
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/service/np-atobarai/">
+                      NP後払い
+                    </a>
+                  </li>
+                </ul>
+                <!--/submenu-->
+              </li>
+              <li class="p-header__navMenu__item p-header__navMenu__item--has-sub is-type3">
+                <span>
+                  <a href="https://www.paygent.co.jp/safety/">
+                    安全性・<br class="u-hidden-sp" />サポート
+                  </a>
+                  <i class="p-header__navMenu__item-toggle u-hidden-pc js-accordion-btn-sp"></i>
+                </span>
+                <!--submenu-->
+                <ul class="p-header-sub js-accordion-contents-sp">
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/safety/card_nonholding/">
+                      カード情報の非保持化
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/safety/security/">
+                      業界グローバル基準のセキュリティ管理
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/safety/support/">
+                      迅速・きめ細やかなサポート体制
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a
+                      href="https://www.paygent.co.jp/safety/support/to_member/"
+                    >
+                      ご契約済の加盟店様へのサポート
+                    </a>
+                  </li>
+                </ul>
+                <!--/submenu-->
+              </li>
+              <li class="p-header__navMenu__item p-header__navMenu__item--has-sub is-type4">
+                <span>
+                  <a href="https://www.paygent.co.jp/result/">導入事例</a>
+                  <i class="p-header__navMenu__item-toggle u-hidden-pc js-accordion-btn-sp"></i>
+                </span>
+                <!--submenu-->
+                <ul class="p-header-sub js-accordion-contents-sp">
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/result/#settlement">
+                      決済代行
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://www.paygent.co.jp/result/#payment">
+                      支払い代行
+                    </a>
+                  </li>
+                </ul>
+                <!--/submenu-->
+              </li>
+              <li class="p-header__navMenu__item p-header__navMenu__item--has-sub is-type5">
+                <span>
+                  <a class="u-tUpper" href="https://lp.paygent.co.jp/adaptis/">
+                    Adaptis
+                  </a>
+                  <i class="p-header__navMenu__item-toggle u-hidden-pc js-accordion-btn-sp"></i>
+                </span>
+                <!--submenu-->
+                <ul class="p-header-sub js-accordion-contents-sp">
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/in-store">
+                      <span class="u-tUpper">Adaptis</span>
+                      In-Store | 店舗決済
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/e-commerce">
+                      <span class="u-tUpper">Adaptis</span>
+                      e-Commerce | オンライン決済
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/financing">
+                      <span class="u-tUpper">Adaptis</span>
+                      Financing | キャッシュフロー改善
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/enterprise">
+                      <span class="u-tUpper">Adaptis</span>
+                      Enterprise | BtoB決済
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/bill-payment">
+                      <span class="u-tUpper">Adaptis</span>
+                      Bill Payment | 収納代行
+                    </a>
+                  </li>
+                  <li class="p-header-sub__list">
+                    <a href="https://lp.paygent.co.jp/adaptis/vas">
+                      <span class="u-tUpper">Adaptis</span>
+                      VAS（Value-Added Services）| 付加価値サービス
+                    </a>
+                  </li>
+                </ul>
+                <!--/submenu-->
+              </li>
+              <li class="p-header__navMenu__item is-contact">
+                <a href="https://www.paygent.co.jp/contact/">
+                  <span>お問い合わせ</span>
+                </a>
+              </li>
+            </ul><!-- /p-header__navMenu -->
+            <div class="p-header__search">
+              <form action="https://cse.google.com/cse">
+                <div class="p-header__search__searchBox">
+                  <input type="hidden" name="cx" value="0cfea7a0694ae40be">
+                  <input type="hidden" name="ie" value="UTF-8">
+                  <input type="search" name="q" placeholder="Googleカスタム検索" autocomplete="off">
+                  <input type="submit" value="検索">
+                </div>
+              </form>
+            </div><!-- /p-header__search -->
+            <ul class="p-header__navUtility">
+              <li class="p-header__navUtility__item u-hidden-pc"><a href="https://www.paygent.co.jp/news/">ニュース</a></li>
+              <li class="p-header__navUtility__item"><a  href="https://www.paygent.co.jp/lp/option_service.html"><span style="color: #14a83b;">ご契約済の加盟店様へ</span></a></li>
+              <li class="p-header__navUtility__item"><a href="https://www.paygent.co.jp/company/">会社概要</a></li>
+              <li class="p-header__navUtility__item"><a href="https://www.paygent.co.jp/recruit/">採用情報</a></li>
+              <li class="p-header__navUtility__item u-hidden-pc"><a href="https://www.paygent.co.jp/sitemap/">サイトマップ</a></li>
+            </ul><!-- /p-header__navUtility -->
+          </nav><!-- /p-header__nav -->
+        </div>
+      </header><!-- /p-header -->
+
+
+
+      <article class="l-main">
+<div class="request_bottun">
+<p><a rel="noopener" class="btn" href="https://www.paygent.co.jp/contact/detail/id_65.html" target="_blank"><strong>資料請求</strong></a></p>
+</div>
+
+
+
+
+        <section class="p-topKv js-effect c-effect01">
+          <div class="p-topKv__slide js-topKv__slide">
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://lp.paygent.co.jp/adaptis">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/885_ext_01_0.png">
+                  <source media="(max-width:767px)" srcset="/files/topics/885_ext_02_0.png">                  <img src="/files/topics/885_ext_01_0.png" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://www.paygent.co.jp/service/security_assessment_Service/">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/899_ext_01_0.png">
+                  <source media="(max-width:767px)" srcset="/files/topics/899_ext_02_0.png">                  <img src="/files/topics/899_ext_01_0.png" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://www.paygent.co.jp/service/O-PLUX">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/896_ext_01_0.png">
+                  <source media="(max-width:767px)" srcset="/files/topics/896_ext_02_0.png">                  <img src="/files/topics/896_ext_01_0.png" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://www.paygent.co.jp/service/">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/393_ext_01_0.jpg">
+                  <source media="(max-width:767px)" srcset="/files/topics/393_ext_02_0.jpg">                  <img src="/files/topics/393_ext_01_0.jpg" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a rel="noopener" href="https://www.paygent.co.jp/contact/detail/id_65.html" target="_blank">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/435_ext_01_0.jpg">
+                  <source media="(max-width:767px)" srcset="/files/topics/435_ext_02_0.jpg">                  <img src="/files/topics/435_ext_01_0.jpg" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a rel="noopener" href="https://www.paygent.co.jp/lp/payment_btob.html" target="_blank">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/641_ext_01_0.jpg">
+                  <source media="(max-width:767px)" srcset="/files/topics/641_ext_02_0.jpg">                  <img src="/files/topics/641_ext_01_0.jpg" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://www.paygent.co.jp/payment_service/">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/392_ext_01_0.jpg">
+                  <source media="(max-width:767px)" srcset="/files/topics/392_ext_02_0.jpg">                  <img src="/files/topics/392_ext_01_0.jpg" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                        <div class="p-topKv__slide__item">
+                                                                                                  <a href="https://lp.paygent.co.jp/payout">
+                              <picture>
+                  <source media="(min-width:768px)" srcset="/files/topics/394_ext_01_0.jpg">
+                  <source media="(max-width:767px)" srcset="/files/topics/394_ext_02_0.jpg">                  <img src="/files/topics/394_ext_01_0.jpg" width="100%" alt="">
+                </picture>
+                            </a>
+                          </div><!-- /p-topKv__slide__item -->
+                      </div><!-- /p-topKv__slide -->
+        </section><!-- /p-topKv -->
+
+<!-- logoslider -->
+        <section class="p-topSec01 js-effect c-effect01">
+          <div class="p-topSec01__inner">
+            <h2 class="p-topSec01__title"><a href="https://www.paygent.co.jp/service/">対応決済サービス一覧</a></h2>
+            <div class="p-topSec01__slider js-topSec01__slider">
+              <div class="p-topSec01__slide-track js-topSec01__slide-track">
+                <ul class="p-topSec01__list">
+                  <li><img src="/files/user/images/logo_service01_01.png" width="40" alt="VISA"></li>
+                  <li><img src="/files/user/images/logo_service01_02.png" width="30" alt="mastercard"></li>
+                  <li><img src="/files/user/images/logo_service01_03.png" width="30" alt="JCB"></li>
+                  <li><img src="/files/user/images/logo_service01_04.png" width="25" alt="diners"></li>
+                  <li><img src="/files/user/images/logo_service01_05.png" width="36" alt="AMEX"></li>
+                  <li><img src="/files/user/images/logo_service01_06.png" width="42" alt="discover"></li>
+                  <li><img src="/files/user/images/logo_service01_07.png" width="88" alt="Soft Bank"></li>
+                  <li><img src="/files/user/images/logo_service01_08.png" width="76" alt="docomo"></li>
+                  <li><img src="/files/user/images/logo_service01_09.png" width="36" alt="au"></li>
+                  <li><img src="/files/user/images/logo_service01_10.png" width="54" alt="Alipay"></li>
+                  <li><img src="/files/user/images/logo_service01_11.png" width="32" alt="中国銀聯"></li>
+                  <li><img src="/files/user/images/logo_service01_12.png" width="27" alt="セブン‐イレブン"></li>
+                  <li><img src="/files/user/images/logo_service01_13.png" width="49" alt="ローソン"></li>
+                  <li><img src="/files/user/images/logo_service01_14.png" width="50" alt="ファミリーマート"></li>
+                  <li><img src="/files/user/images/logo_service01_15.png" width="28" alt="ミニストップ"></li>
+                  <li><img src="/files/user/images/logo_service01_16.png" width="54" alt="セイコーマート"></li>
+                  <li><img src="/files/user/images/logo_service01_17.png" width="76" alt="ゆうちょ銀行"></li>
+                </ul>
+              </div><!-- /p-topSec01__slide-track -->
+            </div><!-- /p-topSec01__slider-track -->
+          </div><!-- /p-topSec01__inner -->
+        </section><!-- /p-topSec01 -->
+        <section class="p-topSec01 js-effect c-effect01">
+          <div class="p-topSec01__inner">
+            <h2 class="p-topSec01__title"><a href="https://www.paygent.co.jp/safety/support/to_shop_owner/">ECパッケージ対応済一覧</a></h2>
+            <div class="p-topSec01__slider js-topSec01__slider02">
+              <div class="p-topSec01__slide-track js-topSec01__slide-track02">
+                <ul class="p-topSec01__list">
+                 <li><img src="/files/user/logo_shopline.jpg" width="80" alt="SHOPLINE"></li>
+                  <li><img src="/files/user/shopify_logo_black.png" width="80" alt="Shopify"></li>
+                  <li><img src="/files/user/images/logo_service02_11.png" width="80" alt="e-shopsカートS"></li>
+                  <li><img src="/files/user/eforcelogo.png" width="80" alt="ecforce"></li>
+                  <li><img src="/files/user/images/logo_service02_02.png" width="60" alt="リピスト"></li>
+                  <li><img src="/files/user/Unified_repeat.jpg.png" width="60" alt="W2  Unified、W2 Repeat"></li>
+                  <li><img src="/files/user/images/logo_service02_06.png" width="80" alt="ebisumart"></li>
+                  <li><img src="/files/user/images/logo_service02_01.png" width="80" alt="EC-CUBE"></li>
+                  <li><img src="/files/user/comemerececloudlogo.png" width="80" alt="Salesforce Commerce Cloud"></li>
+                  <li><img src="/files/user/images/logo_service02_05.png" width="80" alt="WelCart"></li>
+                  <li><img src="/files/user/images/logo_service02_04.png" width="90" alt="WooCommerce"></li>
+                                  </ul>
+              </div><!-- /p-topSec01__slide-track -->
+            </div><!-- /p-topSec01__slider-track -->
+          </div><!-- /p-topSec01__inner -->
+        </section><!-- /p-topSec01 -->
+        <!-- logoslider -->
+
+
+
+
+
+<div class="l-container--contents p-service p-service--top u-mt-60">
+<section class="p-service__inner">
+<div class="l-container--middle">
+<h2 class="p-service__heading--lv2">ペイジェントで対応しているサービス</h2>
+
+<div class="p-service__item-wrap">
+<div class="p-service__item" id="service-01"><a href="https://www.paygent.co.jp/service/credit_card/">クレジットカード決済</a>
+
+<div class="p-service__item__img"><img alt="クレジットカード決済" src="/files/user/images/img_service01_card.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">クレジットカード決済</h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-03"><a href="https://www.paygent.co.jp/service/internet_banking/">銀行ネット決済（ネットバンキング）</a>
+
+<div class="p-service__item__img"><img alt="銀行ネット決済（ネットバンキング）" src="/files/user/images/img_service01_04.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">銀行ネット決済<br>
+<span style="font-size:70%;">（ネットバンキング）</span></h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-07"><a href="https://www.paygent.co.jp/service/smartphone_carrier/">スマートフォンキャリア決済</a>
+
+<div class="p-service__item__img"><img alt="スマートフォンキャリア決済" src="/files/user/images/img_service01_05.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">キャリア決済</h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-08"><a href="https://www.paygent.co.jp/service/virtual/">銀行振込（仮想口座方式）</a>
+
+<div class="p-service__item__img"><img alt="銀行振込（仮想口座方式）" src="/files/user/images/img_service01_06.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">銀行振込<br>
+<span style="font-size:70%;">（仮想口座方式）</span></h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-06"><a href="https://www.paygent.co.jp/service/widenet/">口座振替</a>
+
+<div class="p-service__item__img"><img alt="口座振替" src="/files/user/images/img_service01_07.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">口座振替</h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-02"><a href="https://www.paygent.co.jp/service/cvs/">コンビニ決済</a>
+
+<div class="p-service__item__img"><img alt="コンビニ決済" src="/files/user/images/img_service01_02.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">コンビニ決済<br>
+<span style="font-size:70%;">(番号・払込票)</span></h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-14"><a href="https://www.paygent.co.jp/service/paypay/">PayPay（ペイペイ）</a>
+
+<div class="p-service__item__img"><img alt="PayPay（ペイペイ）" src="/files/user/images/img_service01_24.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">PayPay</h3>
+</div>
+</div>
+
+<div class="p-service__item" id="service-16"><a href="https://www.paygent.co.jp/lp/payment_btob.html">企業間決済</a>
+
+<div class="p-service__item__img"><img alt="企業間決済" height="180" src="/files/user/images/paygent_icon_hand2.png"></div>
+
+<div class="p-service__item__text">
+<h3 class="p-service__heading--lv3">企業間決済</h3>
+</div>
+</div>
+</div>
+</div>
+
+<div class="p-topSec03__button"><a href="https://www.paygent.co.jp/service/">決済サービス一覧</a><br>
+<br>
+<br>
+<br>
+&nbsp;</div>
+</section>
+</div>
+
+<section class="p-topSec02 js-effect">
+<div class="p-topSec02__head"><picture> <source media="(min-width:768px)" srcset="/files/user/images/img_top01_01.jpg"> <source media="(max-width:767px)" srcset="/files/user/images/img_top01_01_sp.jpg"> <img alt="" height="520" src="/files/user/images/img_top01_01.jpg" width="720"> </picture></div>
+<!-- /p-topSec02__image -->
+
+<div class="p-topSec02__body">
+<div class="p-topSec02__body__inner">
+<h2 class="p-topSec02__title">ペイジェントが<br class="u-hidden-pc">
+選ばれる理由</h2>
+
+<ul class="p-topSec02__list">
+	<li class="p-topSec02__list__item"><span class="p-topSec02__list__item__image is-type1"><img alt="" height="54" src="/files/user/images/img_top01_02.png" width="53"></span> <span class="p-topSec02__list__item__text">最短5営業日で<br>
+	入金</span></li>
+	<li class="p-topSec02__list__item"><span class="p-topSec02__list__item__image is-type2"><img alt="" height="53" src="/files/user/images/img_top01_03.png" width="61"></span> <span class="p-topSec02__list__item__text">業界最高水準の<br>
+	安全性</span></li>
+	<li class="p-topSec02__list__item"><span class="p-topSec02__list__item__image is-type3"><img alt="" height="60" src="/files/user/images/img_top01_04.png" width="59"></span> <span class="p-topSec02__list__item__text">様々な決済手段に<br>
+	対応</span></li>
+</ul>
+
+<div class="p-topSec02__button"><a href="https://www.paygent.co.jp/payment_service/">ペイジェントの特徴</a></div>
+</div>
+<!-- /p-topSec02__bodyInner --></div>
+<!-- /p-topSec02__body --></section>
+<!-- /p-topSec02 -->
+
+
+<div class="p-topResult2025 js-effect">
+    <div class="p-topResult2025__wrapper l-container--middle">
+        <h2 class="p-topResult2025__title c-heading--lv2">導入事例</h2>
+    </div>
+    <div class="p-topResult2025-slide">
+
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/bellemaison">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/882_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">サービス</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">株式会社千趣会</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">『自社ハウスカード』の継続運用を低コストで実現-システム刷新に伴う決済基盤再構築-</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/gfm">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/855_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">サービス</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">株式会社グローバルフットボールマネジメント</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">サッカースクール事業の成長を後押した、「将来売上」を評価する 新たな資金調達</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/k-mobile">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/806_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">サービス</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">株式会社小泉</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">BtoBビジネスにおける新たな価値提供。 業務効率化と顧客満足度向上の実現へ。</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/sekaido">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/827_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">物販</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">株式会社世界堂</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">「大量トランザクションブロッカ―」の導入で、クレマスアタックによる被害を回避 ～ECの成長に伴い増加する不正利用対策について～</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/sakura">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/828_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">サービス</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">さくらインターネット株式会社</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">さくらインターネットの事業成長を支えるペイジェントの決済インフラ</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/pdr">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/805_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">物販</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">株式会社ピーディーアール</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">電話・FAX・ECを活用したハイブリッドな受注体制を構築。 各チャネルでカード決済を導入し売上拡大に貢献</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/dmm">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/826_ext_01_0_S.png" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">サービス</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">合同会社DMM.com（DMM競輪）</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">比べてわかったペイジェントの利点</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+                <div class="p-topResult2025-post">
+        <a href="https://www.paygent.co.jp/result/case/detail/ka-nabell">
+          <figure class="p-topResult2025-post__img">
+                                      <img alt="" src="/files/topics/825_ext_01_0_S.jpg" height="212">
+                      </figure>
+          <div class="p-topResult2025-post__textarea">
+            <div class="p-topResult2025-post__cats-area">
+                
+                                                      <p class="p-topResult2025-post__cats">物販</p>
+                                                      
+                                  <p class="p-topResult2025-post__company">カーナベル株式会社</p>
+                            </div>
+            <h3 class="p-topResult2025-post__title">買取承諾後の「即時入金」の反響がSNSで広がる</h3>
+            <p class="p-topResult2025-post__more">インタビューを見る</p>
+          </div>
+        </a>
+      </div>
+    
+    </div><!--/p-topResult2025-slide-->
+
+    <div class="slider-controls"></div>
+
+    <div class="p-topResult2025__button c-button01">
+        <a href="https://www.paygent.co.jp/result/">導入企業様一覧</a>
+    </div>
+</div>
+
+
+
+<section class="p-topSec06 js-effect c-effect01">
+          <div class="p-topSec06__inner">
+            <h2 class="p-topSec06__title01">まずはお気軽にご相談ください。<br>スタッフがどんなお悩みにも<br class="u-hidden-sp">お応えします。</h2>
+            <div class="p-topSec06__list js-effect c-effect03">
+              <div class="p-topSec06__list__item">
+                <h3 class="p-topSec06__title02 is-web">webからのお問い合わせ</h3>
+                <div class="p-topSec06__button"><a href="https://www.paygent.co.jp/contact/">資料請求・お問い合わせ</a></div>
+              </div><!-- /p-topSec05__list__item -->
+              <div class="p-topSec06__list__item">
+                <h3 class="p-topSec06__title02 is-tel">お電話でのお問い合わせ</h3>
+                <div class="p-topSec06__tel">
+                  <span class="p-topSec06__tel__main u-hidden-sp">03-6327-2862</span>
+                  <a href="tel:0343667270" class="p-topSec06__tel__main u-hidden-pc">03-6327-2862</a>
+                  <span class="p-topSec06__tel__sub">（平日10:00～17:00）</span>
+                </div><!-- /p-topSec06__tel -->
+              </div><!-- /p-topSec05__list__item -->
+            </div><!-- /p-topSec06__list -->
+          </div><!-- /p-topSec06__inner -->
+        </section><!-- /p-topSec06 -->
+        <section class="p-topSec07 js-effect c-effect01">
+          <div class="p-topSec07__inner">
+            <h2 class="p-topSec07__title">こんなお悩み、<br class="u-hidden-pc">抱えていませんか?</h2>
+            <div class="p-topSec07__text">
+              <p>直販サイトを始めたいがECサイトの経験がない...。<br>
+              会社で初めてEC事業部を立ち上げることになった。<br>
+              ECについての知識が皆無に等しい。<br>
+              ECサイト制作委託したいがどう決めればいいか分からない...。</p>
+              <p class="is-lead">これからECビジネスをはじめる方に役立つ、ネットショップ開店の方法、 ネット通販の日常業務、制作会社の選び方などをまとめました。</p>
+            </div><!-- /p-topSec07__text -->
+            <div class="p-topSec07__button"><a href="https://www.paygent.co.jp/column/">ネットショップ開業コラム</a></div>
+          </div><!-- /p-topSec07__inner -->
+        </section><!-- /p-topSec07 -->
+
+
+  <section class="p-topSec08 js-effect c-effect01">
+    <div class="p-topSec08__inner">
+      <h2 class="p-topSec08__title">ニュース</h2>
+      <ul class="p-topSec08__list">
+                        <li class="p-topSec08__list__item">
+                      <a href="https://www.paygent.co.jp/topics_list1_detail/id=924">
+                                <span class="p-topSec08__list__itemDate">2026年08月04日（火）</span>
+            <span class="p-topSec08__list__itemIcon">
+              ニュースリリース
+                          </span>
+            <span class="p-topSec08__list__itemText">決済承認率可視化機能と決済最適化サービス「ASUKA」を新たに提供開始</span>
+                                </a>
+                  </li>
+                                <li class="p-topSec08__list__item">
+                      <a href="https://www.paygent.co.jp/topics_list1_detail/id=922">
+                                <span class="p-topSec08__list__itemDate">2026年07月24日（金）</span>
+            <span class="p-topSec08__list__itemIcon">
+              お知らせ
+                          </span>
+            <span class="p-topSec08__list__itemText">「攻め」の不正検知で売上最大化を実現！日本ネット経済新聞主催「Commerce NEXT 2026」ペイジェント登壇セミナーのYoutube動画を公開</span>
+                                </a>
+                  </li>
+                                <li class="p-topSec08__list__item">
+                      <a href="https://www.paygent.co.jp/topics_list1_detail/id=902">
+                                <span class="p-topSec08__list__itemDate">2026年07月01日（水）</span>
+            <span class="p-topSec08__list__itemIcon">
+              ニュースリリース
+                          </span>
+            <span class="p-topSec08__list__itemText">ペイジェント、コマースOneホールディングスとBtoB決済領域で業務提携。「One Credit.カード払い」にプラットフォームを提供</span>
+                                </a>
+                  </li>
+                                <li class="p-topSec08__list__item">
+                      <a href="https://www.paygent.co.jp/topics_list1_detail/id=901">
+                                <span class="p-topSec08__list__itemDate">2026年06月30日（火）</span>
+            <span class="p-topSec08__list__itemIcon">
+              ニュースリリース
+                          </span>
+            <span class="p-topSec08__list__itemText">ペイジェント、EC加盟店向けのカゴ落ち防止サービス「YTGuard」の提供を開始</span>
+                                </a>
+                  </li>
+                                <li class="p-topSec08__list__item">
+                      <a href="https://www.paygent.co.jp/topics_list1_detail/id=900">
+                                <span class="p-topSec08__list__itemDate">2026年06月24日（水）</span>
+            <span class="p-topSec08__list__itemIcon">
+              お知らせ
+                          </span>
+            <span class="p-topSec08__list__itemText">役員の人事について</span>
+                                </a>
+                  </li>
+                                                                                                                                                                                                                                                                      </ul>
+      <div class="p-topSec08__button"><a href="https://www.paygent.co.jp/news/">過去記事一覧を見る</a></div>
+    </div><!-- /p-topSec08__inner -->
+  </section><!-- /p-topSec08 -->
+
+
+      </article><!-- /l-main -->
+
+<footer class="p-footer">
+        <div class="p-footer__pagetop"><a href="#" class="js-scroll">ページトップへ戻る</a></div>
+        <div class="p-footer__inner">
+          <div class="p-footer__head">
+            <div class="p-footer__icms">
+              <div class="p-footer__icms__image"><img src="/files/user/images/img_pcidds01_01.png"oncontextmenu="return false;" width="123" height="80" alt=""><img src="/files/user/images/img_ismsac01_01.png"oncontextmenu="return false;" width="116" height="80" alt=""></div>
+              <p class="p-footer__icms__text">ペイジェントは2つの国際セキュリティ基準をクリアしております。<br>（第三者機関の認定を取得）</p>
+            </div><!-- /p-footer__icms -->
+            <div class="p-footer__ecpf"><a rel="nofollow" href="http://ecpf.jp/" target="_blank"><img src="/files/user/images/img_ecpf01_01.png" width="202" height="50" alt="EC決済協議会"></a></div>
+          </div><!-- /p-footer__head -->
+          <div class="p-footer__body">
+            <div class="p-footer__nav">
+              <ul class="p-footer__navMenu">
+                <li><a href="https://www.paygent.co.jp/">トップ</a></li>
+                <li><a href="https://www.paygent.co.jp/payment_service/">ペイジェントの特徴</a>
+                  <ul class="p-footer__navMenuSub">
+                    <li><a href="https://www.paygent.co.jp/payment_service/#sec1">① 豊富な決済手段</a></li>
+                    <li><a href="https://www.paygent.co.jp/payment_service/#sec2">② 導入しやすいシステムと多様な利用方法</a></li>
+                    <li><a href="https://www.paygent.co.jp/payment_service/#sec3">③ 締日から最短で5営業日で入金</a></li>
+                    <li><a href="https://www.paygent.co.jp/payment_service/#sec4">④ 効率的・安全な売上・情報管理</a></li>
+                    <li><a href="https://www.paygent.co.jp/payment_service/#sec5">⑤ 優れた技術力と安定した経営基盤</a></li>
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+               <li><span>BizPay</span>
+                  <ul class="p-footer__navMenuSub">
+                    <li><a rel="noopener" href="https://lp.paygent.co.jp/bizpay-invoice/" target="_blank">BizPay請求書カード払い</a></li>
+                    <li><a rel="noopener" href="https://lp.paygent.co.jp/bizpay-invoice/bnpl" target="_blank">BizPay請求書あと払い</a></li>
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+                <li><a class="c-link is-external" href="https://parque.io/hibarai/paygent"rel="nofollow" target="_blank">hibarai</a></li>
+                <li><a rel="noopener" href="https://lp.paygent.co.jp/sakutto-funding" target="_blank">サクっと資金調達</a></li>
+                <li><a rel="noopener" href="https://lp.paygent.co.jp/payout" target="_blank">支払い代行サービス</a></li>
+                <li><a href="https://www.paygent.co.jp/paytrust/">Payトラスト</a></li>
+                <li class="is-contact"><a href="https://www.paygent.co.jp/contact/">資料請求・お問い合わせ</a></li>
+              </ul><!-- /p-footer__navMenu -->
+              <ul class="p-footer__navMenu">
+                <li><a href="https://www.paygent.co.jp/service/">対応決済サービス</a>           
+                  <ul class="p-footer__navMenuSub">
+                    <li><a href="https://www.paygent.co.jp/service/credit_card/">クレジットカード決済</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/internet_banking/">銀行ネット決済（ネットバンキング）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/smartphone_carrier/">スマートフォンキャリア決済</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/virtual/">銀行振込（仮想口座方式）「消込エクスプレス」</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/widenet/">口座振替（ワイドネット）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/atm_pay-easy/">ATM決済（ペイジー）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/bankpay/">Bank Pay</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/paidy/">Paidy（後払い決済）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/np-atobarai/">NP後払い</a></li>                    
+                    <li><a href="https://www.paygent.co.jp/service/cvs/">コンビニ決済</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/applepay/">Apple Pay</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/googlepay/">Google Pay</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/rakutenpay/">楽天ペイ(オンライン決済)</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/paypay/">PayPay</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/amazonpay/">Amazon Pay</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/dbarai/">d払い（オンライン決済）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/aupay/">au PAY（ネット支払い）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/alipay/">Alipay国際決済</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/webmoney/">WebMoney決済（プリペイド型電子マネー）</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/seikyu_plus/">SEIKYU＋</a></li>
+                    <li><a href="https://www.paygent.co.jp/service/unionpay/">銀聯ネット決済</a></li>                 
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+              </ul><!-- /p-footer__navMenu -->
+              <ul class="p-footer__navMenu">
+                <li><a href="https://www.paygent.co.jp/safety/">安全性・サポート</a>
+                  <ul class="p-footer__navMenuSub">
+                    <li><a href="https://www.paygent.co.jp/safety/card_nonholding/">カード情報の非保持化</a></li>
+                    <li><a href="https://www.paygent.co.jp/safety/security/">業界グローバル基準のセキュリティ管理</a></li>
+                    <li><a href="https://www.paygent.co.jp/safety/support/">迅速・きめ細やかなサポート体制</a></li>
+                    <li><a href="https://www.paygent.co.jp/safety/support/to_member/">ご契約済の加盟店様へのサポート</a></li>
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+                <li><a href="https://www.paygent.co.jp/result/">導入事例</a>
+                  <ul class="p-footer__navMenuSub">
+                    <li><a href="https://www.paygent.co.jp/result/service_list/">導入業種・サービス一覧</a></li>
+                    <li><a href="https://www.paygent.co.jp/result/mobapay/">モバオクへの決済エスクローサービス提供(モバペイ)</a></li>
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+              </ul><!-- /p-footer__navMenu -->
+              <ul class="p-footer__navMenu">
+                <li><a href="https://www.paygent.co.jp/column/">ネットショップ開業コラム</a>
+                  <ul class="p-footer__navMenuSub">
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/basic_knowledge/">ネットショップ開業の基礎知識</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/building/">ネットショップを早く・安く構築する方法</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/ec_package/">ECパッケージ比較・選び方</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/cart_asp/">レンタルショッピングカート比較・選び方</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/success/">売れるネットショップとして成功するには</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/payment_kind/">決済方法の種類と特長比較</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/payment_service/">決済代行サービスとは</a></li>
+                    <li><a href="https://www.paygent.co.jp/column/netshop_opening/payment_choose/">決済代行会社の選び方</a></li>
+                  </ul><!-- /p-footer__navMenuSub -->
+                </li>
+                <li><a href="https://www.paygent.co.jp/keyword_list/">用語辞典一覧</a></li>
+                <li><a href="https://www.paygent.co.jp/partner/">オフィシャルパートナープログラム</a></li>
+                <li><a href="https://www.paygent.co.jp/company/">会社概要</a></li>
+                <li><a href="https://www.paygent.co.jp/recruit/">採用情報</a></li>
+                <li><a href="https://www.paygent.co.jp/news/">ニュース</a></li>
+                <li><a href="https://www.paygent.co.jp/sitemap/">サイトマップ</a></li>
+              </ul><!-- /p-footer__navMenu -->
+            </div><!-- /p-footer__nav -->
+          </div><!-- /p-footer__body -->
+          <div class="p-footer__foot">
+            <div class="p-footer__logo"><a href="https://www.paygent.co.jp/"><img src="/files/user/images/logo_footer01_02.png" width="400" height="55" alt="NTTデータ×三菱UFJニコス"></a></div>
+            <ul class="p-footer__utility">
+              <li><a href="https://www.paygent.co.jp/start/">ペイジェント規約リスト</a></li>
+              <li><a href="https://www.paygent.co.jp/privacy/">プライバシーポリシー</a></li>
+              <li><a href="https://www.paygent.co.jp/security_policy/">情報セキュリティ基本方針</a></li>
+              <li><a href="https://www.paygent.co.jp/pcidss_compliance/">PCI DSS準拠宣言</a></li>
+              <li><a href="https://www.paygent.co.jp/antisocial/">反社会的勢力に対する基本方針</a></li>
+              <li><a href="https://www.paygent.co.jp/terms/">外部送信規律について</a></li>
+              <li class="u-hidden-pc"><a href="https://lp.paygent.co.jp/payout">支払い代行サービス</a></li>
+              <li class="u-hidden-pc"><a href="https://www.paygent.co.jp/partner/">オフィシャルパートナー<br>プログラム</a></li>
+              <li class="u-hidden-pc"><a href="https://www.paygent.co.jp/keyword_list/">用語辞典一覧</a></li>
+            </ul>
+            <address class="p-footer__copyright">Copyright(c) PAYGENT All Rights Reserved.</address>
+          </div>
+        </div>
+      </footer><!-- /p-footer -->
+</div><!-- /.l-container--wrap -->
+
+
+<script async src="/js/gaaddons/gaaddons_univ.js?v=1462552477"></script>
+
+</body>
+</html>

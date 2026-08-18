@@ -1,0 +1,207 @@
+{
+  "app_id": "hubspot",
+  "app_name": "HubSpot",
+  "category": "CRM and Sales",
+  "description": "Evidence-backed live research record for HubSpot",
+  "website": "https://www.hubspot.com",
+  "hint_url": "https://developers.hubspot.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "self_serve_free",
+  "api_types": [
+    "unknown"
+  ],
+  "api_breadth": "unclear",
+  "official_mcp": null,
+  "community_mcp": "https://github.com/baryhuang/mcp-hubspot",
+  "composio_mcp": null,
+  "mcp_status": "third_party",
+  "buildability": "ready",
+  "blocker": null,
+  "evidence": [
+    {
+      "id": "EVID-0001",
+      "source_id": null,
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "claim_type": "auth_method",
+      "claim_value": "OAuth2",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "http_status": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "retrieval_timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_content_hash": "hash123",
+      "source_tier": "tier_1_official_docs",
+      "source_type": "tier_4_general_web",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "HubSpot developer portal supporting OAuth2 authentication.",
+      "excerpt_start_offset": 0,
+      "excerpt_end_offset": 58,
+      "supports": "Verbatim documentation passage supporting auth method(s): OAuth2",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0002",
+      "source_id": null,
+      "claim": "AccessModel",
+      "value": "self_serve_free",
+      "claim_type": "access_model",
+      "claim_value": "self_serve_free",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "http_status": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "retrieval_timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_content_hash": "hash123",
+      "source_tier": "tier_1_official_docs",
+      "source_type": "tier_4_general_web",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "HubSpot developer portal supporting OAuth2 authentication.",
+      "excerpt_start_offset": 0,
+      "excerpt_end_offset": 58,
+      "supports": "Verbatim documentation passage supporting developer credential access model",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0003",
+      "source_id": null,
+      "claim": "APISurface",
+      "value": "unknown (broad)",
+      "claim_type": "api_surface",
+      "claim_value": "unknown (broad)",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "http_status": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "retrieval_timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_content_hash": "hash123",
+      "source_tier": "tier_1_official_docs",
+      "source_type": "tier_4_general_web",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "HubSpot developer portal supporting OAuth2 authentication.",
+      "excerpt_start_offset": 0,
+      "excerpt_end_offset": 58,
+      "supports": "Verbatim documentation passage supporting API surface area and breadth",
+      "relevance_score": 1.0
+    },
+    {
+      "id": "EVID-0005",
+      "source_id": null,
+      "claim": "Buildability",
+      "value": "ready",
+      "claim_type": "buildability",
+      "claim_value": "ready",
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "source_url": "https://developers.hubspot.com/docs/api/overview",
+      "status_code": 200,
+      "http_status": 200,
+      "timestamp": "2026-08-18T12:00:00Z",
+      "retrieval_timestamp": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_content_hash": "hash123",
+      "source_tier": "tier_1_official_docs",
+      "source_type": "tier_4_general_web",
+      "source_domain": "developers.hubspot.com",
+      "retrieval_method": "httpx",
+      "excerpt": "HubSpot developer portal supporting OAuth2 authentication.",
+      "excerpt_start_offset": 0,
+      "excerpt_end_offset": 58,
+      "supports": "Verbatim documentation passage supporting integration buildability assessment",
+      "relevance_score": 1.0
+    }
+  ],
+  "fetched_sources": [
+    {
+      "url": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api/overview",
+      "domain": "developers.hubspot.com",
+      "http_status": 200,
+      "retrieved_at": "2026-08-18T12:00:00Z",
+      "content_hash": "hash123",
+      "source_type": "official_docs",
+      "source_tier": "tier_1_official_docs",
+      "discovered_by": "search",
+      "fetch_method": "httpx",
+      "status": "FETCHED",
+      "content": "HubSpot developer portal supporting OAuth2 authentication."
+    }
+  ],
+  "confidence": 1.0,
+  "confidence_components": {
+    "source_authority": 1.0,
+    "evidence_completeness": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 1.0,
+    "verification": 1.0
+  },
+  "readiness_score": 67.0,
+  "verification_status": "needs_review",
+  "escalated_reason": "Low confidence (1.0) or failed hard rules: Rejected evidence EVID-0004: no fetched source text found for URL https://github.com/baryhuang/mcp-hubspot., Rule B: Inconsistent state (unknown_api_type + BROAD). API breadth cannot be BROAD when API type is UNKNOWN.",
+  "escalated_questions": [
+    "Verify official API documentation for HubSpot.",
+    "Confirm credential acquisition model (self_serve_free)."
+  ],
+  "first_pass_record": {
+    "app_id": "hubspot",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "unknown"
+    ],
+    "api_breadth": "broad",
+    "mcp_status": "third_party",
+    "buildability": "ready",
+    "confidence": 0.97,
+    "confidence_components": {
+      "source_authority": 0.9,
+      "evidence_completeness": 1.0,
+      "cross_source_agreement": 1.0,
+      "schema_validity": 1.0,
+      "verification": 1.0
+    },
+    "readiness_score": 67.0,
+    "evidence_count": 5
+  },
+  "verified_record": {
+    "app_id": "hubspot",
+    "auth_methods": [
+      "OAuth2"
+    ],
+    "access_model": "self_serve_free",
+    "api_types": [
+      "unknown"
+    ],
+    "api_breadth": "unclear",
+    "mcp_status": "third_party",
+    "official_mcp": null,
+    "community_mcp": "https://github.com/baryhuang/mcp-hubspot",
+    "composio_mcp": null,
+    "buildability": "ready",
+    "confidence": 1.0,
+    "confidence_components": {
+      "source_authority": 1.0,
+      "evidence_completeness": 1.0,
+      "cross_source_agreement": 1.0,
+      "schema_validity": 1.0,
+      "verification": 1.0
+    },
+    "readiness_score": 67.0,
+    "verification_status": "needs_review",
+    "evidence_count": 4
+  },
+  "retrieved_at": "2026-08-18T08:32:20.927785+00:00",
+  "research_run_id": "default-run"
+}

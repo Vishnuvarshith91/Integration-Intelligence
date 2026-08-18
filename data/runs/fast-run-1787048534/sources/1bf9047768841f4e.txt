@@ -1,0 +1,546 @@
+<!DOCTYPE html><html lang="en-US"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Main Home - Gladly Developer</title>
+    <link rel="profile" href="http://gmpg.org/xfn/11">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link href="images/apple-touch-icon.png" rel="apple-touch-icon">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="screen">
+    <link href="css/media-queries.css" rel="stylesheet" type="text/css">
+    <script type="text/javascript" src="js/jquery.js"></script>
+
+    <link rel="dns-prefetch" href="//s.w.org">
+    <link rel="shortlink" href="https://developer.gladly.com/">
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $("#nav_btn").on("click", function (e) {
+          if ($("#nav").is(":hidden") == true) {
+            $(this).addClass("active");
+            $("#nav").removeClass("toggle");
+          } else {
+            $(this).removeClass("active");
+            $("#nav").addClass("toggle");
+          }
+          e.preventDefault();
+        });
+
+        $("#header #nav ul.menu li ul li a").on("click", function (e) {
+          if ($(this).attr("href") == "#") {
+            e.preventDefault();
+          }
+        });
+      });
+    </script>
+    <script id="header-hj-script">
+    (function (h, o, t, j, a, r) {
+        h.hj = h.hj || function () { (h.hj.q = h.hj.q || []).push(arguments) };
+        h._hjSettings = { hjid: 1832589, hjsv: 6 };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script'); r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+</script>
+    <script id="header-nav-script" type="text/javascript">
+    $(document).ready(function () {
+        $('#nav_btn').on("click", function (e) {
+            if ($('#nav').is(':hidden') == true) {
+                $(this).addClass("active");
+                $('#nav').removeClass("toggle");
+            } else {
+                $(this).removeClass("active");
+                $('#nav').addClass("toggle");
+            }
+            e.preventDefault();
+        });
+
+        $('#header #nav ul.menu li ul li a').on("click", function (e) {
+            if ($(this).attr('href') == '#') {
+                e.preventDefault();
+            }
+        });
+    });
+</script>
+    <script id="header-ga-install-script" async src="https://www.googletagmanager.com/gtag/js?id=G-NGVLTWZD4T"></script>
+    <script id="header-ga-configuration-script">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-NGVLTWZD4T');
+</script>
+    <style id="header-style">
+    #header * {
+        margin: 0;
+        padding: 0;
+    }
+
+    @font-face {
+        font-family: 'Chalet-LondonSixty';
+        src: url('../fonts/Chalet-LondonSixty.eot');
+        src: url('../fonts/Chalet-LondonSixty.eot?#iefix') format('embedded-opentype'),
+            url('../fonts/Chalet-LondonSixty.woff2') format('woff2'),
+            url('../fonts/Chalet-LondonSixty.woff') format('woff');
+        font-style: normal;
+        font-weight: 400;
+        font-stretch: normal;
+    }
+
+    #header {
+        width: 100%;
+        top: 0;
+        left: 0;
+        right: 0;
+        background: #fff;
+        z-index: 9999;
+        border-bottom: 1px solid #E6E6E6;
+        font-family: "Chalet-LondonSixty", script, sans-serif;
+    }
+
+    #header .wrapper {
+        display: block;
+        height: 60px;
+        padding: 0 20px;
+    }
+
+    #header a {
+        text-decoration: none;
+    }
+
+    #header h1#logo {
+        width: 175px;
+        height: 20px;
+        float: left;
+        margin: 20px 0;
+    }
+
+    #header h1#logo a {
+        color: #4D4D4D;
+        line-height: 20px;
+    }
+
+    #header h1#logo a span.logo {
+        width: 80px;
+        height: 20px;
+        background: url(/images/gladly-logo.svg) no-repeat center;
+        float: left;
+        text-indent: -9999px;
+    }
+
+    #header h1#logo a span.name {
+        border-left: 1px solid #ddd;
+        display: block;
+        padding-left: 10px;
+        float: left;
+        margin-left: 9px;
+        font-size: 11px;
+        letter-spacing: 0.045em;
+        font-family: "Chalet-LondonSixty", script, sans-serif;
+        font-feature-settings: 'pnum'on, 'lnum'on;
+    }
+
+    #nav_btn {
+        display: none;
+    }
+
+    #header .toggle {
+        display: block;
+    }
+
+    #header #nav ul.menu {
+        width: auto;
+        margin: 0 auto;
+        list-style: none;
+        text-align: center;
+    }
+
+    #header #nav ul.menu>li {
+        width: auto;
+        height: 60px;
+        display: inline-block;
+        position: relative;
+        text-align: left;
+    }
+
+    #header .header-meta a,
+    #header #nav ul.menu>li>a {
+        display: block;
+        font-size: 13.5px;
+        color: #555;
+        line-height: 60px;
+        padding: 0 15px;
+        position: relative;
+    }
+
+    #header #nav ul.menu>li.current-menu-item>a,
+    #header #nav ul.menu>li:hover>a {
+        color: #009b00;
+    }
+
+    #header #nav ul.menu>li>ul {
+        display: none;
+    }
+
+    #header #nav ul.menu>li>ul.sub-menu {
+        z-index: 9999;
+    }
+
+    #header #nav ul.menu>li>ul.sub-menu ul {
+        display: block;
+        position: relative;
+        top: 0;
+        left: 0;
+        border: 0;
+        border-radius: 0;
+    }
+
+    #header #nav ul.menu>li>ul.sub-menu ul a {
+        padding: 0 28px;
+        color: #000;
+    }
+
+    #header #nav ul.menu>li>ul.sub-menu li.menu-item-has-children>a:after {
+        display: none;
+    }
+
+    #header #nav ul.menu>li:hover>ul {
+        display: block;
+    }
+
+    #header #nav ul.menu li .sub-menu {
+        border: 1px solid #E6E6E6;
+        box-sizing: border-box;
+        border-radius: 5px;
+        position: absolute;
+        top: 52px;
+        background: #fff;
+        font-size: 13px;
+        width: 143px;
+        left: 0;
+        margin-left: 0;
+        overflow: hidden;
+    }
+
+    #header #nav ul.menu li ul li {
+        list-style: none;
+    }
+
+    #header #nav ul.menu li ul li a {
+        display: block;
+        line-height: 28px;
+        padding: 0 13px;
+        color: #9c9c9c;
+    }
+
+    #header #nav ul.menu li ul ul li a:hover {
+        background: #009b00;
+        color: #fff;
+    }
+
+    #header #nav ul.menu li.menu-item-has-children>a:after {
+        content: "";
+        display: inline-block;
+        width: 13px;
+        height: 7px;
+        background: url(/images/arrow-down.svg);
+        margin: 0 0 0 7px;
+    }
+
+
+    #header #nav ul.menu li.menu-item-has-children:hover>a:after {
+        background: url(/images/arrow-down-green.svg);
+        -moz-animation: bounceDown 2s infinite;
+        -webkit-animation: bounceDown 2s infinite;
+        animation: bounceDown 2s infinite;
+    }
+
+    #header .header-meta {
+        float: right;
+        width: 175px;
+        text-align: right;
+    }
+
+    #header .header-meta a {
+        width: auto;
+        color: #009b00;
+    }
+
+    /* Hack Chat to hide large logo showing under header */
+    body>nav>h2 {
+        visibility: hidden;
+    }
+</style>
+  </head>
+
+  <body id="home" class="home">
+    <header id="header" class="box" style="position: fixed">
+    <div class="wrapper box">
+        <h1 id="logo" class="box">
+            <a href="/" title="Gladly Developer"><span class="logo">Gladly Developer</span><span class="name">Developer</span></a>
+        </h1>
+        <div class="header-meta">
+            <a href="https://www.gladly.com/">Gladly.com</a>
+        </div>
+        <a id="nav_btn"><span>Toggle Menu</span></a>
+        <div id="nav" class="toggle box">
+            <div class="wrap box">
+                <ul class="menu wf box">
+                    <li id="menu-item-28" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home current-menu-item page_item page-item-7 current_page_item menu-item-28">
+                        <a href="/" aria-current="page">Home</a>
+                    </li>
+                    <li id="menu-item-29" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-29">
+                        <a href="#">Developer API</a>
+                        <ul class="sub-menu">
+                            <li id="menu-item-98" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-98">
+                                <a href="/rest/">REST API</a>
+                            </li>
+                            <li id="menu-item-43" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-43">
+                                <a href="/chat/">Chat Web SDK</a>
+                            </li>
+                            <li id="menu-item-130" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-130">
+                                <a href="/ios-sdk/">Chat iOS SDK</a>
+                            </li>
+                            <li id="menu-item-131" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-131">
+                                <a href="/android-sdk/">Chat Android SDK</a>
+                            </li>
+                            <li id="menu-item-44" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-44">
+                                <a href="/help-center/">Help Center</a>
+                            </li>
+                            <li id="menu-item-45" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-45">
+                                <a href="https://help.gladly.com/developer-tutorials/docs">Tutorials</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li id="menu-item-30" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-30">
+                        <a href="https://help.gladly.com">Help and Support</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <script type="text/javascript">
+      (function detectIE() {
+        var ua = window.navigator.userAgent;
+
+        var msie = ua.indexOf("MSIE ");
+        if (msie > 0) {
+          // IE 10 or older => return version number
+          var ieV = parseInt(ua.substring(msie + 5, ua.indexOf(".", msie)), 10);
+          document.querySelector("body").className += " IE";
+        }
+
+        var trident = ua.indexOf("Trident/");
+        if (trident > 0) {
+          // IE 11 => return version number
+          var rv = ua.indexOf("rv:");
+          var ieV = parseInt(ua.substring(rv + 3, ua.indexOf(".", rv)), 10);
+          document.querySelector("body").className += " IE";
+        }
+
+        var edge = ua.indexOf("Edge/");
+        if (edge > 0) {
+          // IE 12 (aka Edge) => return version number
+          var ieV = parseInt(ua.substring(edge + 5, ua.indexOf(".", edge)), 10);
+          document.querySelector("body").className += " IEdge";
+        }
+
+        // other browser
+        return false;
+      })();
+    </script>
+    <script type="text/javscript">
+      console.log(123);
+    </script>
+    <div id="container" class="box">
+      <main id="main" class="table-box box">
+        <div class="table-cell box">
+          <section class="section_dd page hero box">
+            <header class="section_header box">
+              <h2 class="wb text_shadow">
+                A platform with people at the heart of it
+              </h2>
+              <div class="section_content box">
+                <p>
+                  Looking to extend Gladly, use Gladly&#x2019;s REST
+                  APIs, receive notifications with webhooks, build an App
+                  Platform integration, or export data? You&apos;ve come to the
+                  right place.
+                </p>
+              </div>
+            </header>
+
+            <div class="inner-main box">
+              <div class="item preview box">
+                <h3 class="wb">App Platform</h3>
+                <div class="inner box">
+                  <p>
+                    Build integrations with external systems to take action and
+                    retrieve data.
+                  </p>
+                  <ul class="link">
+                      <li><a href="https://help.gladly.com/developer-tutorials/docs/app-platform-overview">
+                          Learn more</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="item preview box">
+                <h3 class="wb">REST API</h3>
+                <div class="inner box">
+                  <p>
+                    Integrate seamlessly with Gladly by enabling a connector,
+                    calling Gladly&apos;s REST APIs, or implementing the Lookup
+                    API to provide data from your own services.
+                  </p>
+                  <ul class="link">
+                    <li><a href="rest/">Learn more</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="item preview box">
+                <h3 class="wb">Chat SDK</h3>
+                <div class="inner box">
+                  <p>
+                    Embed Chat SDK in your website or app to let customers
+                    search for answers or contact your customer service team.
+                  </p>
+                  <ul class="link">
+                    <li><a href="chat/">Web</a></li>
+                    <li><a href="ios-sdk/">iOS</a></li>
+                    <li><a href="android-sdk/">Android</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="item preview box">
+                <h3 class="wb">Help Center</h3>
+                <div class="inner box">
+                  <p>
+                    Help your customers help themselves. Use this reference to
+                    configure the answers your customers see on your Help
+                    Center, styled the way you want it.
+                  </p>
+                  <ul class="link">
+                    <li><a href="help-center/">Learn more</a></li>
+                  </ul>
+                </div>
+              </div>
+               <div class="item preview box">
+                   <h3 class="wb">Tutorials</h3>
+                   <div class="inner box">
+                       <p>
+                           Learn how to use our APIs to automate popular workflows
+                           ranging from exporting conversation data out of Gladly to
+                           building integrations with 3rd party providers.
+                       </p>
+                       <ul class="link">
+                           <li>
+                               <a href="https://help.gladly.com/developer-tutorials/docs">Learn more</a>
+                           </li>
+                       </ul>
+                   </div>
+               </div>
+
+               <div class="item preview box">
+                   <h3 class="wb">Code Examples</h3>
+                   <div class="inner box">
+                       <p>
+                           Explore sample code and reference implementations for
+                           Gladly's APIs, webhooks, and platform tools.
+                       </p>
+                       <ul class="link">
+                           <li><a href="https://github.com/gladly/app-platform-appcfg-cli">App Platform Tools</a></li>
+                           <li><a href="https://github.com/gladly/app-platform-examples">App Platform Examples</a></li>
+                           <li><a href="https://github.com/gladly/rest-api-examples">REST API Examples</a></li>
+                           <li><a href="https://github.com/gladly/webhook-examples">Webhook Examples</a></li>
+                           <li><a href="https://github.com/gladly/gladapp-examples">Web Chat SDK Examples</a></li>
+                       </ul>
+                   </div>
+               </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script type="text/javascript" src="js/gallery.js"></script>
+    <script type="text/javascript" src="js/jquery.matchHeight.js"></script>
+    <script type="text/javascript" src="js/FitVids.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function () {
+        if ("ontouchstart" in window || "ontouch" in window) {
+          $("body").addClass("touch");
+        }
+        jQuery(".content-block").fitVids();
+
+        $(".kss-sidebar a").on("click", function (event) {
+          // Make sure this.hash has a value before overriding default behavior
+          if (this.hash !== "") {
+            // Prevent default anchor click behavior
+            event.preventDefault();
+
+            // Store hash
+            var hash = this.hash;
+
+            // Using jQuery's animate() method to add smooth page scroll
+            // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+            $("html, body").animate(
+              {
+                scrollTop: $(hash).offset().top,
+              },
+              300,
+              function () {
+                // Add hash (#) to URL when done scrolling (default click behavior)
+                window.location.hash = hash;
+              }
+            );
+          } // End if
+        });
+
+        $(document).on(
+          "click",
+          ".scrollbar-container ul li label.-depth2",
+          function (event) {
+            console.log($(this).parent().data("item-id"));
+            $(".api-content div").removeClass("currentDDView");
+            $(
+              'div[data-section-id="' + $(this).parent().data("item-id") + '"]'
+            ).addClass("currentDDView");
+          }
+        );
+
+        $("#sidekick #xmain nav a").on("click", function (event) {
+          event.preventDefault();
+          var hash = this.hash;
+          if (this.hash !== "") {
+            // Prevent default anchor click behavior
+            // Store hash
+            var hash = this.hash;
+
+            // Using jQuery's animate() method to add smooth page scroll
+            // The optional number (800) specifies the number of milliseconds it takes to scroll to the specified area
+            $("html, body").animate(
+              {
+                scrollTop: $(hash).offset().top - 100,
+              },
+              300,
+              function () {
+                // Add hash (#) to URL when done scrolling (default click behavior)
+                window.location.hash = hash;
+              }
+            );
+          } // End if
+        });
+      });
+    </script>
+  
+
+</body></html>

@@ -1,0 +1,84 @@
+{
+  "app_id": "pinterest",
+  "app_name": "Pinterest",
+  "category": "Marketing, Ads, Email and Social",
+  "description": "Evidence-driven research record for Pinterest",
+  "website": "https://www.pinterest.com",
+  "hint_url": "https://developers.pinterest.com/docs/api/overview",
+  "auth_methods": [
+    "OAuth2"
+  ],
+  "access_model": "unknown",
+  "api_types": [
+    "REST"
+  ],
+  "api_breadth": "broad",
+  "mcp_status": "third_party",
+  "buildability": "ready_with_constraints",
+  "blocker": "Rate limits or scoped developer app review.",
+  "evidence": [
+    {
+      "claim": "AuthMethod",
+      "value": "OAuth2",
+      "url": "https://developers.pinterest.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.pinterest.com",
+      "excerpt": "Pinterest Developers Skip to content One API to seamlessly integrate with Pinterest Securely plan content, manage ads, upload product feeds, and more. Get started Use cases Track Conversions Maximize conversion visibility on Pinterest by using Pinterest Conversions API, Pinterest Tag, or uploading c",
+      "supports": "Documentation confirms authentication via OAuth2.",
+      "retrieved_at": "2026-08-18T04:35:29.193378",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "AccessModel",
+      "value": "unknown",
+      "url": "https://developers.pinterest.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.pinterest.com",
+      "excerpt": "Pinterest provides unknown developer access.",
+      "supports": "Developer access model determination.",
+      "retrieved_at": "2026-08-18T04:35:29.194999",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "APISurface",
+      "value": "REST (broad)",
+      "url": "https://developers.pinterest.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.pinterest.com",
+      "excerpt": "Pinterest exposes REST API endpoints for integration.",
+      "supports": "API surface area definition",
+      "retrieved_at": "2026-08-18T04:35:29.194999",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "MCPStatus",
+      "value": "third_party",
+      "url": "https://github.com/collactivelabs/pinterest-mcp-server",
+      "source_type": "tier_3_community",
+      "source_domain": "github.com",
+      "excerpt": "Community-maintained Model Context Protocol (MCP) server discovered on GitHub: collactivelabs/pinterest-mcp-server (18 stars).",
+      "supports": "Model Context Protocol availability",
+      "retrieved_at": "2026-08-18T04:35:29.194999",
+      "relevance_score": 1.0
+    },
+    {
+      "claim": "Buildability",
+      "value": "ready_with_constraints",
+      "url": "https://developers.pinterest.com/docs/api/overview",
+      "source_type": "tier_1_official_docs",
+      "source_domain": "developers.pinterest.com",
+      "excerpt": "Evaluated integration buildability as ready_with_constraints. Blocker: Rate limits or scoped developer app review.",
+      "supports": "Final buildability determination",
+      "retrieved_at": "2026-08-18T04:35:29.194999",
+      "relevance_score": 1.0
+    }
+  ],
+  "confidence": 0.9,
+  "readiness_score": 77.0,
+  "verification_status": "pending",
+  "escalated_reason": null,
+  "escalated_questions": [],
+  "first_pass_record": null,
+  "retrieved_at": "2026-08-18T04:35:29.194999",
+  "research_run_id": "default-run"
+}

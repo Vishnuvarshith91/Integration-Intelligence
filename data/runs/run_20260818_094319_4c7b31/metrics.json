@@ -1,0 +1,310 @@
+{
+  "confidence_components": {
+    "source_authority": 0.6,
+    "evidence_completeness": 1.0,
+    "evidence_relevance": 1.0,
+    "cross_source_agreement": 1.0,
+    "schema_validity": 1.0,
+    "verification": 1.0
+  },
+  "external_calls_made": [
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer documentation",
+      "status_code": 202,
+      "duration_ms": 328,
+      "timestamp": "2026-08-18T09:42:25.367607+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official authentication documentation",
+      "status_code": 202,
+      "duration_ms": 97,
+      "timestamp": "2026-08-18T09:42:25.471507+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official API documentation",
+      "status_code": 202,
+      "duration_ms": 103,
+      "timestamp": "2026-08-18T09:42:25.577838+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official developer pricing access requirements",
+      "status_code": 202,
+      "duration_ms": 104,
+      "timestamp": "2026-08-18T09:42:25.685552+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official MCP server documentation repository",
+      "status_code": 202,
+      "duration_ms": 94,
+      "timestamp": "2026-08-18T09:42:25.784673+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "HubSpot official GitHub repository",
+      "status_code": 202,
+      "duration_ms": 110,
+      "timestamp": "2026-08-18T09:42:25.898198+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developers.hubspot.com/docs/api/overview",
+      "canonical_url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1318,
+      "content_hash": "642e788f597d2761ba3bf032d90c2b6a0d911f702e99b67b8082112796d9ad52",
+      "timestamp": "2026-08-18T09:42:25.900703+00:00",
+      "duration_ms": 2907
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://www.hubspot.com",
+      "canonical_url": "https://www.hubspot.com",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 5116,
+      "content_hash": "4c1cf3ab18d7104394e8d028789d15d41d06e770b770fcbc8c99ecac23bb6970",
+      "timestamp": "2026-08-18T09:42:28.808467+00:00",
+      "duration_ms": 1520
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://github.com/baryhuang/mcp-hubspot",
+      "canonical_url": "https://github.com/baryhuang/mcp-hubspot",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 4766,
+      "content_hash": "b7ad7274f9bebe4acdf23f648c891df03ecfe2d5a59e0ceae3ac5f36a6e12f1b",
+      "timestamp": "2026-08-18T09:42:39.823600+00:00",
+      "duration_ms": 955
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official developer documentation",
+      "status_code": 202,
+      "duration_ms": 315,
+      "timestamp": "2026-08-18T09:42:47.061999+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official authentication documentation",
+      "status_code": 202,
+      "duration_ms": 110,
+      "timestamp": "2026-08-18T09:42:47.179034+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official API documentation",
+      "status_code": 202,
+      "duration_ms": 100,
+      "timestamp": "2026-08-18T09:42:47.287309+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official developer pricing access requirements",
+      "status_code": 202,
+      "duration_ms": 99,
+      "timestamp": "2026-08-18T09:42:47.390461+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official MCP server documentation repository",
+      "status_code": 202,
+      "duration_ms": 110,
+      "timestamp": "2026-08-18T09:42:47.500910+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Salesforce official GitHub repository",
+      "status_code": 202,
+      "duration_ms": 95,
+      "timestamp": "2026-08-18T09:42:47.600641+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://developer.salesforce.com/docs",
+      "canonical_url": "https://developer.salesforce.com/docs",
+      "status_code": 404,
+      "retrieval_method": "playwright",
+      "content_length": 93,
+      "content_hash": "352959a5293added6c5cad53d50a7e8b741efd7e731bf41d19be23f9ff7241c5",
+      "timestamp": "2026-08-18T09:42:47.600641+00:00",
+      "duration_ms": 5119
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://www.salesforce.com",
+      "canonical_url": "https://www.salesforce.com/in/?ir=1&bc=OTH",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 5480,
+      "content_hash": "550159c1021d8424d67f1a41819d148951e49f340c809cbb9bb24f90e11f7818",
+      "timestamp": "2026-08-18T09:42:52.720326+00:00",
+      "duration_ms": 1358
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://github.com/salesforcecli/mcp",
+      "canonical_url": "https://github.com/salesforcecli/mcp",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 26985,
+      "content_hash": "735ba79bdb7d85e316450412790173f749e36b1ea87ff2102662da8f890d7c6f",
+      "timestamp": "2026-08-18T09:43:09.837191+00:00",
+      "duration_ms": 1318
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official developer documentation",
+      "status_code": 200,
+      "duration_ms": 13162,
+      "timestamp": "2026-08-18T09:43:32.488950+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official authentication documentation",
+      "status_code": 200,
+      "duration_ms": 766,
+      "timestamp": "2026-08-18T09:43:33.267381+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official API documentation",
+      "status_code": 202,
+      "duration_ms": 141,
+      "timestamp": "2026-08-18T09:43:33.420725+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official developer pricing access requirements",
+      "status_code": 202,
+      "duration_ms": 135,
+      "timestamp": "2026-08-18T09:43:33.564858+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official MCP server documentation repository",
+      "status_code": 202,
+      "duration_ms": 101,
+      "timestamp": "2026-08-18T09:43:33.670583+00:00"
+    },
+    {
+      "tool": "WebResearchTool.search_web",
+      "target": "https://html.duckduckgo.com/html/",
+      "query": "Slack official GitHub repository",
+      "status_code": 202,
+      "duration_ms": 111,
+      "timestamp": "2026-08-18T09:43:33.788510+00:00"
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://api.slack.com",
+      "canonical_url": "https://docs.slack.dev/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1205,
+      "content_hash": "75ac64b9193a101b7a0d650d725e52d0575568f1baa6023f84fb2cf0486be241",
+      "timestamp": "2026-08-18T09:43:33.789035+00:00",
+      "duration_ms": 2311
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://slack.com",
+      "canonical_url": "https://slack.com/intl/en-in/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 6014,
+      "content_hash": "cfc70f182968dd21e148556a15997ab8935e83d684b638a6cc2072d571b65e2c",
+      "timestamp": "2026-08-18T09:43:36.100314+00:00",
+      "duration_ms": 1068
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://docs.slack.dev/",
+      "canonical_url": "https://docs.slack.dev/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1205,
+      "content_hash": "75ac64b9193a101b7a0d650d725e52d0575568f1baa6023f84fb2cf0486be241",
+      "timestamp": "2026-08-18T09:43:37.168878+00:00",
+      "duration_ms": 631
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://slack.dev/",
+      "canonical_url": "https://slack.dev/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 4046,
+      "content_hash": "1745ce45ffa8e31870fc36ead3df95b6d6a3ba5d063cd7bebbc73a8bc893bde2",
+      "timestamp": "2026-08-18T09:43:37.800290+00:00",
+      "duration_ms": 599
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://docs.slack.dev/apis/",
+      "canonical_url": "https://docs.slack.dev/apis/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 3076,
+      "content_hash": "91c4629787718f68096e55f1d4e6ff874a398a99492753cd93395da13362cc54",
+      "timestamp": "2026-08-18T09:43:38.399910+00:00",
+      "duration_ms": 527
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://docs.slack.dev/authentication/",
+      "canonical_url": "https://docs.slack.dev/authentication/",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 1598,
+      "content_hash": "f1dbb2b1bad9c6b92d165caf8ac07bf6c35c5c2ea2c3486d8ee323181e54ab39",
+      "timestamp": "2026-08-18T09:43:38.927563+00:00",
+      "duration_ms": 299
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://slack.com/help/articles/203772216-Set-up-SAML-single-sign-on-for-Slack",
+      "canonical_url": "https://slack.com/intl/en-in/help/articles/203772216-Set-up-SAML-single-sign-on-for-Slack",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 9650,
+      "content_hash": "145c80923ad7ad0944716df630ca00d4af0eb4a9bb685a7fda7f0382e46abc7c",
+      "timestamp": "2026-08-18T09:43:39.226944+00:00",
+      "duration_ms": 723
+    },
+    {
+      "tool": "WebResearchTool.fetch_url",
+      "target": "https://github.com/modelcontextprotocol/servers",
+      "canonical_url": "https://github.com/modelcontextprotocol/servers",
+      "status_code": 200,
+      "retrieval_method": "httpx",
+      "content_length": 7357,
+      "content_hash": "c3a5e6191ecf3ce244ebc69f705c1dd36dea74c65d91bef2071d3d7a31d9f53f",
+      "timestamp": "2026-08-18T09:43:48.332956+00:00",
+      "duration_ms": 1217
+    }
+  ]
+}

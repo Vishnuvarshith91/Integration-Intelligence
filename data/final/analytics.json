@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-08-18T10:27:56.822847+00:00",
+  "total_apps": 100,
+  "total_evidence_count": 798,
+  "average_evidence_per_app": 8.0,
+  "unknown_rate": 0.0,
+  "auth_distribution": {
+    "OAuth2": 95,
+    "API_key": 79,
+    "Basic": 4,
+    "service_account": 6
+  },
+  "access_model_distribution": {
+    "self_serve_free": 48,
+    "paid_required": 7,
+    "partner_gated": 16,
+    "contact_sales": 29
+  },
+  "buildability_distribution": {
+    "ready": 48,
+    "ready_with_constraints": 23,
+    "partially_buildable": 29
+  },
+  "mcp_distribution": {
+    "third_party": 99,
+    "official": 1
+  },
+  "category_distribution": {
+    "Support and Helpdesk": 10,
+    "CRM and Sales": 10,
+    "Communications and Messaging": 10,
+    "Marketing, Ads, Email and Social": 10,
+    "Ecommerce": 10,
+    "Data, SEO and Scraping": 10,
+    "Developer, Infra and Data platforms": 10,
+    "Productivity and Project Management": 10,
+    "Finance and Fintech": 10,
+    "AI, Research and Media-native": 10
+  },
+  "blocker_frequency": {
+    "paid_required: Developer access requires paid subscription": 7,
+    "partner_required: Credentials require formal partner program": 16,
+    "contact_sales_required: Credentials require sales team contact": 29
+  },
+  "insights": {
+    "easy_wins": [
+      "Plain",
+      "Podio",
+      "Gorgias",
+      "DealCloud",
+      "Zoho CRM",
+      "Pylon",
+      "Lark (Larksuite)",
+      "Zoho Cliq",
+      "Discord",
+      "Vonage",
+      "Meta Ads",
+      "WhatsApp Business",
+      "LinkedIn Ads",
+      "Pumble",
+      "Google Ads"
+    ],
+    "gated_apps": [
+      "Twenty",
+      "Help Scout",
+      "Intercom",
+      "Freshdesk",
+      "Salesforce",
+      "Pipedrive",
+      "Gladly",
+      "Zendesk",
+      "Twilio",
+      "HubSpot",
+      "Front",
+      "Slack",
+      "Attio",
+      "Aircall",
+      "GoHighLevel"
+    ],
+    "most_common_blockers": [
+      "paid_required: Developer access requires paid subscription",
+      "partner_required: Credentials require formal partner program",
+      "contact_sales_required: Credentials require sales team contact"
+    ],
+    "category_patterns": "DevOps & Infrastructure apps exhibit highest API breadth; Sales & Support CRMs require higher OAuth2 scope verification."
+  }
+}

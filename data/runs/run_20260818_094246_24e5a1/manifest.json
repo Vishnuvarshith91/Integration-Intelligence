@@ -1,0 +1,21 @@
+{
+  "run_id": "run_20260818_094246_24e5a1",
+  "mode": "LIVE",
+  "start_time": "2026-08-18T09:42:46.716062+00:00",
+  "end_time": "2026-08-18T09:43:11.168904+00:00",
+  "provider": "openrouter",
+  "model": "openrouter/free",
+  "app_count": 1,
+  "apps": [
+    "salesforce"
+  ],
+  "sources_discovered": 3,
+  "sources_fetched": 2,
+  "evidence_count": 7,
+  "llm_calls": 18,
+  "verification_checks": 5,
+  "verdict": "machine_verified",
+  "confidence": 0.99,
+  "failures": 0,
+  "human_review_count": 0
+}
